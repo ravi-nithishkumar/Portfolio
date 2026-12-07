@@ -1,11 +1,14 @@
 /**
  * 3D ECE (Electronics & Communication Engineering) Animation Scene
- * Renders real-time 3D perspective:
- *  - Rotating 3D Silicon IC / Microprocessor packages with gold bond pins
- *  - Multi-phase 3D RF / EM sinusoidal signal waveforms across Z-depth
- *  - 3D tilted RF communication orbital rings with orbiting signal packets
- *  - Traveling PCB bus signal pulses & 3D depth circuit nodes
- *  - Smooth mouse + scroll 3D camera parallax (HiDPI + reduced-motion aware)
+ * Renders real-time 3D perspective hardware & RF components:
+ *  - Rotating 3D QFP IC / Microprocessor packages with gold pins
+ *  - 3D Axial Color-Coded Resistors with leads
+ *  - 3D Electrolytic Capacitors with dual leads
+ *  - 3D Helical Copper Inductor Coils
+ *  - 3D Glowing LEDs (Cyan, Emerald, Amber)
+ *  - 3D RF Dipole Antennas with concentric signal pulses
+ *  - 3D Extruded Logic Gate / Digital IC Blocks
+ *  - 3D RF Orbital Rings, Sinusoidal Carrier Waves & PCB Bus Pulses
  */
 (function () {
   const canvas = document.getElementById('particle-canvas');
@@ -17,7 +20,7 @@
   let width = 0;
   let height = 0;
   let dpr = 1;
-  const focalLength = 700;
+  const focalLength = 720;
 
   const pointer = { nx: 0, ny: 0, smoothX: 0, smoothY: 0 };
   let scrollOffset = window.scrollY || 0;
@@ -65,10 +68,10 @@
   }
 
   function project(x, y, z) {
-    const camX = pointer.smoothX * 70;
-    const camY = pointer.smoothY * 45 + (scrollOffset * 0.04) % 90;
+    const camX = pointer.smoothX * 72;
+    const camY = pointer.smoothY * 46 + (scrollOffset * 0.04) % 90;
     const pz = z + focalLength;
-    if (pz <= 20) return null;
+    if (pz <= 25) return null;
     const scale = focalLength / pz;
     return {
       x: width * 0.5 + (x - camX) * scale,
@@ -78,120 +81,309 @@
     };
   }
 
-  // 1. 3D Shaded IC / Microprocessor Chip Packages (QFP Geometry)
-  const boxVerts = [
-    { x: -1, y: -0.22, z: -1 }, { x: 1, y: -0.22, z: -1 },
-    { x: 1, y: -0.22, z: 1 }, { x: -1, y: -0.22, z: 1 },
-    { x: -1, y: 0.22, z: -1 }, { x: 1, y: 0.22, z: -1 },
-    { x: 1, y: 0.22, z: 1 }, { x: -1, y: 0.22, z: 1 }
-  ];
-  const boxFaces = [
-    [0, 3, 2, 1], // top die
-    [4, 5, 6, 7], // bottom
-    [0, 1, 5, 4], // north
-    [1, 2, 6, 5], // east
-    [2, 3, 7, 6], // south
-    [3, 0, 4, 7]  // west
-  ];
+  function transformPoint(local, comp, rx, ry, floatY) {
+    const r = rotate3D(
+      { x: local.x * comp.size, y: local.y * comp.size, z: local.z * comp.size },
+      rx,
+      ry,
+      comp.rz
+    );
+    return { x: r.x + comp.x, y: r.y + floatY, z: r.z + comp.z };
+  }
 
-  const chips = [
-    { x: -410, y: -155, z: 250, size: 54, rx: 0.55, ry: 0.4, rz: 0.2, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 0.2 },
-    { x: 430, y: -120, z: 310, size: 48, rx: 0.65, ry: 1.2, rz: -0.25, sx: -0.004, sy: 0.007, accent: [245, 158, 11], phase: 1.9 },
-    { x: -450, y: 215, z: 360, size: 60, rx: 0.72, ry: 0.7, rz: 0.15, sx: 0.003, sy: -0.006, accent: [16, 185, 129], phase: 3.4 },
-    { x: 380, y: 210, z: 230, size: 42, rx: 0.48, ry: 0.9, rz: 0.32, sx: 0.005, sy: 0.008, accent: [56, 189, 248], phase: 4.8 }
-  ];
+  function drawLine3D(aLocal, bLocal, comp, rx, ry, floatY, stroke, lineWidth = 1.4) {
+    const wa = transformPoint(aLocal, comp, rx, ry, floatY);
+    const wb = transformPoint(bLocal, comp, rx, ry, floatY);
+    const pa = project(wa.x, wa.y, wa.z);
+    const pb = project(wb.x, wb.y, wb.z);
+    if (!pa || !pb) return;
+    ctx.beginPath();
+    ctx.moveTo(pa.x, pa.y);
+    ctx.lineTo(pb.x, pb.y);
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = lineWidth;
+    ctx.stroke();
+  }
 
-  function drawChip(chip, tick) {
-    const floatY = chip.y + Math.sin(tick * 0.015 + chip.phase) * 16;
-    const rx = chip.rx + (prefersReducedMotion ? 0 : tick * chip.sx);
-    const ry = chip.ry + (prefersReducedMotion ? 0 : tick * chip.sy);
-
-    const worldVerts = boxVerts.map((v) => {
-      const r = rotate3D({ x: v.x * chip.size, y: v.y * chip.size, z: v.z * chip.size }, rx, ry, chip.rz);
-      return { x: r.x + chip.x, y: r.y + floatY, z: r.z + chip.z };
-    });
+  function drawShadedPrism(verts, faces, comp, rx, ry, floatY, fillFn, strokeColor) {
+    const worldVerts = verts.map((v) => transformPoint(v, comp, rx, ry, floatY));
     const projVerts = worldVerts.map((v) => project(v.x, v.y, v.z));
     if (projVerts.some((p) => !p)) return;
 
-    // Draw QFP gold IC pins along 4 sides before chip body
-    ctx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
-    ctx.lineWidth = 1.3;
-    const pinOffsets = [-0.65, -0.22, 0.22, 0.65];
-    for (const offset of pinOffsets) {
-      const sides = [
-        [{ x: offset, y: 0.08, z: -1 }, { x: offset, y: 0.08, z: -1.26 }],
-        [{ x: offset, y: 0.08, z: 1 }, { x: offset, y: 0.08, z: 1.26 }],
-        [{ x: -1, y: 0.08, z: offset }, { x: -1.26, y: 0.08, z: offset }],
-        [{ x: 1, y: 0.08, z: offset }, { x: 1.26, y: 0.08, z: offset }]
-      ];
-      for (const [a0, b0] of sides) {
-        const a = rotate3D({ x: a0.x * chip.size, y: a0.y * chip.size, z: a0.z * chip.size }, rx, ry, chip.rz);
-        const b = rotate3D({ x: b0.x * chip.size, y: b0.y * chip.size, z: b0.z * chip.size }, rx, ry, chip.rz);
-        const pa = project(a.x + chip.x, a.y + floatY, a.z + chip.z);
-        const pb = project(b.x + chip.x, b.y + floatY, b.z + chip.z);
-        if (pa && pb) {
-          ctx.beginPath();
-          ctx.moveTo(pa.x, pa.y);
-          ctx.lineTo(pb.x, pb.y);
-          ctx.stroke();
-        }
-      }
-    }
-
-    // Painter's algorithm face sorting
-    const faces = boxFaces.map((idx, faceId) => {
-      const a = worldVerts[idx[0]], b = worldVerts[idx[1]], d = worldVerts[idx[3]];
+    const sorted = faces.map((idx, faceId) => {
+      const a = worldVerts[idx[0]], b = worldVerts[idx[1]], d = worldVerts[idx[idx.length - 1]];
       const ux = b.x - a.x, uy = b.y - a.y, uz = b.z - a.z;
       const vx = d.x - a.x, vy = d.y - a.y, vz = d.z - a.z;
       const nx = uy * vz - uz * vy;
       const ny = uz * vx - ux * vz;
       const nz = ux * vy - uy * vx;
       const len = Math.hypot(nx, ny, nz) || 1;
-      const light = Math.max(0.18, ((-nx * 0.35 - ny * 0.75 - nz * 0.55) / len + 1) * 0.5);
-      const avgZ = idx.reduce((sum, i) => sum + worldVerts[i].z, 0) / 4;
-      return { idx, faceId, avgZ, light, facingCamera: nz < 0 };
+      const light = Math.max(0.2, ((-nx * 0.35 - ny * 0.75 - nz * 0.55) / len + 1) * 0.5);
+      const avgZ = idx.reduce((s, i) => s + worldVerts[i].z, 0) / idx.length;
+      return { idx, faceId, avgZ, light, facing: nz < 0 };
     }).sort((f1, f2) => f2.avgZ - f1.avgZ);
 
-    const [ar, ag, ab] = chip.accent;
-    for (const face of faces) {
-      const pts = face.idx.map((i) => projVerts[i]);
+    for (const f of sorted) {
+      const pts = f.idx.map((i) => projVerts[i]);
       ctx.beginPath();
       ctx.moveTo(pts[0].x, pts[0].y);
       for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
       ctx.closePath();
-
-      const alpha = face.facingCamera ? 0.32 * face.light : 0.08;
-      ctx.fillStyle = face.faceId === 0
-        ? `rgba(${Math.round(24 * face.light)}, ${Math.round(45 * face.light)}, ${Math.round(80 * face.light)}, ${alpha + 0.14})`
-        : `rgba(${Math.round(ar * 0.45 * face.light)}, ${Math.round(ag * 0.45 * face.light)}, ${Math.round(ab * 0.45 * face.light)}, ${alpha})`;
+      ctx.fillStyle = fillFn(f);
       ctx.fill();
-
-      ctx.strokeStyle = `rgba(${ar}, ${ag}, ${ab}, ${face.facingCamera ? 0.62 : 0.2})`;
-      ctx.lineWidth = 1.15;
-      ctx.stroke();
-    }
-
-    // Inner silicon die square on top face
-    const dieScale = 0.52;
-    const diePts = boxVerts.slice(0, 4).map((v) => {
-      const r = rotate3D({ x: v.x * chip.size * dieScale, y: -0.23 * chip.size, z: v.z * chip.size * dieScale }, rx, ry, chip.rz);
-      return project(r.x + chip.x, r.y + floatY, r.z + chip.z);
-    });
-    if (diePts.every(Boolean)) {
-      ctx.beginPath();
-      ctx.moveTo(diePts[0].x, diePts[0].y);
-      for (let i = 1; i < 4; i++) ctx.lineTo(diePts[i].x, diePts[i].y);
-      ctx.closePath();
-      ctx.strokeStyle = `rgba(${ar}, ${ag}, ${ab}, 0.72)`;
-      ctx.lineWidth = 0.9;
+      ctx.strokeStyle = strokeColor(f);
+      ctx.lineWidth = 1.05;
       ctx.stroke();
     }
   }
 
-  // 2. 3D RF Communication Orbital Rings with Signal Packets
+  // Helper to build a 3D octagonal cylinder along X or Y axis
+  function makeCylinder(radius, length, sides, axis = 'y') {
+    const half = length / 2;
+    const verts = [];
+    const faces = [];
+    for (let ring = 0; ring < 2; ring++) {
+      const pos = ring === 0 ? -half : half;
+      for (let i = 0; i < sides; i++) {
+        const t = (i / sides) * Math.PI * 2;
+        const c = Math.cos(t) * radius;
+        const s = Math.sin(t) * radius;
+        if (axis === 'x') verts.push({ x: pos, y: c, z: s });
+        else verts.push({ x: c, y: pos, z: s });
+      }
+    }
+    const topCap = [];
+    const botCap = [];
+    for (let i = 0; i < sides; i++) {
+      topCap.push(i);
+      botCap.push(sides + (sides - 1 - i));
+      const next = (i + 1) % sides;
+      faces.push([i, next, sides + next, sides + i]);
+    }
+    faces.push(topCap, botCap);
+    return { verts, faces };
+  }
+
+  // 1. QFP Microprocessor IC Packages
+  const icVerts = [
+    { x: -1, y: -0.22, z: -1 }, { x: 1, y: -0.22, z: -1 },
+    { x: 1, y: -0.22, z: 1 }, { x: -1, y: -0.22, z: 1 },
+    { x: -1, y: 0.22, z: -1 }, { x: 1, y: 0.22, z: -1 },
+    { x: 1, y: 0.22, z: 1 }, { x: -1, y: 0.22, z: 1 }
+  ];
+  const icFaces = [
+    [0, 3, 2, 1], [4, 5, 6, 7],
+    [0, 1, 5, 4], [1, 2, 6, 5], [2, 3, 7, 6], [3, 0, 4, 7]
+  ];
+
+  function drawChip(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.015 + c.phase) * 14;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+    const [ar, ag, ab] = c.accent;
+
+    for (const off of [-0.65, -0.22, 0.22, 0.65]) {
+      drawLine3D({ x: off, y: 0.06, z: -1 }, { x: off, y: 0.06, z: -1.28 }, c, rx, ry, floatY, 'rgba(251,191,36,0.55)', 1.2);
+      drawLine3D({ x: off, y: 0.06, z: 1 }, { x: off, y: 0.06, z: 1.28 }, c, rx, ry, floatY, 'rgba(251,191,36,0.55)', 1.2);
+      drawLine3D({ x: -1, y: 0.06, z: off }, { x: -1.28, y: 0.06, z: off }, c, rx, ry, floatY, 'rgba(251,191,36,0.55)', 1.2);
+      drawLine3D({ x: 1, y: 0.06, z: off }, { x: 1.28, y: 0.06, z: off }, c, rx, ry, floatY, 'rgba(251,191,36,0.55)', 1.2);
+    }
+
+    drawShadedPrism(
+      icVerts, icFaces, c, rx, ry, floatY,
+      (f) => f.faceId === 0
+        ? `rgba(${Math.round(22 * f.light)}, ${Math.round(45 * f.light)}, ${Math.round(80 * f.light)}, ${f.facing ? 0.44 : 0.14})`
+        : `rgba(${Math.round(ar * 0.4 * f.light)}, ${Math.round(ag * 0.4 * f.light)}, ${Math.round(ab * 0.4 * f.light)}, ${f.facing ? 0.32 : 0.1})`,
+      (f) => `rgba(${ar}, ${ag}, ${ab}, ${f.facing ? 0.65 : 0.2})`
+    );
+  }
+
+  // 2. Axial Color-Coded Resistors
+  const resGeo = makeCylinder(0.32, 1.35, 8, 'x');
+  function drawResistor(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.017 + c.phase) * 14;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+
+    drawLine3D({ x: -1.35, y: 0, z: 0 }, { x: -0.68, y: 0, z: 0 }, c, rx, ry, floatY, 'rgba(203,213,225,0.65)', 1.6);
+    drawLine3D({ x: 0.68, y: 0, z: 0 }, { x: 1.35, y: 0, z: 0 }, c, rx, ry, floatY, 'rgba(203,213,225,0.65)', 1.6);
+
+    drawShadedPrism(
+      resGeo.verts, resGeo.faces, c, rx, ry, floatY,
+      (f) => `rgba(${Math.round(180 * f.light)}, ${Math.round(140 * f.light)}, ${Math.round(92 * f.light)}, ${f.facing ? 0.34 : 0.1})`,
+      (f) => `rgba(251, 191, 36, ${f.facing ? 0.55 : 0.18})`
+    );
+
+    // Color-code rings (Red, Violet, Orange, Gold)
+    const bands = [
+      [-0.42, 'rgba(244,63,94,0.75)'],
+      [-0.14, 'rgba(168,85,247,0.75)'],
+      [0.14, 'rgba(249,115,22,0.75)'],
+      [0.44, 'rgba(250,204,21,0.8)']
+    ];
+    for (const [bx, col] of bands) {
+      drawLine3D({ x: bx, y: -0.32, z: 0 }, { x: bx, y: 0.32, z: 0 }, c, rx, ry, floatY, col, 2.2);
+    }
+  }
+
+  // 3. Electrolytic Capacitors
+  const capGeo = makeCylinder(0.45, 1.25, 10, 'y');
+  function drawCapacitor(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.016 + c.phase) * 14;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+    const [ar, ag, ab] = c.accent;
+
+    drawLine3D({ x: -0.18, y: 0.62, z: 0 }, { x: -0.18, y: 1.3, z: 0 }, c, rx, ry, floatY, 'rgba(226,232,240,0.68)', 1.5);
+    drawLine3D({ x: 0.18, y: 0.62, z: 0 }, { x: 0.18, y: 1.15, z: 0 }, c, rx, ry, floatY, 'rgba(226,232,240,0.68)', 1.5);
+
+    drawShadedPrism(
+      capGeo.verts, capGeo.faces, c, rx, ry, floatY,
+      (f) => `rgba(${Math.round(ar * 0.55 * f.light)}, ${Math.round(ag * 0.55 * f.light)}, ${Math.round(ab * 0.55 * f.light)}, ${f.facing ? 0.36 : 0.1})`,
+      (f) => `rgba(${ar}, ${ag}, ${ab}, ${f.facing ? 0.6 : 0.2})`
+    );
+  }
+
+  // 4. Helical Copper Inductor Coils
+  function drawInductor(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.014 + c.phase) * 15;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+
+    drawLine3D({ x: -1.35, y: 0, z: 0 }, { x: -0.9, y: 0, z: 0 }, c, rx, ry, floatY, 'rgba(251,191,36,0.75)', 1.6);
+    drawLine3D({ x: 0.9, y: 0, z: 0 }, { x: 1.35, y: 0, z: 0 }, c, rx, ry, floatY, 'rgba(251,191,36,0.75)', 1.6);
+
+    ctx.beginPath();
+    let started = false;
+    const turns = 5;
+    const steps = 75;
+    for (let i = 0; i <= steps; i++) {
+      const t = i / steps;
+      const angle = t * turns * Math.PI * 2;
+      const lx = -0.9 + t * 1.8;
+      const ly = Math.cos(angle) * 0.36;
+      const lz = Math.sin(angle) * 0.36;
+      const wp = transformPoint({ x: lx, y: ly, z: lz }, c, rx, ry, floatY);
+      const p = project(wp.x, wp.y, wp.z);
+      if (!p) continue;
+      if (!started) { ctx.moveTo(p.x, p.y); started = true; }
+      else ctx.lineTo(p.x, p.y);
+    }
+    ctx.strokeStyle = 'rgba(245, 158, 11, 0.72)';
+    ctx.lineWidth = 2.0;
+    ctx.stroke();
+  }
+
+  // 5. Glowing 3D LEDs
+  const ledBody = makeCylinder(0.38, 0.85, 8, 'y');
+  function drawLED(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.018 + c.phase) * 14;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+    const [ar, ag, ab] = c.accent;
+    const pulse = prefersReducedMotion ? 0.8 : 0.55 + 0.45 * Math.sin(tick * 0.06 + c.phase);
+
+    drawLine3D({ x: -0.15, y: 0.42, z: 0 }, { x: -0.15, y: 1.25, z: 0 }, c, rx, ry, floatY, 'rgba(226,232,240,0.6)', 1.4);
+    drawLine3D({ x: 0.15, y: 0.42, z: 0 }, { x: 0.15, y: 1.05, z: 0 }, c, rx, ry, floatY, 'rgba(226,232,240,0.6)', 1.4);
+
+    drawShadedPrism(
+      ledBody.verts, ledBody.faces, c, rx, ry, floatY,
+      (f) => `rgba(${ar}, ${ag}, ${ab}, ${(f.facing ? 0.35 : 0.12) * pulse})`,
+      (f) => `rgba(${ar}, ${ag}, ${ab}, ${f.facing ? 0.75 : 0.25})`
+    );
+
+    const wp = transformPoint({ x: 0, y: -0.42, z: 0 }, c, rx, ry, floatY);
+    const p = project(wp.x, wp.y, wp.z);
+    if (p) {
+      const grad = ctx.createRadialGradient(p.x, p.y, 1, p.x, p.y, 26 * p.scale);
+      grad.addColorStop(0, `rgba(${ar}, ${ag}, ${ab}, ${0.55 * pulse})`);
+      grad.addColorStop(1, `rgba(${ar}, ${ag}, ${ab}, 0)`);
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 26 * p.scale, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // 6. 3D RF Dipole / Yagi Antenna with Expanding Signal Rings
+  function drawAntenna(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.013 + c.phase) * 12;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+    const [ar, ag, ab] = c.accent;
+
+    // Boom + director elements
+    drawLine3D({ x: 0, y: 1.1, z: 0 }, { x: 0, y: -1.1, z: 0 }, c, rx, ry, floatY, `rgba(${ar},${ag},${ab},0.7)`, 1.8);
+    drawLine3D({ x: -0.9, y: -0.8, z: 0 }, { x: 0.9, y: -0.8, z: 0 }, c, rx, ry, floatY, 'rgba(251,191,36,0.75)', 1.6);
+    drawLine3D({ x: -0.65, y: -0.3, z: 0 }, { x: 0.65, y: -0.3, z: 0 }, c, rx, ry, floatY, `rgba(${ar},${ag},${ab},0.65)`, 1.4);
+    drawLine3D({ x: -0.45, y: 0.2, z: 0 }, { x: 0.45, y: 0.2, z: 0 }, c, rx, ry, floatY, `rgba(${ar},${ag},${ab},0.55)`, 1.3);
+
+    // Expanding RF emission pulse from antenna tip
+    const tipW = transformPoint({ x: 0, y: -1.1, z: 0 }, c, rx, ry, floatY);
+    const tipP = project(tipW.x, tipW.y, tipW.z);
+    if (tipP) {
+      for (let waveIdx = 0; waveIdx < 2; waveIdx++) {
+        const prog = ((tick * 0.014 + waveIdx * 0.5) % 1);
+        const rad = (8 + prog * 36) * tipP.scale;
+        ctx.beginPath();
+        ctx.arc(tipP.x, tipP.y, rad, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(${ar}, ${ag}, ${ab}, ${(1 - prog) * 0.5})`;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      }
+    }
+  }
+
+  // 7. 3D Logic Gate / Digital Block (Extruded AND/Buffer Block)
+  const gateVerts = [
+    { x: -0.8, y: -0.65, z: -0.25 }, { x: 0.2, y: -0.65, z: -0.25 },
+    { x: 0.85, y: -0.25, z: -0.25 }, { x: 0.85, y: 0.25, z: -0.25 },
+    { x: 0.2, y: 0.65, z: -0.25 }, { x: -0.8, y: 0.65, z: -0.25 },
+    { x: -0.8, y: -0.65, z: 0.25 }, { x: 0.2, y: -0.65, z: 0.25 },
+    { x: 0.85, y: -0.25, z: 0.25 }, { x: 0.85, y: 0.25, z: 0.25 },
+    { x: 0.2, y: 0.65, z: 0.25 }, { x: -0.8, y: 0.65, z: 0.25 }
+  ];
+  const gateFaces = [
+    [0, 1, 2, 3, 4, 5],
+    [11, 10, 9, 8, 7, 6],
+    [0, 5, 11, 6], [2, 3, 9, 8], [0, 1, 7, 6], [4, 5, 11, 10]
+  ];
+  function drawLogicGate(c, tick) {
+    const floatY = c.y + Math.sin(tick * 0.015 + c.phase) * 14;
+    const rx = c.rx + (prefersReducedMotion ? 0 : tick * c.sx);
+    const ry = c.ry + (prefersReducedMotion ? 0 : tick * c.sy);
+    const [ar, ag, ab] = c.accent;
+
+    // 2 inputs + 1 output pins
+    drawLine3D({ x: -1.35, y: -0.32, z: 0 }, { x: -0.8, y: -0.32, z: 0 }, c, rx, ry, floatY, 'rgba(34,211,238,0.75)', 1.5);
+    drawLine3D({ x: -1.35, y: 0.32, z: 0 }, { x: -0.8, y: 0.32, z: 0 }, c, rx, ry, floatY, 'rgba(34,211,238,0.75)', 1.5);
+    drawLine3D({ x: 0.85, y: 0, z: 0 }, { x: 1.4, y: 0, z: 0 }, c, rx, ry, floatY, 'rgba(16,185,129,0.85)', 1.6);
+
+    drawShadedPrism(
+      gateVerts, gateFaces, c, rx, ry, floatY,
+      (f) => `rgba(${Math.round(ar * 0.35 * f.light)}, ${Math.round(ag * 0.35 * f.light)}, ${Math.round(ab * 0.35 * f.light)}, ${f.facing ? 0.3 : 0.1})`,
+      (f) => `rgba(${ar}, ${ag}, ${ab}, ${f.facing ? 0.62 : 0.22})`
+    );
+  }
+
+  // Scene layout: balanced around edges & mid-depth so center hero text stays crisp
+  const components = [
+    { kind: 'chip', x: -470, y: -190, z: 240, size: 48, rx: 0.55, ry: 0.4, rz: 0.2, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 0.2 },
+    { kind: 'resistor', x: 510, y: -210, z: 270, size: 42, rx: 0.3, ry: 0.8, rz: -0.35, sx: 0.005, sy: -0.007, accent: [245, 158, 11], phase: 1.1 },
+    { kind: 'capacitor', x: -530, y: 170, z: 300, size: 40, rx: 0.4, ry: 0.2, rz: 0.25, sx: -0.004, sy: 0.009, accent: [56, 189, 248], phase: 2.2 },
+    { kind: 'inductor', x: 480, y: 185, z: 250, size: 44, rx: 0.5, ry: 0.5, rz: 0.3, sx: 0.004, sy: 0.007, accent: [245, 158, 11], phase: 3.1 },
+    { kind: 'led', x: -160, y: -275, z: 360, size: 36, rx: 0.35, ry: 0.7, rz: -0.25, sx: 0.005, sy: 0.008, accent: [16, 185, 129], phase: 0.9 },
+    { kind: 'antenna', x: 220, y: -255, z: 390, size: 44, rx: 0.25, ry: 0.4, rz: 0.18, sx: 0.002, sy: 0.009, accent: [34, 211, 238], phase: 2.7 },
+    { kind: 'logic', x: -240, y: 265, z: 340, size: 42, rx: 0.45, ry: 0.3, rz: -0.15, sx: -0.003, sy: 0.007, accent: [16, 185, 129], phase: 4.1 },
+    { kind: 'chip', x: 205, y: 275, z: 390, size: 42, rx: 0.62, ry: 1.0, rz: -0.2, sx: 0.004, sy: -0.007, accent: [245, 158, 11], phase: 5.0 },
+    { kind: 'led', x: 600, y: -15, z: 370, size: 34, rx: 0.4, ry: 1.1, rz: 0.28, sx: -0.005, sy: 0.008, accent: [245, 158, 11], phase: 1.6 },
+    { kind: 'resistor', x: -610, y: -15, z: 350, size: 38, rx: 0.6, ry: 0.3, rz: 0.4, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 3.9 }
+  ];
+
+  // 3D RF Communication Orbital Rings
   const rfRings = [
-    { x: 0, y: -25, z: 430, radius: 345, tiltX: 1.15, tiltZ: -0.22, spin: 0, speed: 0.003, color: '34, 211, 238', alpha: 0.26, packets: 3 },
-    { x: 0, y: -25, z: 430, radius: 435, tiltX: 1.32, tiltZ: 0.26, spin: 1.2, speed: -0.0022, color: '245, 158, 11', alpha: 0.2, packets: 2 }
+    { x: 0, y: -20, z: 450, radius: 360, tiltX: 1.16, tiltZ: -0.22, spin: 0, speed: 0.003, color: '34, 211, 238', alpha: 0.24, packets: 3 },
+    { x: 0, y: -20, z: 450, radius: 455, tiltX: 1.32, tiltZ: 0.26, spin: 1.2, speed: -0.0022, color: '245, 158, 11', alpha: 0.18, packets: 2 }
   ];
 
   function drawRfRing(ring, tick) {
@@ -199,14 +391,11 @@
     const segments = 80;
     ctx.beginPath();
     let started = false;
-
     for (let i = 0; i <= segments; i++) {
       const theta = (i / segments) * Math.PI * 2 + spin;
       const rot = rotate3D(
         { x: Math.cos(theta) * ring.radius, y: 0, z: Math.sin(theta) * ring.radius },
-        ring.tiltX,
-        0,
-        ring.tiltZ
+        ring.tiltX, 0, ring.tiltZ
       );
       const p = project(rot.x + ring.x, rot.y + ring.y, rot.z + ring.z);
       if (!p) continue;
@@ -214,17 +403,14 @@
       else ctx.lineTo(p.x, p.y);
     }
     ctx.strokeStyle = `rgba(${ring.color}, ${ring.alpha})`;
-    ctx.lineWidth = 1.1;
+    ctx.lineWidth = 1.05;
     ctx.stroke();
 
-    // Orbiting RF data packets
     for (let k = 0; k < ring.packets; k++) {
       const theta = spin * 2.2 + (k * Math.PI * 2) / ring.packets;
       const rot = rotate3D(
         { x: Math.cos(theta) * ring.radius, y: 0, z: Math.sin(theta) * ring.radius },
-        ring.tiltX,
-        0,
-        ring.tiltZ
+        ring.tiltX, 0, ring.tiltZ
       );
       const p = project(rot.x + ring.x, rot.y + ring.y, rot.z + ring.z);
       if (!p) continue;
@@ -235,11 +421,11 @@
     }
   }
 
-  // 3. 3D Sinusoidal RF / Electromagnetic Carrier Waves
+  // 3D Sinusoidal RF Carrier Waves
   const waveBands = [
-    { yBase: 110, zBase: 320, amp: 36, freq: 0.011, speed: 0.045, color: '34, 211, 238', alpha: 0.28 },
-    { yBase: 145, zBase: 460, amp: 28, freq: 0.015, speed: -0.035, color: '16, 185, 129', alpha: 0.22 },
-    { yBase: -170, zBase: 520, amp: 24, freq: 0.009, speed: 0.03, color: '245, 158, 11', alpha: 0.18 }
+    { yBase: 115, zBase: 340, amp: 34, freq: 0.011, speed: 0.045, color: '34, 211, 238', alpha: 0.25 },
+    { yBase: 150, zBase: 470, amp: 26, freq: 0.015, speed: -0.035, color: '16, 185, 129', alpha: 0.2 },
+    { yBase: -165, zBase: 520, amp: 22, freq: 0.009, speed: 0.03, color: '245, 158, 11', alpha: 0.16 }
   ];
 
   function drawRfWave(wave, tick) {
@@ -255,12 +441,12 @@
       else ctx.lineTo(p.x, p.y);
     }
     ctx.strokeStyle = `rgba(${wave.color}, ${wave.alpha})`;
-    ctx.lineWidth = 1.4;
+    ctx.lineWidth = 1.3;
     ctx.stroke();
   }
 
-  // 4. 3D PCB Bus Pulses & Signal Nodes flying through Z-depth
-  const pulses = Array.from({ length: 70 }, () => ({
+  // 3D PCB Bus Pulses flying through Z-depth
+  const pulses = Array.from({ length: 65 }, () => ({
     x: (Math.random() - 0.5) * 1800,
     y: (Math.random() - 0.5) * 1100,
     z: Math.random() * 1200 + 80,
@@ -268,6 +454,16 @@
     size: Math.random() * 1.8 + 0.9,
     color: ['34,211,238', '16,185,129', '251,191,36', '148,163,184'][Math.floor(Math.random() * 4)]
   }));
+
+  const drawers = {
+    chip: drawChip,
+    resistor: drawResistor,
+    capacitor: drawCapacitor,
+    inductor: drawInductor,
+    led: drawLED,
+    antenna: drawAntenna,
+    logic: drawLogicGate
+  };
 
   let tick = 0;
   function render() {
@@ -277,7 +473,6 @@
 
     ctx.clearRect(0, 0, width, height);
 
-    // 3D Signal Nodes & PCB Z-Pulses
     for (const pl of pulses) {
       if (!prefersReducedMotion) {
         pl.z -= pl.speed;
@@ -290,25 +485,30 @@
       const p = project(pl.x, pl.y, pl.z);
       const pTail = project(pl.x, pl.y, pl.z + 24);
       if (!p) continue;
-      const alpha = Math.min(0.75, (1250 - pl.z) / 500);
+      const alpha = Math.min(0.7, (1250 - pl.z) / 500);
       if (pTail) {
         ctx.beginPath();
         ctx.moveTo(p.x, p.y);
         ctx.lineTo(pTail.x, pTail.y);
-        ctx.strokeStyle = `rgba(${pl.color}, ${alpha * 0.45})`;
+        ctx.strokeStyle = `rgba(${pl.color}, ${alpha * 0.42})`;
         ctx.lineWidth = Math.max(0.8, pl.size * p.scale);
         ctx.stroke();
       }
       ctx.beginPath();
-      ctx.arc(p.x, p.y, Math.max(0.8, pl.size * p.scale * 1.3), 0, Math.PI * 2);
+      ctx.arc(p.x, p.y, Math.max(0.8, pl.size * p.scale * 1.25), 0, Math.PI * 2);
       ctx.fillStyle = `rgba(${pl.color}, ${alpha})`;
       ctx.fill();
     }
 
-    // 3D RF Waves, Orbital Rings & Rotating IC Chips
     for (const w of waveBands) drawRfWave(w, tick);
     for (const r of rfRings) drawRfRing(r, tick);
-    for (const chip of chips) drawChip(chip, tick);
+
+    // Draw all 3D ECE components sorted back-to-front
+    const sortedComponents = [...components].sort((a, b) => b.z - a.z);
+    for (const comp of sortedComponents) {
+      const fn = drawers[comp.kind];
+      if (fn) fn(comp, tick);
+    }
 
     if (!prefersReducedMotion) {
       requestAnimationFrame(render);
