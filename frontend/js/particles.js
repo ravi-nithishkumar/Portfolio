@@ -114,8 +114,8 @@
 
   // 3. 3D Tilted Orbital Rings
   const rings = [
-    { x: 0, y: -40, z: 420, radius: 340, tiltX: 1.18, tiltZ: -0.22, spin: 0, speed: 0.0025, color: '167, 139, 250', alpha: 0.18 },
-    { x: 0, y: -40, z: 420, radius: 420, tiltX: 1.32, tiltZ: 0.28, spin: 1.4, speed: -0.0018, color: '244, 114, 182', alpha: 0.13 }
+    { x: 0, y: -40, z: 420, radius: 340, tiltX: 1.18, tiltZ: -0.22, spin: 0, speed: 0.0025, color: '167, 139, 250', alpha: 0.28 },
+    { x: 0, y: -40, z: 420, radius: 420, tiltX: 1.32, tiltZ: 0.28, spin: 1.4, speed: -0.0018, color: '244, 114, 182', alpha: 0.22 }
   ];
 
   // 4. 3D Tumbling Sakura Petals
@@ -179,12 +179,12 @@
       ctx.closePath();
 
       const [r, g, b] = c.hue;
-      const fillAlpha = (face.facingCamera ? 0.16 : 0.06) * face.light;
+      const fillAlpha = (face.facingCamera ? 0.28 : 0.1) * face.light;
       ctx.fillStyle = `rgba(${Math.round(r * face.light)}, ${Math.round(g * face.light)}, ${Math.round(b * face.light)}, ${fillAlpha})`;
       ctx.fill();
 
-      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${face.facingCamera ? 0.36 : 0.12})`;
-      ctx.lineWidth = 0.9;
+      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${face.facingCamera ? 0.56 : 0.2})`;
+      ctx.lineWidth = 1.1;
       ctx.stroke();
     }
   }
@@ -319,7 +319,7 @@
       ctx.moveTo(0, -s * 0.5);
       ctx.bezierCurveTo(s * 0.75, -s * 0.3, s * 0.6, s * 0.7, 0, s * 0.85);
       ctx.bezierCurveTo(-s * 0.6, s * 0.7, -s * 0.75, -s * 0.3, 0, -s * 0.5);
-      ctx.fillStyle = `rgba(${pt.tint}, 0.42)`;
+      ctx.fillStyle = `rgba(${pt.tint}, 0.62)`;
       ctx.fill();
       ctx.restore();
     }
