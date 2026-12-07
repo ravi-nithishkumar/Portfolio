@@ -1,21 +1,24 @@
 /**
- * High-performance Constellation Particle System
- * Features: subtle floating, mouse proximity interaction, smooth fade connections
+ * Refined Executive Constellation Particle System
+ * Crisp HiDPI rendering, calm poised drift, subtle hairline connections, and gentle cursor halo.
  */
-(function() {
+(function () {
   const canvas = document.getElementById('particle-canvas');
   if (!canvas) return;
 
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ctx = canvas.getContext('2d');
-  let width, height;
+  let width = 0;
+  let height = 0;
+  let dpr = 1;
   let particles = [];
-  const particleCount = 65;
-  const maxDistance = 140;
+  const particleCount = 48;
+  const maxDistance = 155;
 
-  let mouse = {
+  const mouse = {
     x: null,
     y: null,
-    radius: 160
+    radius: 170
   };
 
   window.addEventListener('mousemove', (e) => {
@@ -29,8 +32,12 @@
   });
 
   function resize() {
-    width = canvas.width = window.innerWidth;
-    height = canvas.height = window.innerHeight;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = Math.floor(width * dpr);
+    canvas.height = Math.floor(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
 
   window.addEventListener('resize', resize);
@@ -40,14 +47,17 @@
     constructor() {
       this.x = Math.random() * width;
       this.y = Math.random() * height;
-      this.vx = (Math.random() - 0.5) * 0.7;
-      this.vy = (Math.random() - 0.5) * 0.7;
-      this.radius = Math.random() * 2 + 1;
-      this.baseAlpha = Math.random() * 0.5 + 0.2;
-      this.color = Math.random() > 0.4 ? '99, 102, 241' : '6, 182, 212';
+      this.vx = (Math.random() - 0.5) * 0.24;
+      this.vy = (Math.random() - 0.5) * 0.24;
+      this.radius = Math.random() * 1.1 + 0.7;
+      this.baseAlpha = Math.random() * 0.28 + 0.14;
+      // Subtle platinum silver, muted slate-indigo, and soft champagne accents
+      const palette = ['226, 232, 240', '148, 163, 184', '199, 210, 254', '212, 175, 110'];
+      this.color = palette[Math.floor(Math.random() * palette.length)];
     }
 
     update() {
+      if (prefersReducedMotion) return;
       this.x += this.vx;
       this.y += this.vy;
 
@@ -55,30 +65,13 @@
       else if (this.x > width) this.x = 0;
       if (this.y < 0) this.y = height;
       else if (this.y > height) this.y = 0;
-
-      // Mouse interaction
-      if (mouse.x !== null && mouse.y !== null) {
-        const dx = mouse.x - this.x;
-        const dy = mouse.y - this.y;
-        const dist = Math.hypot(dx, dy);
-
-        if (dist < mouse.radius) {
-          const force = (mouse.radius - dist) / mouse.radius;
-          const angle = Math.atan2(dy, dx);
-          this.x -= Math.cos(angle) * force * 2;
-          this.y -= Math.sin(angle) * force * 2;
-        }
-      }
     }
 
     draw() {
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
       ctx.fillStyle = `rgba(${this.color}, ${this.baseAlpha})`;
-      ctx.shadowBlur = 8;
-      ctx.shadowColor = `rgb(${this.color})`;
       ctx.fill();
-      ctx.shadowBlur = 0;
     }
   }
 
@@ -90,27 +83,46 @@
     ctx.clearRect(0, 0, width, height);
 
     for (let i = 0; i < particles.length; i++) {
-      particles[i].update();
-      particles[i].draw();
+      const p1 = particles[i];
+      p1.update();
+      p1.draw();
 
       for (let j = i + 1; j < particles.length; j++) {
-        const dx = particles[i].x - particles[j].x;
-        const dy = particles[i].y - particles[j].y;
+        const p2 = particles[j];
+        const dx = p1.x - p2.x;
+        const dy = p1.y - p2.y;
         const dist = Math.hypot(dx, dy);
 
         if (dist < maxDistance) {
-          const alpha = (1 - dist / maxDistance) * 0.22;
+          const alpha = (1 - dist / maxDistance) * 0.1;
           ctx.beginPath();
-          ctx.moveTo(particles[i].x, particles[i].y);
-          ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = `rgba(99, 102, 241, ${alpha})`;
-          ctx.lineWidth = 1;
+          ctx.moveTo(p1.x, p1.y);
+          ctx.lineTo(p2.x, p2.y);
+          ctx.strokeStyle = `rgba(148, 163, 184, ${alpha})`;
+          ctx.lineWidth = 0.7;
+          ctx.stroke();
+        }
+      }
+
+      if (mouse.x !== null && mouse.y !== null) {
+        const mdx = p1.x - mouse.x;
+        const mdy = p1.y - mouse.y;
+        const mdist = Math.hypot(mdx, mdy);
+        if (mdist < mouse.radius) {
+          const alpha = (1 - mdist / mouse.radius) * 0.18;
+          ctx.beginPath();
+          ctx.moveTo(p1.x, p1.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.strokeStyle = `rgba(199, 210, 254, ${alpha})`;
+          ctx.lineWidth = 0.75;
           ctx.stroke();
         }
       }
     }
 
-    requestAnimationFrame(render);
+    if (!prefersReducedMotion) {
+      requestAnimationFrame(render);
+    }
   }
 
   render();
