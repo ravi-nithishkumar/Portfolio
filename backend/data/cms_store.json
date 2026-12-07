@@ -1,0 +1,2870 @@
+{
+  "admin": {
+    "id": "admin-1",
+    "username": "admin",
+    "email": "ravinithiushkumar2006@gmail.com",
+    "password": "$2b$10$yPUNbJNsyxMnQbZ3nYI4eeHUqOCBUb7qOvwrz/hFslMuYhDVmKdgW",
+    "role": "admin",
+    "lastLogin": "2026-12-07T07:10:12.907Z"
+  },
+  "profile": {
+    "name": "Ravinithishkumar S",
+    "title": "B.E. Electronics and Communication Engineering",
+    "tagline": "Building intelligent solutions with code, creativity and technology.",
+    "bio": "Electronics and Communication Engineering student and software engineer with a strong focus on distributed architectures, AI-driven applications, full-stack systems, and modern web interfaces. Constantly exploring the intersection of embedded hardware, microservices, and reactive user experiences.",
+    "location": "Theni Tamil Nadu, India",
+    "email": "ravinithishkumar2006@gmail.com",
+    "phone": "+91 6383637001",
+    "avatarUrl": "/uploads/1790964027425-796638179.jpeg",
+    "updatedAt": "2026-10-02T18:02:25.659Z"
+  },
+  "hero": {
+    "heading": "Ravinithishkumar S",
+    "subtitle": "ECE Student • Software Developer • AI Enthusiast",
+    "description": "Engineering intelligent distributed systems, scalable web applications, and immersive digital platforms with modern engineering rigor.",
+    "ctaText": "Explore Projects",
+    "ctaUrl": "#projects",
+    "secondaryText": "Get in Touch",
+    "secondaryUrl": "#contact",
+    "heroImage": "/uploads/1790964027425-796638179.jpeg",
+    "heroBackground": "cyber-space",
+    "isVisible": true,
+    "updatedAt": "2026-10-02T18:02:25.661Z"
+  },
+  "about": {
+    "heading": "About Me",
+    "description": "Driven by curiosity and a passion for crafting robust digital tools. I bridge low-level engineering fundamentals from Electronics & Communication with modern full-stack web and cloud architectures.",
+    "currentlyExploring": "Distributed consensus algorithms, WebAssembly compute pipelines, and autonomous AI agents.",
+    "highlights": [
+      "B.E. in Electronics and Communication Engineering",
+      "Proficient in JavaScript (ESNext), TypeScript, Node.js, React, and Python",
+      "Builder of high-throughput web tools, AI telemetry, and open-source applications",
+      "Strong advocate for ultra-low latency, clean architecture, and intuitive UI design"
+    ],
+    "isVisible": true
+  },
+  "education": [
+    {
+      "_id": "75116dbf-96ca-42ae-b7ab-2c607d10ff2e",
+      "id": "75116dbf-96ca-42ae-b7ab-2c607d10ff2e",
+      "degree": "B.E. Electronics and Communication Engineering",
+      "institution": "VSB Engineering College",
+      "startDate": "2024",
+      "endDate": "2028",
+      "status": "Pursuing",
+      "location": "Karur, Tamil Nadu",
+      "description": "",
+      "createdAt": "2026-09-26T09:21:57.700Z",
+      "updatedAt": "2026-09-26T09:21:57.700Z"
+    },
+    {
+      "id": "edu-2",
+      "degree": "SRI VALLI VARADARAJ HR SEC SCHOOL",
+      "institution": "State Board of Higher Secondary Education",
+      "startDate": "2011",
+      "endDate": "2024",
+      "status": "Completed",
+      "description": "Physics, Chemistry, Mathematics, and Computer Science with academic distinction.",
+      "location": "Tamil Nadu, India",
+      "order": 2,
+      "updatedAt": "2026-09-26T09:23:05.228Z"
+    }
+  ],
+  "skills": [
+    {
+      "_id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
+      "id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
+      "name": "C++",
+      "category": "Programming",
+      "icon": "bx-code-alt",
+      "level": 85,
+      "yearsExperience": 2,
+      "description": "",
+      "featured": false,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:28:18.958Z",
+      "updatedAt": "2026-09-28T09:28:18.958Z"
+    },
+    {
+      "_id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+      "id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+      "name": "CSS",
+      "category": "Programming",
+      "icon": "bx-code-alt",
+      "level": 85,
+      "yearsExperience": 2,
+      "description": "",
+      "featured": false,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:27:57.228Z",
+      "updatedAt": "2026-09-28T09:27:57.228Z"
+    },
+    {
+      "_id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+      "id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+      "name": "HTML",
+      "category": "Programming",
+      "icon": "bx-code-alt",
+      "level": 85,
+      "yearsExperience": 2,
+      "description": "",
+      "featured": false,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:27:47.267Z",
+      "updatedAt": "2026-09-28T09:27:47.267Z"
+    },
+    {
+      "_id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
+      "id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
+      "name": "JAVA",
+      "category": "Programming",
+      "icon": "bx-code-alt",
+      "level": 85,
+      "yearsExperience": 2,
+      "description": "",
+      "featured": false,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:27:23.383Z",
+      "updatedAt": "2026-09-28T09:27:33.019Z"
+    },
+    {
+      "id": "skill-5",
+      "name": "Python",
+      "category": "Programming",
+      "icon": "bxl-python",
+      "description": "Data processing, FastAPI microservices, automation scripting",
+      "level": 86,
+      "yearsExperience": 2,
+      "featured": true,
+      "displayOrder": 5,
+      "isEnabled": true
+    }
+  ],
+  "projects": [
+    {
+      "_id": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "id": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "title": "Low-Poly Wooden Crate 3D Modeling – Blender Project",
+      "slug": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "category": "3D Modeling / Computer Graphics",
+      "displayOrder": 0,
+      "shortDescription": "A low-poly 3D wooden crate created in Blender using simple geometry, wooden materials, and basic lighting.",
+      "detailedDescription": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
+      "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
+      "technologies": [
+        "Blender",
+        "Python",
+        "3D Modeling",
+        "Low-Poly Modeling",
+        "Materials",
+        "Lighting",
+        "Camera Animation"
+      ],
+      "techStack": [
+        "Blender",
+        "Python",
+        "3D Modeling",
+        "Low-Poly Modeling",
+        "Materials",
+        "Lighting",
+        "Camera Animation"
+      ],
+      "metrics": [],
+      "githubUrl": "",
+      "liveUrl": "",
+      "demoUrl": "",
+      "image": "/assets/projects/low-poly-crate.png",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-12-07T07:14:15.244Z",
+      "updatedAt": "2026-12-07T07:16:52.318Z"
+    },
+    {
+      "_id": "smart-tourist-safety-system",
+      "id": "smart-tourist-safety-system",
+      "title": "SMART-TOURIST-SAFETY-SYSTEM",
+      "slug": "smart-tourist-safety-system",
+      "category": "AI & Full Stack",
+      "displayOrder": 1,
+      "order": 1,
+      "shortDescription": "Full-stack travel intelligence and emergency response platform featuring real-time risk assessment, geospatial safe corridor mapping, and instant SOS dispatch.",
+      "detailedDescription": "Smart Tourist Safety System is a full-stack real-time travel intelligence and emergency response platform engineered to protect tourists and solo travelers in unfamiliar destinations. It combines dynamic destination risk assessment, interactive geospatial maps with safe corridors and danger zones, automated real-time danger alerts, an AI Travel Safety Advisor copilot, and one-touch emergency SOS routing to police, medical units, and embassies.",
+      "summary": "Full-stack travel intelligence platform featuring real-time risk scoring, geospatial safe zone mapping, automated emergency SOS alerts, and an AI safety advisor.",
+      "image": "/assets/projects/tourist-safety.jpg",
+      "gallery": [
+        "/assets/projects/tourist-safety.jpg"
+      ],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "Express API",
+        "Leaflet Maps",
+        "AI Safety Advisor"
+      ],
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "Express API",
+        "Leaflet Maps",
+        "AI Safety Advisor"
+      ],
+      "metrics": [
+        "Live Threat Telemetry",
+        "Interactive Safe Corridors",
+        "One-Touch SOS Dispatch",
+        "AI Travel Copilot"
+      ],
+      "githubUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+      "liveUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+      "demoUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+      "startDate": "2024",
+      "endDate": "Present",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-09-28T08:56:18.094Z",
+      "updatedAt": "2026-09-28T08:56:18.095Z",
+      "seoTitle": "Smart Tourist Safety System — Real-Time Travel Intelligence & Emergency SOS",
+      "seoDescription": "Full-stack travel security platform featuring interactive hazard maps, risk analysis, emergency SOS dispatch, and AI travel advisory by Ravinithishkumar S."
+    },
+    {
+      "_id": "banking-account-manager",
+      "id": "banking-account-manager",
+      "title": "BANKING-ACCOUNT-MANAGER",
+      "slug": "banking-account-manager",
+      "category": "TypeScript & Fintech",
+      "displayOrder": 2,
+      "shortDescription": "A TypeScript-based banking account management platform handling multi-account balances, real-time transfers, transaction telemetry, and account health monitoring.",
+      "detailedDescription": "A comprehensive TypeScript-based financial ledger and banking account management application. Features real-time double-entry account reconciliation, secure fund transfers with validation guards, interactive currency analytics charts, transaction categorization, and dynamic account health metrics.",
+      "summary": "TypeScript financial management system featuring real-time balance tracking, multi-account fund transfers, and financial telemetry charts.",
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "REST APIs",
+        "Chart.js"
+      ],
+      "techStack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "REST APIs",
+        "Chart.js"
+      ],
+      "metrics": [
+        "Real-Time Ledger",
+        "Multi-Account Sync",
+        "Sub-50ms Transfers"
+      ],
+      "githubUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+      "liveUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+      "demoUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+      "image": "/assets/projects/banking-manager.jpg",
+      "gallery": [
+        "/assets/projects/banking-manager.jpg"
+      ],
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-09-27T15:23:59.092Z",
+      "updatedAt": "2026-09-28T15:35:00.000Z",
+      "order": 2
+    },
+    {
+      "_id": "booking-tickets",
+      "id": "booking-tickets",
+      "title": "CineWave — Movie Ticket Booking",
+      "slug": "booking-tickets",
+      "category": "JavaScript & Web",
+      "displayOrder": 3,
+      "shortDescription": "CineWave is a movie entertainment and ticket-booking web application featuring blockbuster browsing, interactive cinema hall seating maps, and instant digital checkouts.",
+      "detailedDescription": "CineWave is an interactive movie entertainment and seat booking web application engineered with modern JavaScript. Features responsive blockbuster movie carousels, showtime scheduling, an interactive cinema hall seat selector distinguishing VIP and standard tiers, real-time ticket price calculations, and instant digital pass generation.",
+      "summary": "Interactive movie ticket booking platform with real-time cinema hall seating maps, showtime selectors, and digital checkout.",
+      "technologies": [
+        "JavaScript (ESNext)",
+        "HTML5 / CSS3",
+        "Interactive Seat Map",
+        "Express API",
+        "Local Storage"
+      ],
+      "techStack": [
+        "JavaScript (ESNext)",
+        "HTML5 / CSS3",
+        "Interactive Seat Map",
+        "Express API",
+        "Local Storage"
+      ],
+      "metrics": [
+        "Interactive Hall Map",
+        "Instant Seat Locking",
+        "Sub-10ms UI Renders"
+      ],
+      "githubUrl": "https://github.com/ravirio06/booking-tickets",
+      "liveUrl": "https://github.com/ravirio06/booking-tickets",
+      "demoUrl": "https://github.com/ravirio06/booking-tickets",
+      "image": "/assets/projects/cinewave.jpg",
+      "gallery": [
+        "/assets/projects/cinewave.jpg"
+      ],
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-09-27T15:08:21.703Z",
+      "updatedAt": "2026-09-28T15:35:00.000Z",
+      "order": 3
+    },
+    {
+      "id": "niecp-ai",
+      "title": "NIECP-AI",
+      "slug": "niecp-ai",
+      "category": "AI & Enterprise Systems",
+      "displayOrder": 4,
+      "order": 4,
+      "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform accelerating statutory clearances and NSWS single-window workflows.",
+      "detailedDescription": "NIECP-AI (National Industrial Ease, Compliance & Regulatory Intelligence Platform) is an enterprise regulatory intelligence platform engineered to streamline industrial clearances, environmental approvals, and cross-departmental statutory compliance. Features automated application readiness scoring, dynamic multi-stage regulatory roadmaps, an interactive AI Regulatory Copilot, and robust API integration adapters for national single window portals (NSWS / API Setu) with zero-trust IDOR security.",
+      "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
+      "image": "/assets/projects/niecp-ai.jpg",
+      "gallery": [
+        "/assets/projects/niecp-ai.jpg"
+      ],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "AI Copilot",
+        "NSWS API"
+      ],
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "AI Copilot",
+        "NSWS API"
+      ],
+      "metrics": [
+        "7+ Govt Portals Tracked",
+        "Sub-100ms UI Renders",
+        "Zero-Trust Security"
+      ],
+      "githubUrl": "https://github.com/ravirio06/NIECP-AI",
+      "liveUrl": "https://github.com/ravirio06/NIECP-AI",
+      "demoUrl": "https://github.com/ravirio06/NIECP-AI",
+      "startDate": "2024",
+      "endDate": "Present",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-09-27T15:38:00.000Z",
+      "updatedAt": "2026-09-27T15:38:00.000Z",
+      "seoTitle": "NIECP-AI — National Industrial Ease, Compliance & Regulatory Intelligence Platform",
+      "seoDescription": "AI-driven industrial compliance and statutory regulatory intelligence platform engineered by Ravinithishkumar S."
+    },
+    {
+      "id": "buildai",
+      "title": "buildAI",
+      "slug": "buildai",
+      "shortDescription": "AI-assisted code builder and developer copilot designed to streamline software architecture workflows.",
+      "detailedDescription": "buildAI is an intelligent developer acceleration suite leveraging advanced generative models and AST parsing to scaffold full-stack boilerplates, analyze potential security issues, and suggest architecture refactorings in real-time.",
+      "summary": "AI-driven application builder simplifying rapid prototyping and architectural analysis.",
+      "category": "AI & Web",
+      "image": "/assets/projects/neuralpulse.jpg",
+      "gallery": [
+        "/assets/projects/neuralpulse.jpg",
+        "/assets/projects/devcanvas.jpg"
+      ],
+      "technologies": [
+        "React",
+        "AI",
+        "JavaScript",
+        "Node.js",
+        "FastAPI"
+      ],
+      "techStack": [
+        "React",
+        "AI",
+        "JavaScript",
+        "Node.js",
+        "FastAPI"
+      ],
+      "metrics": [
+        "Sub-100ms Inference Streaming",
+        "10+ Scaffolding Blueprints",
+        "Zero Lock-in"
+      ],
+      "githubUrl": "https://github.com/ravirio06/buildAI",
+      "liveUrl": "https://buildai.ravinithish.dev",
+      "demoUrl": "https://buildai.ravinithish.dev",
+      "startDate": "2024",
+      "endDate": "Present",
+      "featured": true,
+      "published": true,
+      "displayOrder": 5,
+      "order": 5,
+      "seoTitle": "buildAI — Autonomous Application Scaffolding",
+      "seoDescription": "Intelligent developer copilot and code generator built with React and AI models."
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-pega",
+      "jobTitle": "National Intern — Workflow Automation & Low-Code Systems",
+      "company": "Pegasystems Worldwide India (with SmartBridge & AICTE)",
+      "location": "India (Virtual / Hybrid)",
+      "startDate": "Aug 2026",
+      "endDate": "Sep 2026",
+      "currentlyWorking": false,
+      "description": "Completed 60 hours of industry-integrated learning with hands-on exposure to enterprise workflow automation, low-code architecture, and real-world project implementation under Certificate ID: PEGA-SW-NIP-2026-231.",
+      "technologies": [
+        "Pegasystems Low-Code",
+        "Workflow Automation",
+        "Enterprise Architecture",
+        "AICTE SmartBridge"
+      ],
+      "isPublished": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "exp-ntcs",
+      "jobTitle": "Embedded Systems Engineering Intern",
+      "company": "New Technology Career Solutions (AICTE & MSME Approved)",
+      "location": "Coimbatore, Tamil Nadu",
+      "startDate": "June 2026",
+      "endDate": "June 2026",
+      "currentlyWorking": false,
+      "description": "Hands-on engineering training in Embedded Systems, microcontroller architectures, sensor interfacing, and hardware-firmware integration under Certificate ID: NTCS26I/T780.",
+      "technologies": [
+        "Embedded Systems",
+        "Microcontrollers",
+        "Arduino IDE",
+        "C / C++",
+        "Sensor Interfacing"
+      ],
+      "isPublished": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "exp-bsnl",
+      "jobTitle": "Industrial Telecommunications Trainee (Inplant)",
+      "company": "Bharat Sanchar Nigam Limited (BSNL), Madurai SSA",
+      "location": "Madurai, Tamil Nadu",
+      "startDate": "June 2025",
+      "endDate": "June 2025",
+      "currentlyWorking": false,
+      "description": "Underwent comprehensive in-plant industrial training in telecom infrastructure, digital secondary switching areas (SSA), optical fiber communication networks, and transmission systems.",
+      "technologies": [
+        "Digital Switching Networks",
+        "Optical Fiber Communications",
+        "Telecom Infrastructure"
+      ],
+      "isPublished": true,
+      "displayOrder": 3
+    }
+  ],
+  "achievements": [],
+  "certificates": [
+    {
+      "id": "cert-sih-niecp-2026",
+      "title": "Smart India Hackathon 2026 — Team Leader (NIECP-AI)",
+      "issuer": "Ministry of Education Innovation Cell (MoE) & AICTE",
+      "issueDate": "September 2026",
+      "credentialId": "SIH26130-TEAM-NEXORA",
+      "credentialUrl": "/uploads/certificates/Shortlisted Teams.pdf",
+      "certificateUrl": "/uploads/certificates/Shortlisted Teams.pdf",
+      "image": "/assets/certificates/niecp-ai-cert.png",
+      "description": "Team Leader of Team Nexora shortlisted for Problem Statement SIH26130 ('Efficiency in streamlining Industrial approval compliance and support to government service') with NIECP-AI.",
+      "displayOrder": 1
+    },
+    {
+      "id": "cert-gcp-genai",
+      "title": "Introduction to Generative AI Studio",
+      "issuer": "Google Cloud & Simplilearn SkillUp",
+      "issueDate": "January 2026",
+      "credentialId": "9745349",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/ai-genai-cert.jpg",
+      "description": "Online specialization covering Google Cloud Generative AI Studio, prompt engineering, and foundational enterprise models.",
+      "displayOrder": 2
+    },
+    {
+      "id": "cert-gcp-bert",
+      "title": "Transformer Models and BERT Architecture",
+      "issuer": "Google Cloud & Simplilearn SkillUp",
+      "issueDate": "January 2026",
+      "credentialId": "9747723",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/ai-genai-cert.jpg",
+      "description": "Specialized training on Transformer architectures, self-attention mechanisms, and bidirectional encoder representations from transformers (BERT).",
+      "displayOrder": 3
+    },
+    {
+      "id": "cert-pega-2026",
+      "title": "Pegasystems National Internship — Workflow Automation & Low-Code",
+      "issuer": "Pegasystems & SmartBridge (AICTE)",
+      "issueDate": "September 2026",
+      "credentialId": "PEGA-SW-NIP-2026-231",
+      "credentialUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+      "description": "60 hours of industry-integrated learning in workflow automation, low-code architecture, and real-world project implementation sponsored by Pegasystems Worldwide India.",
+      "displayOrder": 4
+    },
+    {
+      "id": "cert-cisco-iot",
+      "title": "Introduction to IoT and Digital Transformation",
+      "issuer": "Cisco Networking Academy & EdCreate Foundation",
+      "issueDate": "November 2025",
+      "credentialId": "CISCO-IOT-2025",
+      "credentialUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+      "description": "Certified by Cisco Networking Academy in Internet of Things (IoT) sensors, embedded edge telemetry, and digital transformation architecture.",
+      "displayOrder": 4
+    },
+    {
+      "id": "cert-infosys-java",
+      "title": "Programming using Java",
+      "issuer": "Infosys Springboard",
+      "issueDate": "July 2025",
+      "credentialId": "INFOSYS-JAVA-2025",
+      "credentialUrl": "/uploads/certificates/infosis java.pdf",
+      "certificateUrl": "/uploads/certificates/infosis java.pdf",
+      "description": "Object-oriented programming, data structures, multithreading, and core Java engineering certified by Infosys ETA.",
+      "displayOrder": 5
+    },
+    {
+      "id": "cert-infosys-nlp",
+      "title": "Introduction to Natural Language Processing (NLP)",
+      "issuer": "Infosys Springboard",
+      "issueDate": "July 2025",
+      "credentialId": "INFOSYS-NLP-2025",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "description": "Text preprocessing, tokenization, semantic analysis, vector embeddings, and language modeling fundamentals.",
+      "displayOrder": 6
+    },
+    {
+      "id": "cert-infosys-mdm",
+      "title": "Multidimensional Data Modeling",
+      "issuer": "Infosys Springboard",
+      "issueDate": "July 2025",
+      "credentialId": "INFOSYS-MDM-2025",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "description": "Relational schemas, star and snowflake schemas, OLAP cubes, and dimensional data modeling for analytics.",
+      "displayOrder": 7
+    },
+    {
+      "id": "cert-salesforce-admin",
+      "title": "Salesforce Administrator Explorer",
+      "issuer": "Salesforce & FutureSkills Prime (MeitY - NASSCOM)",
+      "issueDate": "November 2025",
+      "credentialId": "FSP/2025/11/06628",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "description": "Competency standards developed by SSC NASSCOM in collaboration with Salesforce covering CRM administration, user permissions, and cloud workflows.",
+      "displayOrder": 8
+    },
+    {
+      "id": "cert-salesforce-agentforce",
+      "title": "Salesforce Becoming an Agentforce Champion",
+      "issuer": "Salesforce & FutureSkills Prime (MeitY - NASSCOM)",
+      "issueDate": "November 2025",
+      "credentialId": "FSP/2025/11/0096283",
+      "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "description": "Autonomous AI agent design, prompt orchestration, and agentic workflows on Salesforce Agentforce platform.",
+      "displayOrder": 9
+    },
+    {
+      "id": "cert-ntcs-intern",
+      "title": "Embedded Systems Engineering Internship",
+      "issuer": "New Technology Career Solutions (AICTE & MSME)",
+      "issueDate": "June 2026",
+      "credentialId": "NTCS26I/T780",
+      "credentialUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "certificateUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "description": "In-depth industrial internship covering microcontrollers, sensor interfacing, firmware programming, and embedded hardware design.",
+      "displayOrder": 10
+    },
+    {
+      "id": "cert-bsnl-ssa",
+      "title": "BSNL Industrial Telecommunications Certification",
+      "issuer": "Bharat Sanchar Nigam Limited (BSNL)",
+      "issueDate": "June 2025",
+      "credentialId": "BSNL-SSA-201",
+      "credentialUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+      "certificateUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+      "description": "In-plant industrial telecom training spanning digital switching networks, optical fiber communications, and broadband transmission.",
+      "displayOrder": 11
+    },
+    {
+      "id": "cert-cisco-genai",
+      "title": "Beyond the Textbook: Generative AI and Cisco Architecture",
+      "issuer": "Cisco & Pragyan 2025",
+      "issueDate": "February 2025",
+      "credentialId": "CISCO-PRAGYAN-2025",
+      "credentialUrl": "/uploads/certificates/cisco certificate.pdf",
+      "certificateUrl": "/uploads/certificates/cisco certificate.pdf",
+      "description": "Concept to creation workshop covering Generative AI integration with enterprise Cisco network infrastructure.",
+      "displayOrder": 12
+    }
+  ],
+  "resumes": [
+    {
+      "id": "res-1",
+      "title": "RAVINITHISHKUMAR_S_Final_Resume_2024_2028.pdf",
+      "filename": "1790439641364-780755108.pdf",
+      "fileUrl": "/uploads/1790439641364-780755108.pdf",
+      "fileSizeBytes": 70870,
+      "isCurrent": true,
+      "uploadedAt": "2026-09-26T16:20:41.386Z"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "soc-1",
+      "platform": "GitHub",
+      "url": "https://github.com/ravirio06",
+      "icon": "bxl-github",
+      "displayOrder": 1,
+      "isVisible": true
+    },
+    {
+      "id": "soc-2",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ravi-nithishkumar-s-81a246332/",
+      "icon": "bxl-linkedin",
+      "displayOrder": 2,
+      "isVisible": true
+    },
+    {
+      "id": "soc-3",
+      "platform": "Email",
+      "url": "mailto:ravinithishkumar2006@gmail.com",
+      "icon": "bx-envelope",
+      "displayOrder": 3,
+      "isVisible": true
+    }
+  ],
+  "contactMessages": [],
+  "siteSettings": {
+    "siteName": "Ravinithishkumar S — Engineering Portfolio",
+    "logo": "<R/>",
+    "favicon": "/assets/avatar.jpg",
+    "primaryColor": "#6366f1",
+    "secondaryColor": "#06b6d4",
+    "theme": "dark",
+    "contactEmail": "ravinithishkumar.dev@gmail.com",
+    "contactPhone": "+91 98765 43210",
+    "location": "Chennai, Tamil Nadu, India",
+    "footerText": "Engineering scalable distributed architectures, robust backend microservices, and interactive modern web applications.",
+    "copyrightText": "© 2024-2026 Ravinithishkumar S. All rights reserved.",
+    "sectionsOrder": [
+      "hero",
+      "about",
+      "skills",
+      "projects",
+      "terminal-section",
+      "experience",
+      "education",
+      "achievements",
+      "certificates",
+      "contact"
+    ],
+    "enabledSections": {
+      "hero": true,
+      "about": true,
+      "skills": true,
+      "projects": true,
+      "experience": true,
+      "education": true,
+      "achievements": true,
+      "certificates": true,
+      "contact": true,
+      "particles": true,
+      "terminal": true,
+      "audio": true
+    },
+    "emailTemplates": {
+      "adminNotificationSubject": "⚡ New Portfolio Inquiry Received",
+      "visitorConfirmationSubject": "Thank you for reaching out — Ravinithishkumar S",
+      "visitorConfirmationBody": "Hi {name},\n\nThank you for reaching out! I have received your message regarding \"{messageSnippet}\" and will get back to you shortly.\n\nBest regards,\nRavinithishkumar S"
+    },
+    "updatedAt": "2026-09-28T18:13:45.456Z"
+  },
+  "media": [
+    {
+      "_id": "def60346-81f7-445a-ae09-b3b2649a7eeb",
+      "id": "def60346-81f7-445a-ae09-b3b2649a7eeb",
+      "filename": "1790964027425-796638179.jpeg",
+      "originalName": "WhatsApp Image 2026-10-02 at 5.11.17 PM.jpeg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 53046,
+      "url": "/uploads/1790964027425-796638179.jpeg",
+      "createdAt": "2026-10-02T18:00:27.447Z",
+      "updatedAt": "2026-10-02T18:00:27.447Z"
+    },
+    {
+      "id": "med-ai-niecp-cert",
+      "filename": "niecp-ai-cert.png",
+      "originalName": "niecp-ai-cert.png",
+      "mimeType": "image/png",
+      "sizeBytes": 1107833,
+      "url": "/assets/certificates/niecp-ai-cert.png",
+      "createdAt": "2026-09-28T17:15:00.000Z",
+      "updatedAt": "2026-09-28T17:15:00.000Z"
+    },
+    {
+      "id": "med-ai-genai-cert",
+      "filename": "ai-genai-cert.jpg",
+      "originalName": "ai-genai-cert.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 933351,
+      "url": "/assets/certificates/ai-genai-cert.jpg",
+      "createdAt": "2026-09-28T17:15:00.000Z",
+      "updatedAt": "2026-09-28T17:15:00.000Z"
+    },
+    {
+      "id": "med-cert-pega",
+      "filename": "PEGA CERTIFICATE.pdf",
+      "originalName": "PEGA CERTIFICATE.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 3136110,
+      "url": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-gcp",
+      "filename": "GOOGLE CLOUD CERTIFICATE.pdf",
+      "originalName": "GOOGLE CLOUD CERTIFICATE.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 599299,
+      "url": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-cisco-iot",
+      "filename": "CISCO IOT CERTIFICATE.pdf",
+      "originalName": "CISCO IOT CERTIFICATE.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 46773,
+      "url": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-cisco",
+      "filename": "cisco certificate.pdf",
+      "originalName": "cisco certificate.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 309459,
+      "url": "/uploads/certificates/cisco certificate.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-bsnl",
+      "filename": "BSNL CERTIFICATE.pdf",
+      "originalName": "BSNL CERTIFICATE.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 325899,
+      "url": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-ntcs",
+      "filename": "NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "originalName": "NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 148293,
+      "url": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-cert-java",
+      "filename": "infosis java.pdf",
+      "originalName": "infosis java.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 73132,
+      "url": "/uploads/certificates/infosis java.pdf",
+      "createdAt": "2026-09-28T16:10:00.000Z",
+      "updatedAt": "2026-09-28T16:10:00.000Z"
+    },
+    {
+      "id": "med-banking-1",
+      "filename": "banking-manager.jpg",
+      "originalName": "banking-manager.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 250000,
+      "url": "/assets/projects/banking-manager.jpg",
+      "createdAt": "2026-09-28T15:35:00.000Z",
+      "updatedAt": "2026-09-28T15:35:00.000Z"
+    },
+    {
+      "id": "med-cinewave-1",
+      "filename": "cinewave.jpg",
+      "originalName": "cinewave.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 280000,
+      "url": "/assets/projects/cinewave.jpg",
+      "createdAt": "2026-09-28T15:35:00.000Z",
+      "updatedAt": "2026-09-28T15:35:00.000Z"
+    },
+    {
+      "_id": "46e83e18-8008-452e-8825-8a4be172edd8",
+      "id": "46e83e18-8008-452e-8825-8a4be172edd8",
+      "filename": "1790439641364-780755108.pdf",
+      "originalName": "RAVINITHISHKUMAR_S_Final_Resume_2024_2028.pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 70870,
+      "url": "/uploads/1790439641364-780755108.pdf",
+      "createdAt": "2026-09-26T16:20:41.386Z",
+      "updatedAt": "2026-09-26T16:20:41.386Z"
+    },
+    {
+      "_id": "e2db76c8-187a-4423-b512-f81f4b4e09ee",
+      "id": "e2db76c8-187a-4423-b512-f81f4b4e09ee",
+      "filename": "1790409608066-865607335.jpg",
+      "originalName": "IMG_20251208_121929[2] - Copy (2).jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 352043,
+      "url": "/uploads/1790409608066-865607335.jpg",
+      "createdAt": "2026-09-26T08:00:08.085Z",
+      "updatedAt": "2026-09-26T08:00:08.085Z"
+    },
+    {
+      "_id": "fd003dba-ef2c-4ac0-9a00-e18db41a93cd",
+      "id": "fd003dba-ef2c-4ac0-9a00-e18db41a93cd",
+      "filename": "1790404438910-614927377.jpg",
+      "originalName": "test-avatar.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 676579,
+      "url": "/uploads/1790404438910-614927377.jpg",
+      "createdAt": "2026-09-26T06:33:58.937Z",
+      "updatedAt": "2026-09-26T06:33:58.937Z"
+    },
+    {
+      "id": "med-1",
+      "filename": "avatar.jpg",
+      "originalName": "avatar.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 676579,
+      "url": "/assets/avatar.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-2",
+      "filename": "nexstore.jpg",
+      "originalName": "nexstore.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 567457,
+      "url": "/assets/projects/nexstore.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-3",
+      "filename": "neuralpulse.jpg",
+      "originalName": "neuralpulse.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 748317,
+      "url": "/assets/projects/neuralpulse.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-4",
+      "filename": "cryptasync.jpg",
+      "originalName": "cryptasync.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 656604,
+      "url": "/assets/projects/cryptasync.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-5",
+      "filename": "devcanvas.jpg",
+      "originalName": "devcanvas.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 659147,
+      "url": "/assets/projects/devcanvas.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-6",
+      "filename": "cybersentinel.jpg",
+      "originalName": "cybersentinel.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 688529,
+      "url": "/assets/projects/cybersentinel.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    },
+    {
+      "id": "med-7",
+      "filename": "hyperstream.jpg",
+      "originalName": "hyperstream.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 791552,
+      "url": "/assets/projects/hyperstream.jpg",
+      "uploadedAt": "2026-09-26T05:26:51.188Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "7d74f1ed-6a25-4847-8648-c30823f2560b",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: Low-Poly Wooden Crate 3D Modeling – Blender Project",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-07T07:16:52.320Z"
+    },
+    {
+      "id": "a818478b-8b6b-4b5e-bb34-778b741ae72a",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: Low-Poly Wooden Crate 3D Modeling – Blender Project",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-07T07:14:44.360Z"
+    },
+    {
+      "id": "c316f7cb-a869-43f7-8d32-b9847d7cff17",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: **Low-Poly Wooden Crate 3D Modeling – Blender Project** (low-poly-wooden-crate-3d-modeling-blender-project)",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-07T07:14:15.255Z"
+    },
+    {
+      "id": "7e5a57ee-f722-4308-b99f-bc77fde0ae61",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-07T07:10:12.911Z"
+    },
+    {
+      "id": "820fb711-af4c-4860-95ae-f52fa4c2ac5e",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-10-02T18:02:25.663Z"
+    },
+    {
+      "id": "d91af7e2-6bb8-40d3-ae83-f16e055344bd",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-10-02T18:01:23.627Z"
+    },
+    {
+      "id": "9c57b832-d4f3-47d5-9295-7c7415dd3899",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-10-02T18:00:29.902Z"
+    },
+    {
+      "id": "37e8ea42-54b7-4b32-bb61-aac2487034d6",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-10-02T18:00:27.526Z"
+    },
+    {
+      "id": "77f04a96-b0d2-4116-931b-1a52993f4a73",
+      "admin": "admin",
+      "action": "MEDIA_UPLOADED",
+      "details": "Uploaded 1 asset(s) to media library",
+      "ipAddress": "::1",
+      "timestamp": "2026-10-02T18:00:27.452Z"
+    },
+    {
+      "id": "da71a6e8-d094-45a9-a00f-09519fd525e6",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.476Z"
+    },
+    {
+      "id": "bc86b97b-d084-4aff-9b62-de3f02a5efa3",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.459Z"
+    },
+    {
+      "id": "cebf2544-94ea-4c1f-bda9-4ca1bdc17f92",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.442Z"
+    },
+    {
+      "id": "5d76fa67-1b8e-4e23-a8c1-ea63e7358af3",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.432Z"
+    },
+    {
+      "id": "888fb18e-3674-47de-83a8-4ec3daf3b414",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.418Z"
+    },
+    {
+      "id": "ffa2bf31-4676-4843-9af9-bb3216712196",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.409Z"
+    },
+    {
+      "id": "0f2da952-bb09-435a-9a04-5dcd213610b7",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.398Z"
+    },
+    {
+      "id": "ca1cdbea-f5e6-42d1-afe0-2ef1e77bb281",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.385Z"
+    },
+    {
+      "id": "4b776714-9e70-43ac-9ef4-2b11e7e42db6",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T18:13:45.288Z"
+    },
+    {
+      "id": "e7c1dd8f-a0da-402e-b743-89f3b477b64c",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:37.004Z"
+    },
+    {
+      "id": "ff10b9fa-8f65-4ae7-9b41-80cba1fa15cb",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.939Z"
+    },
+    {
+      "id": "d30e1809-cd5e-4e12-ae71-3ee3ea659b77",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.807Z"
+    },
+    {
+      "id": "ff492c78-5058-4b25-b7de-e73388096274",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.735Z"
+    },
+    {
+      "id": "035b8d18-7377-446a-9123-4873ed4afc56",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.694Z"
+    },
+    {
+      "id": "908f6029-6e6a-4967-b441-589f12ed2646",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.659Z"
+    },
+    {
+      "id": "5a05dbf8-ed72-43a9-b88a-e563cd110cac",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.622Z"
+    },
+    {
+      "id": "82154bb6-b70c-458a-be22-90a94bf2b67c",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:36.575Z"
+    },
+    {
+      "id": "22353c9e-42f4-46cb-b420-9c7107d86075",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T17:34:35.989Z"
+    },
+    {
+      "id": "23a59d44-2cad-425f-9c63-b03d88563f73",
+      "admin": "admin",
+      "action": "ACCOUNT_UPDATED",
+      "details": "Updated admin credentials/email",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-09-28T16:25:55.633Z"
+    },
+    {
+      "id": "edd3cd06-26c3-4f70-89da-28fbc9aec5ee",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:25:27.197Z"
+    },
+    {
+      "id": "4d95fa98-57e6-4489-88cc-90ff2fc36571",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:24:45.097Z"
+    },
+    {
+      "id": "fa10cdd2-4f92-4015-98ff-45bf0f485dab",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.981Z"
+    },
+    {
+      "id": "c77da9c7-c45c-4f43-a417-b0b673f34a49",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.971Z"
+    },
+    {
+      "id": "4bd8f400-862c-42fd-a322-bd00ce87b246",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.942Z"
+    },
+    {
+      "id": "6a834aa3-eaa7-4d5b-b782-b3ccca638e24",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.935Z"
+    },
+    {
+      "id": "24c99bf8-e7a9-4ab4-96dc-6672ddbd1ddf",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.918Z"
+    },
+    {
+      "id": "ce7e78ce-295f-4c1d-91fa-06645dba8e53",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.911Z"
+    },
+    {
+      "id": "d69c7c8f-67d4-49dc-a9cc-cac3925216e8",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.903Z"
+    },
+    {
+      "id": "d538a1fe-7a16-4051-bfff-6cd13e0cde40",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.887Z"
+    },
+    {
+      "id": "ba4355f1-4ff5-42a0-82ed-b75d10cddfce",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T16:17:05.801Z"
+    },
+    {
+      "id": "8126dd2e-fa49-4d5e-adca-4fb3367a7144",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:54:02.225Z"
+    },
+    {
+      "id": "28d5c91d-fa18-4991-b52c-029394c064f1",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:48:20.907Z"
+    },
+    {
+      "id": "4fd5a0e0-ae37-4bd8-8698-8f0415e5a452",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.324Z"
+    },
+    {
+      "id": "6ad011f6-eef3-4b4e-9800-4fae6c13ad47",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.315Z"
+    },
+    {
+      "id": "cb1a439e-9d37-43a3-9f5c-b431a797c83b",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.298Z"
+    },
+    {
+      "id": "71f4e1f0-ff27-45c2-a4de-b3d945760ade",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.283Z"
+    },
+    {
+      "id": "604f3d2f-1392-433c-b87b-232ae8ad0b43",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.275Z"
+    },
+    {
+      "id": "42ae8fa9-7ec7-4cfc-a17b-a86a7233d59a",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.255Z"
+    },
+    {
+      "id": "39d493af-2045-48cd-9260-327ce9f3d49d",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.251Z"
+    },
+    {
+      "id": "ba879962-3b5e-45ed-b891-fb1c21ed6c0c",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.243Z"
+    },
+    {
+      "id": "0ba38c50-b0c7-40f9-84cd-c0ba73e63243",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:37:17.151Z"
+    },
+    {
+      "id": "6d855171-9829-436b-9445-9b3e9d2d6307",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.754Z"
+    },
+    {
+      "id": "760562ca-a74e-4e96-b047-2912d5fc3459",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.746Z"
+    },
+    {
+      "id": "9baa2237-a26e-4ad6-9ac6-af8cb0dc2150",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.737Z"
+    },
+    {
+      "id": "3031930e-b1eb-41c1-9d14-0c79b72f6e8e",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.728Z"
+    },
+    {
+      "id": "70a35798-2b01-4798-8883-3b525841f8c7",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.711Z"
+    },
+    {
+      "id": "2fd7ae44-7225-4d5d-992d-ede9da04cd95",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.704Z"
+    },
+    {
+      "id": "71c2b8d5-4793-4b81-9179-fabc3681ac43",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.696Z"
+    },
+    {
+      "id": "50dd5918-4304-4eb3-acc5-4d76a9ad4978",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.680Z"
+    },
+    {
+      "id": "4ce556fb-f5f2-4217-9354-6d3403727906",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T15:28:45.609Z"
+    },
+    {
+      "id": "28d9aca3-e0b9-4b2a-93d4-153d2cc1a2cf",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.419Z"
+    },
+    {
+      "id": "c69259bd-5964-4199-9414-8e72f897a171",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.412Z"
+    },
+    {
+      "id": "299cd0c8-9f2f-4b49-a1c1-a8c7555c67ae",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.400Z"
+    },
+    {
+      "id": "3db0a572-a5fc-4172-bb81-2f91383d9ab3",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.395Z"
+    },
+    {
+      "id": "0f3b100f-898c-4656-95aa-d743fb94354a",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.388Z"
+    },
+    {
+      "id": "e0fdb7b2-0a28-42b6-84d1-81bdafd57a8b",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.382Z"
+    },
+    {
+      "id": "28a2c0a0-65c7-46a5-be68-c46ed36fc949",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.373Z"
+    },
+    {
+      "id": "cdaf2433-efd2-49eb-9f1b-9dc42f8a6821",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.361Z"
+    },
+    {
+      "id": "704210cd-55a7-419e-9e69-3a9aa828388c",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T11:00:04.274Z"
+    },
+    {
+      "id": "7d018b83-8d33-4aed-9265-a5520f8f9e4d",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:22:52.319Z"
+    },
+    {
+      "id": "49c0b629-3915-4014-87ab-eb98e21bc030",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.731Z"
+    },
+    {
+      "id": "5f9244b6-2263-4a50-bec1-7f88ccc55a08",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.709Z"
+    },
+    {
+      "id": "ff4d7292-b541-455f-8930-92ca71fe7bfc",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.682Z"
+    },
+    {
+      "id": "3a279bf1-75d5-480d-ae1c-ec224f07aaf8",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.668Z"
+    },
+    {
+      "id": "91241b8f-c177-4b0b-b18b-b75f4cd5bc4d",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.652Z"
+    },
+    {
+      "id": "929252ca-6c79-4926-bd1d-c680ff85ef4d",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.643Z"
+    },
+    {
+      "id": "ff90d628-7982-4f68-9711-0bbb5b09ca92",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.636Z"
+    },
+    {
+      "id": "699395e8-342d-4df7-babe-24843efaaf91",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.628Z"
+    },
+    {
+      "id": "b3c8c8d1-3bc3-42e2-9dca-e90d6856f843",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T10:03:28.521Z"
+    },
+    {
+      "id": "6a888496-33de-416b-b8c2-fca7b7459d86",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.109Z"
+    },
+    {
+      "id": "7fe7978b-a82f-48a9-be13-d3612bc26888",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.103Z"
+    },
+    {
+      "id": "842a2408-2f9a-418d-b76f-efb703426a25",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.085Z"
+    },
+    {
+      "id": "f52cd863-cd14-4171-bc12-3e38ba249286",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.079Z"
+    },
+    {
+      "id": "c1b4d5d0-6e4b-4316-8321-222e3f60606d",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.074Z"
+    },
+    {
+      "id": "900e8cda-b811-422f-8edd-81112ba0b93a",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.062Z"
+    },
+    {
+      "id": "09fe9a3e-85b9-415e-a6de-bb85e3ab9a1c",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.057Z"
+    },
+    {
+      "id": "b1ad38d6-eafe-4fe9-a015-49dbf955f2eb",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.051Z"
+    },
+    {
+      "id": "b9a5a3e3-5105-45b7-9e8c-e84dfdd80998",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:37:41.017Z"
+    },
+    {
+      "id": "f694c9bf-c995-4e87-99a8-6cf5afbdde03",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:49.029Z"
+    },
+    {
+      "id": "d9f19942-5c3a-46c7-bada-5031356ee8c1",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:49.016Z"
+    },
+    {
+      "id": "72df4d2d-3470-4efa-9e58-32fcec3c4829",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.999Z"
+    },
+    {
+      "id": "a58baa32-9ebf-4362-8ebb-d0765967dd6a",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.985Z"
+    },
+    {
+      "id": "e3a25167-7828-4a6f-8676-d245f93073ad",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.969Z"
+    },
+    {
+      "id": "bd3d156f-c619-4454-b5dc-3e73d3dc8949",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.950Z"
+    },
+    {
+      "id": "f43d120e-bc80-46da-b5dd-816586404fff",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.942Z"
+    },
+    {
+      "id": "6a6d7744-02f9-4890-90c3-409bd2ca45bd",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.918Z"
+    },
+    {
+      "id": "84d58678-5362-4efb-a0a5-e490562f15cf",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:33:48.816Z"
+    },
+    {
+      "id": "5ab73349-463b-480d-afab-8de60a7d9192",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: C++",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:28:18.964Z"
+    },
+    {
+      "id": "b86bd52a-c14c-4880-8137-3b8cdbfbe157",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: CSS",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:57.234Z"
+    },
+    {
+      "id": "1e68ce11-e736-4b3d-bdc2-398e7d4865a3",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: HTML",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:47.278Z"
+    },
+    {
+      "id": "ae26adba-6713-4150-8448-8a98981e5023",
+      "admin": "admin",
+      "action": "SKILL_UPDATED",
+      "details": "Updated skill: JAVA",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:33.029Z"
+    },
+    {
+      "id": "443ef190-311a-443e-a38f-8b67ef903c51",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: JAVA",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:23.389Z"
+    },
+    {
+      "id": "d4afee98-36b6-45df-9491-c8b531291869",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: AI & Machine Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:06.773Z"
+    },
+    {
+      "id": "19ff0f0d-ee71-482e-8bb3-ecde4f90a0f2",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: Docker & Containerization",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:02.773Z"
+    },
+    {
+      "id": "2d558eb7-d492-44ca-b79a-7a97b8dd58dc",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: MongoDB & Mongoose",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:27:00.300Z"
+    },
+    {
+      "id": "88b3ce19-5179-4673-aff1-67586ad7822f",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: Node.js & Express",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:26:55.030Z"
+    },
+    {
+      "id": "b5f8947c-4852-4424-9641-27d1ebcecc52",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T09:26:24.415Z"
+    },
+    {
+      "id": "2fdd9eb5-485f-4372-9299-8f656a15e22e",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:32.001Z"
+    },
+    {
+      "id": "7b7686e8-b5ab-4c57-8abd-036f2508c6cc",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.997Z"
+    },
+    {
+      "id": "c528411c-45c0-4f2a-9261-7b5ca85cbe29",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.972Z"
+    },
+    {
+      "id": "c22a20b1-5566-4dc7-ae87-4e5fe3b4f352",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.966Z"
+    },
+    {
+      "id": "0d36cc9c-f0ad-4eec-abbf-8864bf6c3290",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.951Z"
+    },
+    {
+      "id": "f757cd43-ea1f-4cd4-8940-1ba71de0fe79",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.943Z"
+    },
+    {
+      "id": "5d666533-ecf5-4f70-8072-21d861fa9aa1",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.936Z"
+    },
+    {
+      "id": "5d468e03-7eb1-47b2-8aad-dddab87208f7",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.922Z"
+    },
+    {
+      "id": "3c521cf3-761f-494e-b52f-2f70b381260a",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T08:54:31.842Z"
+    },
+    {
+      "id": "97fcc44d-ec78-414c-9aaf-f945b0877507",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.496Z"
+    },
+    {
+      "id": "d7134d2b-b1c4-4a3f-8241-15b440f9b6ad",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.481Z"
+    },
+    {
+      "id": "8d4095ae-2030-452c-9ac8-63942fc122b1",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.452Z"
+    },
+    {
+      "id": "e05ff527-893d-4d29-a817-d7b8bf70632b",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.436Z"
+    },
+    {
+      "id": "ee0c2c3d-cb3a-4815-8163-cb083c7e7ad5",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.424Z"
+    },
+    {
+      "id": "3c972e14-3d38-4b33-a75a-0d44af071630",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.412Z"
+    },
+    {
+      "id": "19bde451-1baa-46de-a961-5953e9f833df",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.403Z"
+    },
+    {
+      "id": "6e929a84-31a7-459c-805b-79aa4e57ed8d",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.385Z"
+    },
+    {
+      "id": "83d94916-2fdd-4008-8d20-4203861198bd",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:32:03.293Z"
+    },
+    {
+      "id": "73c7c87d-fc1e-4693-8e29-95f2b27e4637",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.992Z"
+    },
+    {
+      "id": "aaf7dd63-953c-4585-9a01-9b9611385d71",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.974Z"
+    },
+    {
+      "id": "d3df325f-40ca-4340-8138-252efb6d06d5",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.935Z"
+    },
+    {
+      "id": "6df40d4f-6693-46aa-8e6a-199372c88247",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.917Z"
+    },
+    {
+      "id": "ce294ed2-30c1-4d6f-b179-be7301171930",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.896Z"
+    },
+    {
+      "id": "ecf56bfd-5452-4463-88e0-0809fdce5ca8",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.876Z"
+    },
+    {
+      "id": "ad9fa6a2-f935-411f-ad27-c480e7ae534f",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.853Z"
+    },
+    {
+      "id": "a7677c09-22e2-4bcd-ae39-07686405dc7a",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.828Z"
+    },
+    {
+      "id": "6fb51d8e-2853-4919-8409-988765ea9cef",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-28T04:06:39.438Z"
+    },
+    {
+      "id": "f13564ae-da43-4110-b4cd-72f46e4043a1",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T16:22:07.129Z"
+    },
+    {
+      "id": "6db5842a-360d-46d8-90eb-89379de6242e",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: BANKING-ACCOUNT-MANAGER",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:26:18.879Z"
+    },
+    {
+      "id": "c958c5a2-1c18-48a8-925d-452620ad5ca7",
+      "admin": "admin",
+      "action": "PROJECT_DUPLICATED",
+      "details": "Duplicated project BANKING-ACCOUNT-MANAGER -> BANKING-ACCOUNT-MANAGER (Copy)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:25:51.443Z"
+    },
+    {
+      "id": "2dfffda3-f9d3-47e5-9dc0-3e5acda15aba",
+      "admin": "admin",
+      "action": "PROJECT_DUPLICATED",
+      "details": "Duplicated project BANKING-ACCOUNT-MANAGER -> BANKING-ACCOUNT-MANAGER (Copy)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:25:31.963Z"
+    },
+    {
+      "id": "b6ee2676-1315-4d44-bb2e-3cb7555415b0",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:25:23.815Z"
+    },
+    {
+      "id": "38c253a1-3726-4492-8e1f-2c8a3f8a1439",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: BANKING-ACCOUNT-MANAGER (banking-account-manager)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:23:59.102Z"
+    },
+    {
+      "id": "6057d730-fcc2-4892-a3ee-057cfc0965bd",
+      "admin": "admin",
+      "action": "CERTIFICATE_CREATED",
+      "details": "Added certificate: cisco certificate",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:19:39.077Z"
+    },
+    {
+      "id": "2f092517-c44f-41eb-a6fb-3b913f73b23f",
+      "admin": "admin",
+      "action": "CERTIFICATE_CREATED",
+      "details": "Added certificate: BSNL CERTIFICATE",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:18:21.285Z"
+    },
+    {
+      "id": "52a1ea53-b56f-48ae-95e7-5c2201bf5a93",
+      "admin": "admin",
+      "action": "CERTIFICATE_UPDATED",
+      "details": "Updated certificate: GOOGLE CLOUD CERTIFICATE",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:16:51.016Z"
+    },
+    {
+      "id": "f439a67f-49ec-4569-a778-34881cc3666f",
+      "admin": "admin",
+      "action": "CERTIFICATE_CREATED",
+      "details": "Added certificate: GOOGLE CLOUD CERTIFICATE",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:16:10.150Z"
+    },
+    {
+      "id": "fe6de90a-e499-4c54-8aa6-51097f3eb01b",
+      "admin": "admin",
+      "action": "MESSAGE_DELETED",
+      "details": "Deleted contact inquiry from Sarah Connor",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:13:55.393Z"
+    },
+    {
+      "id": "4b4a76bd-95c6-45c3-ac3d-f738d44d97ac",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: React.js & Next.js",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:11:52.416Z"
+    },
+    {
+      "id": "0ce8c160-d8bb-48ad-8395-81686cf94191",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: TypeScript",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:11:48.563Z"
+    },
+    {
+      "id": "b4516be7-4d62-4cf9-b853-cd9707cc8890",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: JavaScript (ESNext)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:10:23.101Z"
+    },
+    {
+      "id": "62453d8a-82a5-49a1-95fa-3f0efb36940a",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:09:57.162Z"
+    },
+    {
+      "id": "283b39ec-08b7-4d47-8c89-fc971a6940c9",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: booking-tickets (booking-tickets)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:08:21.711Z"
+    },
+    {
+      "id": "f8e4e61a-1810-4457-b6cf-364401bfa573",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: CyberSentinel Cloud Inspector",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:03:20.516Z"
+    },
+    {
+      "id": "df880716-41ce-40aa-b370-be94178b4400",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: DevCanvas Live Collaboration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:03:16.611Z"
+    },
+    {
+      "id": "f02ab2dd-532d-4bd2-b0d5-79b4f591d6e7",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: CryptaSync Multi-Chain Bridge",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:03:13.467Z"
+    },
+    {
+      "id": "09e64c48-3cfb-4e49-a504-5e4caabdee11",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: NeuralPulse AI Analytics Hub",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:03:10.491Z"
+    },
+    {
+      "id": "125ede01-3490-4117-82be-be0ff7a6abc8",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: NexStore Enterprise Cloud",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:03:07.034Z"
+    },
+    {
+      "id": "d54e9676-4c89-44d9-941c-136e853ef261",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T15:02:33.037Z"
+    },
+    {
+      "id": "8ae420f2-8806-4585-95b1-71ef1bbb7256",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:18:14.872Z"
+    },
+    {
+      "id": "b0e52058-f50e-4220-a752-e386389a6d73",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.636Z"
+    },
+    {
+      "id": "2a67db7a-102a-4a8a-96cb-90f561c22204",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.610Z"
+    },
+    {
+      "id": "ec178254-0a75-4e40-a080-df177d1d2c87",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.571Z"
+    },
+    {
+      "id": "3630b6cd-ab4b-45c6-8df3-9d8c92e1aa0d",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.547Z"
+    },
+    {
+      "id": "188c72c8-c5b1-4874-920e-e5208025ca05",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.527Z"
+    },
+    {
+      "id": "a3ca9c09-851f-4217-94c2-3465d8799abe",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.510Z"
+    },
+    {
+      "id": "d9c3828a-6a39-4c04-a59a-01471979452f",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.490Z"
+    },
+    {
+      "id": "48561a14-1881-43b8-80cf-d19e9dd346de",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.465Z"
+    },
+    {
+      "id": "e6e1a894-7263-446e-819b-ee69abe3cd86",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:14:50.225Z"
+    },
+    {
+      "id": "9b34dbba-2a04-4890-84e3-d48b767a76f1",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.670Z"
+    },
+    {
+      "id": "334f7a53-c4ad-4ee8-bc4e-ecf72716010f",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.656Z"
+    },
+    {
+      "id": "a3bc53bc-b01d-4997-a5ed-dfa7ab8547af",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.643Z"
+    },
+    {
+      "id": "ddd84039-fdaa-4dbc-b141-a6722cb787b8",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.640Z"
+    },
+    {
+      "id": "cb847048-c87c-4132-ab36-301c949fca67",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.617Z"
+    },
+    {
+      "id": "3710999d-7622-467d-a020-12443d8ffaf6",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.609Z"
+    },
+    {
+      "id": "59c8f871-4b48-4705-af8e-86a24ae7b18f",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.602Z"
+    },
+    {
+      "id": "1a8f287e-c228-4e7a-b466-69aa10f5389b",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.586Z"
+    },
+    {
+      "id": "230681d8-4881-4389-a2c5-fa4203fff4c2",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-27T14:06:14.492Z"
+    },
+    {
+      "id": "007dba1f-e39d-4b73-a5a8-364370d04b05",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: DevCanvas Live Collaboration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:48:10.976Z"
+    },
+    {
+      "id": "e4558fd7-294b-47b8-8f82-7540db20d642",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: CyberSentinel Cloud Inspector",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:48:07.975Z"
+    },
+    {
+      "id": "d302805d-3746-45de-b553-e83dd2fd98bc",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: CryptaSync Multi-Chain Bridge",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:48:04.896Z"
+    },
+    {
+      "id": "f204dd29-8646-4ed9-af27-8d2f0a87d9a8",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: NeuralPulse AI Analytics Hub",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:48:02.062Z"
+    },
+    {
+      "id": "98a1822c-0410-4d52-b0a3-43dbe30fbfa6",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: NexStore Enterprise Cloud",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:47:58.306Z"
+    },
+    {
+      "id": "c745ae9c-5616-4f0c-a2fd-d5fa54fee21d",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.871Z"
+    },
+    {
+      "id": "d99fee87-03f6-4a6d-807b-5c5ecd2142d8",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.863Z"
+    },
+    {
+      "id": "999d3e82-4aed-4568-ad1e-7d7734fdeb23",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.846Z"
+    },
+    {
+      "id": "c42a1593-a305-45fc-97ca-13dda224076c",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.830Z"
+    },
+    {
+      "id": "bce1b135-ada8-4122-b0d7-2168eeb051c4",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.820Z"
+    },
+    {
+      "id": "ef7f2b07-f460-4b39-ba09-2eadba850b6d",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.806Z"
+    },
+    {
+      "id": "893c6a47-057a-4c6e-9ecb-c2d2b4d2f72c",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.797Z"
+    },
+    {
+      "id": "40533adb-528a-431a-84e4-4f099f45d356",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.787Z"
+    },
+    {
+      "id": "e19a4cec-94b7-4383-84be-03c00ba9e35f",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:32:15.694Z"
+    },
+    {
+      "id": "5f04aeec-9d63-4018-bb7f-d5e1b1c41091",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.280Z"
+    },
+    {
+      "id": "e03c619b-f747-4076-b1f6-193fcae60e7a",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.276Z"
+    },
+    {
+      "id": "fddc5078-3a85-4e89-9fb7-fc41c45bdf06",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.251Z"
+    },
+    {
+      "id": "c02fac97-d10b-4965-8b44-a9af95219b4a",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.242Z"
+    },
+    {
+      "id": "68370856-4119-4ea8-8684-7546ff7e2457",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.235Z"
+    },
+    {
+      "id": "a0ec4da2-4baa-427e-86e4-cec2fd3e45a1",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.230Z"
+    },
+    {
+      "id": "47e6032b-5cf2-4861-b69d-0c2c3edf86d8",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.224Z"
+    },
+    {
+      "id": "b9075c39-6f13-471d-b8fc-e0566741ee89",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.218Z"
+    },
+    {
+      "id": "49fa540b-c0f0-4382-81e0-813630e27cbf",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:30:06.146Z"
+    },
+    {
+      "id": "33f377d6-a05d-448c-895a-71846fbdce6b",
+      "admin": "admin",
+      "action": "SOCIAL_LINK_DELETED",
+      "details": "Deleted social link: Email",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:21:30.253Z"
+    },
+    {
+      "id": "7e621ab8-c21b-4093-99b9-cbedd31c9a03",
+      "admin": "admin",
+      "action": "SOCIAL_LINK_DELETED",
+      "details": "Deleted social link: X / Twitter",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:21:27.778Z"
+    },
+    {
+      "id": "6fcdd21e-ad82-4325-a237-16b0ae399e64",
+      "admin": "admin",
+      "action": "SOCIAL_LINK_DELETED",
+      "details": "Deleted social link: LinkedIn",
+      "ipAddress": "::1",
+      "timestamp": "2026-09-26T16:21:25.366Z"
+    }
+  ],
+  "seoSettings": {
+    "siteTitle": "RAVINITHISHKUMAR S | Full-Stack & AI Systems Architect",
+    "metaDescription": "Production-ready full-stack portfolio for Ravinithishkumar S. Explore featured projects, engineering skills, and system architectures.",
+    "keywords": "Ravinithishkumar S, Software Engineer, Electronics and Communication Engineering, Full Stack Developer, Node.js, React, AI",
+    "author": "RAVINITHISHKUMAR S",
+    "ogTitle": "Ravinithishkumar S — Portfolio & Engineering Console",
+    "ogDescription": "Building intelligent solutions with code, creativity, and technology.",
+    "ogImage": "/assets/avatar.jpg",
+    "twitterCardImage": "/assets/avatar.jpg",
+    "favicon": "/assets/avatar.jpg",
+    "updatedAt": "2026-09-28T18:13:45.474Z"
+  },
+  "messages": [
+    {
+      "_id": "c52999f1-391f-4f88-9e04-3091367f0c47",
+      "id": "c52999f1-391f-4f88-9e04-3091367f0c47",
+      "name": "ravi",
+      "email": "ravinithishkumar2006@gmail.com",
+      "message": "hiihow are you",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+      "status": "new",
+      "createdAt": "2026-10-02T18:03:07.018Z",
+      "updatedAt": "2026-10-02T18:03:07.018Z"
+    },
+    {
+      "_id": "94a58a70-1fbb-42db-9864-715858ea2426",
+      "id": "94a58a70-1fbb-42db-9864-715858ea2426",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T18:13:45.313Z",
+      "updatedAt": "2026-09-28T18:13:45.313Z"
+    },
+    {
+      "_id": "0994f2e6-5dcf-48a6-b555-93b5693a531c",
+      "id": "0994f2e6-5dcf-48a6-b555-93b5693a531c",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T17:34:36.161Z",
+      "updatedAt": "2026-09-28T17:34:36.161Z"
+    },
+    {
+      "_id": "a6fcc9d4-20c7-473b-9f66-9f4c87f7ccc2",
+      "id": "a6fcc9d4-20c7-473b-9f66-9f4c87f7ccc2",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T16:17:05.837Z",
+      "updatedAt": "2026-09-28T16:17:05.837Z"
+    },
+    {
+      "_id": "23839a91-d252-4a0b-8097-f8d03a51a5b9",
+      "id": "23839a91-d252-4a0b-8097-f8d03a51a5b9",
+      "name": "Alex Chen",
+      "email": "alex.chen@example.com",
+      "message": "Incredible portfolio and sleek cyber aesthetics! Interested in collaboration.",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.9549",
+      "status": "new",
+      "createdAt": "2026-09-28T15:49:53.102Z",
+      "updatedAt": "2026-09-28T15:49:53.102Z"
+    },
+    {
+      "_id": "7f22ec03-8668-4fa1-b5eb-694ce02e9b89",
+      "id": "7f22ec03-8668-4fa1-b5eb-694ce02e9b89",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T15:37:17.185Z",
+      "updatedAt": "2026-09-28T15:37:17.185Z"
+    },
+    {
+      "_id": "412355c2-015b-4896-b593-fe4c80529882",
+      "id": "412355c2-015b-4896-b593-fe4c80529882",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T15:28:45.639Z",
+      "updatedAt": "2026-09-28T15:28:45.639Z"
+    },
+    {
+      "_id": "a78704d6-bd1d-4726-8f64-2eb155be7a90",
+      "id": "a78704d6-bd1d-4726-8f64-2eb155be7a90",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T11:00:04.309Z",
+      "updatedAt": "2026-09-28T11:00:04.309Z"
+    },
+    {
+      "_id": "6f822c5e-078d-44b4-a956-a127f8c3936f",
+      "id": "6f822c5e-078d-44b4-a956-a127f8c3936f",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T10:03:28.564Z",
+      "updatedAt": "2026-09-28T10:03:28.564Z"
+    },
+    {
+      "_id": "9f7cd12d-3da0-4fe7-b756-d7a4fc6f6351",
+      "id": "9f7cd12d-3da0-4fe7-b756-d7a4fc6f6351",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T09:37:41.030Z",
+      "updatedAt": "2026-09-28T09:37:41.030Z"
+    },
+    {
+      "_id": "7a02dd4d-9c58-40fd-ab81-a6527d83d144",
+      "id": "7a02dd4d-9c58-40fd-ab81-a6527d83d144",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T09:33:48.845Z",
+      "updatedAt": "2026-09-28T09:33:48.845Z"
+    },
+    {
+      "_id": "5b51aac1-29ae-4528-b4fc-ac8d5cb61f61",
+      "id": "5b51aac1-29ae-4528-b4fc-ac8d5cb61f61",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T08:54:31.869Z",
+      "updatedAt": "2026-09-28T08:54:31.869Z"
+    },
+    {
+      "_id": "1876b306-952c-4c02-b993-d2d1264e1743",
+      "id": "1876b306-952c-4c02-b993-d2d1264e1743",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T04:32:03.334Z",
+      "updatedAt": "2026-09-28T04:32:03.334Z"
+    },
+    {
+      "_id": "a1a0eeb8-0d93-4afb-b88d-e424f7e3ee41",
+      "id": "a1a0eeb8-0d93-4afb-b88d-e424f7e3ee41",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-28T04:06:39.585Z",
+      "updatedAt": "2026-09-28T04:06:39.585Z"
+    },
+    {
+      "_id": "4966e0f2-189b-4ef2-b1b8-95b28a4f38ac",
+      "id": "4966e0f2-189b-4ef2-b1b8-95b28a4f38ac",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-27T14:14:50.287Z",
+      "updatedAt": "2026-09-27T14:14:50.287Z"
+    },
+    {
+      "_id": "0e0f7933-15e6-45a5-acfb-59d3fa96f01a",
+      "id": "0e0f7933-15e6-45a5-acfb-59d3fa96f01a",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-27T14:06:14.539Z",
+      "updatedAt": "2026-09-27T14:06:14.539Z"
+    },
+    {
+      "_id": "f0f97747-acfa-4bc1-9f2d-b51606eecba5",
+      "id": "f0f97747-acfa-4bc1-9f2d-b51606eecba5",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T16:32:15.722Z",
+      "updatedAt": "2026-09-26T16:32:15.722Z"
+    },
+    {
+      "_id": "679d6ef7-fb62-4a1f-8563-7c0cf239a764",
+      "id": "679d6ef7-fb62-4a1f-8563-7c0cf239a764",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T16:30:06.177Z",
+      "updatedAt": "2026-09-26T16:30:06.177Z"
+    },
+    {
+      "_id": "aea6e74d-4b6b-4356-bf11-b11d84e038de",
+      "id": "aea6e74d-4b6b-4356-bf11-b11d84e038de",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T15:59:51.142Z",
+      "updatedAt": "2026-09-26T15:59:51.142Z"
+    },
+    {
+      "_id": "d89de483-7dfe-40fe-a7ab-ec21261e879b",
+      "id": "d89de483-7dfe-40fe-a7ab-ec21261e879b",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T15:54:25.836Z",
+      "updatedAt": "2026-09-26T15:54:25.836Z"
+    },
+    {
+      "_id": "50fd3eee-002e-4ebc-8487-f636fcff4f7d",
+      "id": "50fd3eee-002e-4ebc-8487-f636fcff4f7d",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T10:47:02.946Z",
+      "updatedAt": "2026-09-26T10:47:02.946Z"
+    },
+    {
+      "_id": "ef2a4b9b-70a8-434a-aa2c-41f9161133c0",
+      "id": "ef2a4b9b-70a8-434a-aa2c-41f9161133c0",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T10:34:04.023Z",
+      "updatedAt": "2026-09-26T10:34:04.023Z"
+    },
+    {
+      "_id": "8600eaab-4cc8-4dcf-90d6-4d72e0ef0c52",
+      "id": "8600eaab-4cc8-4dcf-90d6-4d72e0ef0c52",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T10:08:35.001Z",
+      "updatedAt": "2026-09-26T10:08:35.001Z"
+    },
+    {
+      "_id": "71d05475-1006-415b-8a5d-e9bd410f2b6b",
+      "id": "71d05475-1006-415b-8a5d-e9bd410f2b6b",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T09:08:14.579Z",
+      "updatedAt": "2026-09-26T09:08:14.579Z"
+    },
+    {
+      "_id": "f6469b05-ecb7-4b7e-a2e4-093e120b9f45",
+      "id": "f6469b05-ecb7-4b7e-a2e4-093e120b9f45",
+      "name": "ravi",
+      "email": "ravinithishkumar2006@gmail.com",
+      "message": "hello",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 Edg/153.0.0.0",
+      "status": "new",
+      "createdAt": "2026-09-26T08:27:09.529Z",
+      "updatedAt": "2026-09-26T08:27:09.529Z"
+    },
+    {
+      "_id": "a205789f-eacf-4cd0-97f7-c361f8521426",
+      "id": "a205789f-eacf-4cd0-97f7-c361f8521426",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T08:21:34.984Z",
+      "updatedAt": "2026-09-26T08:21:34.984Z"
+    },
+    {
+      "_id": "cd723f5b-3995-4f28-95dd-873c30948587",
+      "id": "cd723f5b-3995-4f28-95dd-873c30948587",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T07:57:29.636Z",
+      "updatedAt": "2026-09-26T07:57:29.636Z"
+    },
+    {
+      "_id": "255c788c-3199-4050-9217-2a5a3ecb8c40",
+      "id": "255c788c-3199-4050-9217-2a5a3ecb8c40",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-09-26T05:29:53.014Z",
+      "updatedAt": "2026-09-26T05:29:53.014Z"
+    }
+  ]
+}

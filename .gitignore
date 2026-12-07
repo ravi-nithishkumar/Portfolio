@@ -18,3 +18,15 @@ logs/
 # OS Artifacts
 .DS_Store
 Thumbs.db
+
+# Stray / Personal / Unreferenced Files
+backend/src/utils/3D project
+backend/uploads/certificates/*
+!backend/uploads/certificates/BSNL CERTIFICATE.pdf
+!backend/uploads/certificates/cisco certificate.pdf
+!backend/uploads/certificates/CISCO IOT CERTIFICATE.pdf
+!backend/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf
+!backend/uploads/certificates/infosis java.pdf
+!backend/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf
+!backend/uploads/certificates/PEGA CERTIFICATE.pdf
+!backend/uploads/certificates/Shortlisted Teams.pdf
