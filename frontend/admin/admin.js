@@ -184,7 +184,7 @@
       btn.addEventListener('click', async () => {
         try {
           await api('/auth/logout', { method: 'POST' });
-        } catch (e) {}
+        } catch (e) { }
         handleLogout();
         showToast('Logged out of Admin CMS.', 'info');
       });
@@ -382,7 +382,7 @@
           `).join('');
         }
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function updateNotificationBadges(unread) {
@@ -403,7 +403,7 @@
       if (res.ok && res.data.success) {
         updateNotificationBadges(res.data.data.unreadMessages);
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   /* 2. PROFILE */
@@ -422,7 +422,7 @@
         document.getElementById('profile-avatar-url').value = p.avatarUrl || '';
         document.getElementById('profile-avatar-preview').src = p.avatarUrl || '/assets/avatar.jpg';
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   const profileForm = document.getElementById('profile-form');
@@ -472,7 +472,7 @@
     try {
       const localUrl = URL.createObjectURL(file);
       if (previewEl) previewEl.src = localUrl;
-    } catch (e) {}
+    } catch (e) { }
 
     // Loading indicator
     if (profileUploadText) profileUploadText.textContent = 'Uploading...';
@@ -605,7 +605,7 @@
         document.getElementById('hero-image').value = h.heroImage || '';
         document.getElementById('hero-visible').checked = h.isVisible !== false;
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   const heroForm = document.getElementById('hero-form');
@@ -645,7 +645,7 @@
         document.getElementById('about-highlights').value = (a.highlights || []).join('\n');
         document.getElementById('about-visible').checked = a.isVisible !== false;
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   const aboutForm = document.getElementById('about-form');
@@ -1505,8 +1505,8 @@
         <td style="font-family: var(--font-code); font-size: 0.8rem;">${(r.fileSizeBytes / 1024).toFixed(1)} KB</td>
         <td>
           ${r.isCurrent
-            ? "<span class='badge badge-published'><i class='bx bx-check-circle'></i> Active Resume</span>"
-            : "<button class='btn btn-secondary btn-sm' onclick=\"window.cms.setActiveResume('" + (r.id || r._id) + "')\">Set as Active</button>"}
+        ? "<span class='badge badge-published'><i class='bx bx-check-circle'></i> Active Resume</span>"
+        : "<button class='btn btn-secondary btn-sm' onclick=\"window.cms.setActiveResume('" + (r.id || r._id) + "')\">Set as Active</button>"}
         </td>
         <td style="font-family: var(--font-code); font-size: 0.8rem; color: var(--text-muted);">${new Date(r.createdAt || Date.now()).toLocaleDateString()}</td>
         <td>
@@ -1790,7 +1790,7 @@
         document.getElementById('seo-og-desc').value = s.ogDescription || '';
         document.getElementById('seo-og-image').value = s.ogImage || '';
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   const seoForm = document.getElementById('seo-form');
@@ -1843,7 +1843,7 @@
         currentSectionsOrder = s.sectionsOrder || ['hero', 'about', 'skills', 'projects', 'terminal-section', 'experience', 'education', 'achievements', 'certificates', 'contact'];
         renderSectionsOrderList();
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function renderSectionsOrderList() {
@@ -1953,8 +1953,8 @@
         <div class="media-card">
           <div class="media-preview-box">
             ${isImg
-              ? `<img src="${m.url}" alt="${escapeHtml(m.filename)}">`
-              : `<i class='bx bxs-file-pdf' style="font-size: 3rem; color: var(--accent-rose);"></i>`}
+          ? `<img src="${m.url}" alt="${escapeHtml(m.filename)}">`
+          : `<i class='bx bxs-file-pdf' style="font-size: 3rem; color: var(--accent-rose);"></i>`}
           </div>
           <div class="media-info">
             <div class="media-filename" title="${escapeHtml(m.originalName || m.filename)}">${escapeHtml(m.originalName || m.filename)}</div>
