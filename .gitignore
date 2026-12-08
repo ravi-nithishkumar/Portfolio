@@ -22,6 +22,11 @@ Thumbs.db
 # Stray / Personal / Unreferenced Files
 low-poly-crate-github/
 basic-3d-bounce-github/
+basic-3d-bounce-project.zip
+simple-model-orbit-github/
+simple-model-orbit-project.zip
+material-and-light-github/
+material-and-light-project.zip
 backend/src/utils/3D project
 backend/uploads/certificates/*
 !backend/uploads/certificates/BSNL CERTIFICATE.pdf
