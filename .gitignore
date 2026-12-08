@@ -20,6 +20,7 @@ logs/
 Thumbs.db
 
 # Stray / Personal / Unreferenced Files
+low-poly-crate-github/
 backend/src/utils/3D project
 backend/uploads/certificates/*
 !backend/uploads/certificates/BSNL CERTIFICATE.pdf
