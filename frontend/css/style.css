@@ -2024,18 +2024,20 @@ section {
 .cert-image-banner {
   position: relative;
   width: 100%;
-  height: 150px;
+  height: 185px;
   border-radius: var(--radius-md);
   overflow: hidden;
   margin-bottom: var(--space-4);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(10, 15, 30, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.85));
+  padding: 6px;
 }
 
 .cert-image-banner img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 6px;
   transition: transform var(--transition-base);
   display: block;
 }

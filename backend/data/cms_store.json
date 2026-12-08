@@ -486,7 +486,7 @@
       "credentialId": "9745349",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
-      "image": "/assets/certificates/ai-genai-cert.jpg",
+      "image": "/assets/certificates/cert-gcp-genai.png",
       "description": "Online specialization covering Google Cloud Generative AI Studio, prompt engineering, and foundational enterprise models.",
       "displayOrder": 2
     },
@@ -498,7 +498,7 @@
       "credentialId": "9747723",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
-      "image": "/assets/certificates/ai-genai-cert.jpg",
+      "image": "/assets/certificates/cert-gcp-bert.png",
       "description": "Specialized training on Transformer architectures, self-attention mechanisms, and bidirectional encoder representations from transformers (BERT).",
       "displayOrder": 3
     },
@@ -510,6 +510,7 @@
       "credentialId": "PEGA-SW-NIP-2026-231",
       "credentialUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-pega-2026.png",
       "description": "60 hours of industry-integrated learning in workflow automation, low-code architecture, and real-world project implementation sponsored by Pegasystems Worldwide India.",
       "displayOrder": 4
     },
@@ -521,6 +522,7 @@
       "credentialId": "CISCO-IOT-2025",
       "credentialUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-cisco-iot.png",
       "description": "Certified by Cisco Networking Academy in Internet of Things (IoT) sensors, embedded edge telemetry, and digital transformation architecture.",
       "displayOrder": 4
     },
@@ -532,6 +534,7 @@
       "credentialId": "INFOSYS-JAVA-2025",
       "credentialUrl": "/uploads/certificates/infosis java.pdf",
       "certificateUrl": "/uploads/certificates/infosis java.pdf",
+      "image": "/assets/certificates/cert-infosys-java.png",
       "description": "Object-oriented programming, data structures, multithreading, and core Java engineering certified by Infosys ETA.",
       "displayOrder": 5
     },
@@ -543,6 +546,7 @@
       "credentialId": "INFOSYS-NLP-2025",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-infosys-nlp.png",
       "description": "Text preprocessing, tokenization, semantic analysis, vector embeddings, and language modeling fundamentals.",
       "displayOrder": 6
     },
@@ -554,6 +558,7 @@
       "credentialId": "INFOSYS-MDM-2025",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-infosys-mdm.png",
       "description": "Relational schemas, star and snowflake schemas, OLAP cubes, and dimensional data modeling for analytics.",
       "displayOrder": 7
     },
@@ -565,6 +570,7 @@
       "credentialId": "FSP/2025/11/06628",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-salesforce-admin.png",
       "description": "Competency standards developed by SSC NASSCOM in collaboration with Salesforce covering CRM administration, user permissions, and cloud workflows.",
       "displayOrder": 8
     },
@@ -576,6 +582,7 @@
       "credentialId": "FSP/2025/11/0096283",
       "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-salesforce-agentforce.png",
       "description": "Autonomous AI agent design, prompt orchestration, and agentic workflows on Salesforce Agentforce platform.",
       "displayOrder": 9
     },
@@ -587,6 +594,7 @@
       "credentialId": "NTCS26I/T780",
       "credentialUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
       "certificateUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+      "image": "/assets/certificates/cert-ntcs-intern.png",
       "description": "In-depth industrial internship covering microcontrollers, sensor interfacing, firmware programming, and embedded hardware design.",
       "displayOrder": 10
     },
@@ -598,6 +606,7 @@
       "credentialId": "BSNL-SSA-201",
       "credentialUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
       "certificateUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+      "image": "/assets/certificates/cert-bsnl-ssa.png",
       "description": "In-plant industrial telecom training spanning digital switching networks, optical fiber communications, and broadband transmission.",
       "displayOrder": 11
     },
@@ -609,6 +618,7 @@
       "credentialId": "CISCO-PRAGYAN-2025",
       "credentialUrl": "/uploads/certificates/cisco certificate.pdf",
       "certificateUrl": "/uploads/certificates/cisco certificate.pdf",
+      "image": "/assets/certificates/cert-cisco-genai.png",
       "description": "Concept to creation workshop covering Generative AI integration with enterprise Cisco network infrastructure.",
       "displayOrder": 12
     }
