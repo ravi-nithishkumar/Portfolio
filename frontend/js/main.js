@@ -240,19 +240,66 @@ function applyDynamicProjects(projects) {
   attachProjectModalTriggers();
 }
 
+const LANGUAGE_DEVICON_MAP = {
+  'c++': 'devicon-cplusplus-plain colored',
+  cpp: 'devicon-cplusplus-plain colored',
+  c: 'devicon-c-plain colored',
+  css: 'devicon-css3-plain colored',
+  css3: 'devicon-css3-plain colored',
+  html: 'devicon-html5-plain colored',
+  html5: 'devicon-html5-plain colored',
+  java: 'devicon-java-plain colored',
+  python: 'devicon-python-plain colored',
+  javascript: 'devicon-javascript-plain colored',
+  js: 'devicon-javascript-plain colored',
+  typescript: 'devicon-typescript-plain colored',
+  ts: 'devicon-typescript-plain colored',
+  react: 'devicon-react-original colored',
+  'react.js': 'devicon-react-original colored',
+  'node.js': 'devicon-nodejs-plain colored',
+  nodejs: 'devicon-nodejs-plain colored',
+  express: 'devicon-express-original',
+  mongodb: 'devicon-mongodb-plain colored',
+  mysql: 'devicon-mysql-plain colored',
+  firebase: 'devicon-firebase-plain colored',
+  pytorch: 'devicon-pytorch-original colored',
+  opencv: 'devicon-opencv-plain colored',
+  fastapi: 'devicon-fastapi-plain colored',
+  git: 'devicon-git-plain colored',
+  github: 'devicon-github-original',
+  arduino: 'devicon-arduino-plain colored',
+  figma: 'devicon-figma-plain colored',
+  blender: 'devicon-blender-original colored',
+  docker: 'devicon-docker-plain colored',
+  tailwind: 'devicon-tailwindcss-original colored'
+};
+
+function resolveSkillIconHtml(skill, fontSize = '1.55rem') {
+  const rawIcon = (skill.icon || '').trim();
+  const isGeneric = !rawIcon || rawIcon === 'bx-code-alt' || rawIcon === 'bx-code';
+  if (rawIcon.startsWith('devicon-')) {
+    return `<i class="${escapeHtml(rawIcon)}" style="font-size: ${fontSize}; line-height: 1;"></i>`;
+  }
+  const key = (skill.name || '').trim().toLowerCase();
+  if (LANGUAGE_DEVICON_MAP[key] && (isGeneric || rawIcon === 'bxl-python')) {
+    return `<i class="${LANGUAGE_DEVICON_MAP[key]}" style="font-size: ${fontSize}; line-height: 1;"></i>`;
+  }
+  const iconClass = rawIcon.startsWith('b') ? rawIcon : (rawIcon ? `bxl-${rawIcon}` : 'bx-code-alt');
+  return `<i class='bx ${escapeHtml(iconClass)}' style="font-size: ${fontSize}; color: var(--accent-cyan);"></i>`;
+}
+
 function applyDynamicSkills(skills) {
   const container = document.getElementById('skills-grid-container');
   if (!container) return;
 
   container.innerHTML = skills.map(s => {
     const cat = (s.category || 'other').toLowerCase();
-    const iconClass = s.icon?.startsWith('b') ? s.icon : (s.icon ? `bxl-${s.icon}` : 'bx-code-alt');
 
     return `
       <div class="glass-card skill-card" data-category="${cat}">
         <div class="skill-card-top">
           <div class="skill-identity">
-            <div class="skill-icon-wrap"><i class='bx ${iconClass}' style="font-size: 1.4rem; color: var(--accent-cyan);"></i></div>
+            <div class="skill-icon-wrap">${resolveSkillIconHtml(s)}</div>
             <div>
               <div class="skill-name">${escapeHtml(s.name)}</div>
               <div class="skill-exp-tag">${s.yearsExperience || 2} Years Experience</div>

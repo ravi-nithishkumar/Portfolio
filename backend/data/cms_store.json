@@ -5,7 +5,7 @@
     "email": "ravinithiushkumar2006@gmail.com",
     "password": "$2b$10$yPUNbJNsyxMnQbZ3nYI4eeHUqOCBUb7qOvwrz/hFslMuYhDVmKdgW",
     "role": "admin",
-    "lastLogin": "2026-12-07T07:10:12.907Z"
+    "lastLogin": "2026-12-08T07:56:39.257Z"
   },
   "profile": {
     "name": "Ravinithishkumar S",
@@ -76,7 +76,7 @@
       "id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
       "name": "C++",
       "category": "Programming",
-      "icon": "bx-code-alt",
+      "icon": "devicon-cplusplus-plain colored",
       "level": 85,
       "yearsExperience": 2,
       "description": "",
@@ -90,7 +90,7 @@
       "id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
       "name": "CSS",
       "category": "Programming",
-      "icon": "bx-code-alt",
+      "icon": "devicon-css3-plain colored",
       "level": 85,
       "yearsExperience": 2,
       "description": "",
@@ -104,7 +104,7 @@
       "id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
       "name": "HTML",
       "category": "Programming",
-      "icon": "bx-code-alt",
+      "icon": "devicon-html5-plain colored",
       "level": 85,
       "yearsExperience": 2,
       "description": "",
@@ -118,7 +118,7 @@
       "id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
       "name": "JAVA",
       "category": "Programming",
-      "icon": "bx-code-alt",
+      "icon": "devicon-java-plain colored",
       "level": 85,
       "yearsExperience": 2,
       "description": "",
@@ -131,7 +131,7 @@
       "id": "skill-5",
       "name": "Python",
       "category": "Programming",
-      "icon": "bxl-python",
+      "icon": "devicon-python-plain colored",
       "description": "Data processing, FastAPI microservices, automation scripting",
       "level": 86,
       "yearsExperience": 2,
@@ -916,6 +916,14 @@
     }
   ],
   "activityLogs": [
+    {
+      "id": "0ca9af9b-9e34-4879-878c-cf8712bd084d",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-08T07:56:39.264Z"
+    },
     {
       "id": "7d74f1ed-6a25-4847-8648-c30823f2560b",
       "admin": "admin",
@@ -2507,14 +2515,6 @@
       "details": "Deleted social link: X / Twitter",
       "ipAddress": "::1",
       "timestamp": "2026-09-26T16:21:27.778Z"
-    },
-    {
-      "id": "6fcdd21e-ad82-4325-a237-16b0ae399e64",
-      "admin": "admin",
-      "action": "SOCIAL_LINK_DELETED",
-      "details": "Deleted social link: LinkedIn",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:21:25.366Z"
     }
   ],
   "seoSettings": {

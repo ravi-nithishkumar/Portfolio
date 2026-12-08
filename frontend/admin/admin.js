@@ -903,7 +903,7 @@
       <tr>
         <td>
           <div style="display: flex; align-items: center; gap: 8px;">
-            <i class='bx ${s.icon || 'bx-code'}' style="font-size: 1.25rem; color: var(--accent-cyan);"></i>
+            <i class='${(s.icon || '').startsWith('devicon-') ? escapeHtml(s.icon) : `bx ${escapeHtml(s.icon || 'bx-code')}`}' style="font-size: 1.25rem; ${(s.icon || '').includes('colored') ? '' : 'color: var(--accent-cyan);'}"></i>
             <span style="font-weight: 700; color: #fff;">${escapeHtml(s.name)}</span>
           </div>
         </td>
