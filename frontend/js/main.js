@@ -22,10 +22,24 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ==========================================================================
    DYNAMIC CONTENT ENGINE (FETCHES FROM BACKEND & RENDERS LIVE CMS DATA)
    ========================================================================== */
+let isStaticHostMode = false;
+
+function resolveSiteAssetUrl(url) {
+  if (!url || typeof url !== 'string') return url;
+  if (url.startsWith('/') && !url.startsWith('//') && (isStaticHostMode || window.location.hostname.endsWith('github.io'))) {
+    return `.${url}`;
+  }
+  return url;
+}
+
 async function initDynamicContent() {
   try {
-    const res = await fetch('/api/content/all');
-    if (!res.ok) return;
+    let res = await fetch('/api/content/all').catch(() => null);
+    if (!res || !res.ok) {
+      isStaticHostMode = true;
+      res = await fetch('./data/portfolio_data.json').catch(() => null);
+    }
+    if (!res || !res.ok) return;
     const json = await res.json();
     if (!json.success || !json.data) return;
 
@@ -87,7 +101,7 @@ function applyDynamicProfile(profile, hero) {
   const name = profile.name || hero.heading || 'Ravinithishkumar S';
   const subtitle = profile.title || hero.subtitle || 'B.E. Electronics and Communication Engineering';
   const tagline = profile.tagline || hero.description || '';
-  const avatar = profile.avatarUrl || hero.heroImage || '/assets/avatar.jpg';
+  const avatar = resolveSiteAssetUrl(profile.avatarUrl || hero.heroImage || '/assets/avatar.jpg');
 
   // 1. Update ALL avatar and hero photos across the page
   document.querySelectorAll('.avatar-main-frame img, .hero-visual img, .avatar-img, .profile-card img, .hero-avatar, img[src*="avatar"]').forEach(img => {
@@ -204,7 +218,7 @@ function applyDynamicProjects(projects) {
     return `
       <article class="glass-card project-card" data-category="${catClass}">
         <div class="project-thumbnail">
-          <img src="${p.image || '/assets/avatar.jpg'}" alt="${escapeHtml(p.title)}" loading="lazy">
+          <img src="${resolveSiteAssetUrl(p.image || '/assets/avatar.jpg')}" alt="${escapeHtml(p.title)}" loading="lazy">
           <div class="project-badge-overlay">
             <span class="badge-pill">${escapeHtml(p.category || 'Engineering')}</span>
           </div>
@@ -381,11 +395,12 @@ function applyDynamicTimeline(experience, education) {
 
 function applyDynamicResume(resume) {
   if (!resume || !resume.fileUrl) return;
+  const resolvedUrl = resolveSiteAssetUrl(resume.fileUrl);
 
   document.querySelectorAll('.resume-trigger-btn, .btn-download-resume').forEach(btn => {
     btn.onclick = (e) => {
       e.preventDefault();
-      window.open(resume.fileUrl, '_blank');
+      window.open(resolvedUrl, '_blank');
     };
   });
 }
@@ -425,13 +440,13 @@ function applyDynamicCertificates(certificates) {
     const credentialText = cert.credentialId || (cert.credentialCode ? `Code: ${cert.credentialCode}` : '');
     const issuerText = cert.issuer || 'Certified Authority';
     const issueDate = cert.issueDate || '';
-    const certLink = cert.credentialUrl || cert.certificateUrl;
+    const certLink = resolveSiteAssetUrl(cert.credentialUrl || cert.certificateUrl);
 
     return `
       <div class="glass-card certificate-card">
         ${certImage ? `
           <div class="cert-image-banner">
-            <img src="${escapeHtml(certImage)}" alt="${escapeHtml(cert.title)}" loading="lazy">
+            <img src="${escapeHtml(resolveSiteAssetUrl(certImage))}" alt="${escapeHtml(cert.title)}" loading="lazy">
             ${isAi ? `<span class="cert-ai-badge"><i class='bx bx-brain'></i> AI Credential</span>` : ''}
           </div>
         ` : ''}
@@ -821,9 +836,15 @@ async function initTelemetry() {
       }
     }
   } catch (err) {
-    latencyEl.textContent = 'Local Standalone';
-    dbStatusEl.textContent = 'Standalone Mode';
-    dbStatusEl.className = 'telemetry-value';
+    if (window.location.hostname.endsWith('github.io') || isStaticHostMode) {
+      latencyEl.textContent = 'Edge CDN';
+      dbStatusEl.textContent = 'Static Snapshot (GitHub Pages)';
+      dbStatusEl.className = 'telemetry-value highlight-cyan';
+    } else {
+      latencyEl.textContent = 'Local Standalone';
+      dbStatusEl.textContent = 'Standalone Mode';
+      dbStatusEl.className = 'telemetry-value';
+    }
   }
 }
 
