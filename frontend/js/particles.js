@@ -390,35 +390,35 @@
 
     // Front face fill + crisp oscilloscope cyan/gold stroke
     const grad = ctx.createLinearGradient(center.x - fontSize, center.y - fontSize * 0.4, center.x + fontSize, center.y + fontSize * 0.4);
-    grad.addColorStop(0, 'rgba(34, 211, 238, 0.09)');
-    grad.addColorStop(0.5, 'rgba(16, 185, 129, 0.075)');
-    grad.addColorStop(1, 'rgba(245, 158, 11, 0.085)');
+    grad.addColorStop(0, 'rgba(34, 211, 238, 0.075)');
+    grad.addColorStop(0.5, 'rgba(16, 185, 129, 0.06)');
+    grad.addColorStop(1, 'rgba(245, 158, 11, 0.07)');
     ctx.fillStyle = grad;
     ctx.fillText('ECE', center.x, center.y);
 
-    ctx.strokeStyle = 'rgba(34, 211, 238, 0.16)';
-    ctx.lineWidth = 1.4;
+    ctx.strokeStyle = 'rgba(34, 211, 238, 0.13)';
+    ctx.lineWidth = 1.25;
     ctx.strokeText('ECE', center.x, center.y);
 
     // Technical subtitle under "ECE"
     ctx.font = `600 ${subSize}px "JetBrains Mono", monospace`;
-    ctx.fillStyle = 'rgba(148, 163, 184, 0.22)';
+    ctx.fillStyle = 'rgba(148, 163, 184, 0.18)';
     ctx.fillText('ELECTRONICS & COMMUNICATION ENGINEERING', center.x, center.y + fontSize * 0.56);
     ctx.restore();
   }
 
-  // Scene layout: balanced around edges & mid-depth so center hero text stays crisp
+  // Scene layout: balanced around outer edges & mid-depth so center hero text stays crisp
   const components = [
-    { kind: 'chip', label: 'MCU-QFP', x: -470, y: -190, z: 240, size: 48, rx: 0.55, ry: 0.4, rz: 0.2, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 0.2 },
-    { kind: 'resistor', label: 'R1 10kΩ', x: 510, y: -210, z: 270, size: 42, rx: 0.3, ry: 0.8, rz: -0.35, sx: 0.005, sy: -0.007, accent: [245, 158, 11], phase: 1.1 },
-    { kind: 'capacitor', label: 'C1 100µF', x: -530, y: 170, z: 300, size: 40, rx: 0.4, ry: 0.2, rz: 0.25, sx: -0.004, sy: 0.009, accent: [56, 189, 248], phase: 2.2 },
-    { kind: 'inductor', label: 'L1 47µH', x: 480, y: 185, z: 250, size: 44, rx: 0.5, ry: 0.5, rz: 0.3, sx: 0.004, sy: 0.007, accent: [245, 158, 11], phase: 3.1 },
+    { kind: 'chip', label: 'MCU-QFP', x: -690, y: -255, z: 260, size: 46, rx: 0.55, ry: 0.4, rz: 0.2, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 0.2 },
+    { kind: 'resistor', label: 'R1 10kΩ', x: 540, y: -225, z: 270, size: 42, rx: 0.3, ry: 0.8, rz: -0.35, sx: 0.005, sy: -0.007, accent: [245, 158, 11], phase: 1.1 },
+    { kind: 'capacitor', label: 'C1 100µF', x: -640, y: 245, z: 300, size: 40, rx: 0.4, ry: 0.2, rz: 0.25, sx: -0.004, sy: 0.009, accent: [56, 189, 248], phase: 2.2 },
+    { kind: 'inductor', label: 'L1 47µH', x: 510, y: 205, z: 250, size: 44, rx: 0.5, ry: 0.5, rz: 0.3, sx: 0.004, sy: 0.007, accent: [245, 158, 11], phase: 3.1 },
     { kind: 'led', label: 'LED-G', x: -160, y: -275, z: 360, size: 36, rx: 0.35, ry: 0.7, rz: -0.25, sx: 0.005, sy: 0.008, accent: [16, 185, 129], phase: 0.9 },
     { kind: 'antenna', label: 'RF 2.4GHz', x: 220, y: -255, z: 390, size: 44, rx: 0.25, ry: 0.4, rz: 0.18, sx: 0.002, sy: 0.009, accent: [34, 211, 238], phase: 2.7 },
     { kind: 'logic', label: 'AND GATE', x: -240, y: 265, z: 340, size: 42, rx: 0.45, ry: 0.3, rz: -0.15, sx: -0.003, sy: 0.007, accent: [16, 185, 129], phase: 4.1 },
     { kind: 'chip', label: 'VLSI-DSP', x: 205, y: 275, z: 390, size: 42, rx: 0.62, ry: 1.0, rz: -0.2, sx: 0.004, sy: -0.007, accent: [245, 158, 11], phase: 5.0 },
-    { kind: 'led', label: 'TX-LED', x: 600, y: -15, z: 370, size: 34, rx: 0.4, ry: 1.1, rz: 0.28, sx: -0.005, sy: 0.008, accent: [245, 158, 11], phase: 1.6 },
-    { kind: 'resistor', label: 'R2 4.7kΩ', x: -610, y: -15, z: 350, size: 38, rx: 0.6, ry: 0.3, rz: 0.4, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 3.9 }
+    { kind: 'led', label: 'TX-LED', x: 640, y: -15, z: 370, size: 34, rx: 0.4, ry: 1.1, rz: 0.28, sx: -0.005, sy: 0.008, accent: [245, 158, 11], phase: 1.6 },
+    { kind: 'resistor', label: 'R2 4.7kΩ', x: -740, y: 255, z: 340, size: 36, rx: 0.6, ry: 0.3, rz: 0.4, sx: 0.004, sy: 0.008, accent: [34, 211, 238], phase: 3.9 }
   ];
 
   // 3D RF Communication Orbital Rings

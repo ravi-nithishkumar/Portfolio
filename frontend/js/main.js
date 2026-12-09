@@ -112,8 +112,8 @@ function applyDynamicProfile(profile, hero) {
     }
   }
 
-  // 3. Hero Name in highlights and main headings
-  document.querySelectorAll('.hero-name-highlight, #hero h1 span, .brand-logo span').forEach(el => {
+  // 3. Hero Name in highlights (preserve gradient headline keyword)
+  document.querySelectorAll('.hero-name-highlight, .brand-logo span').forEach(el => {
     if (el.classList.contains('brand-logo')) return;
     el.textContent = name;
   });
@@ -563,6 +563,23 @@ function applyDynamicSettings(settings) {
           mainEl.appendChild(secEl);
         }
       });
+
+      // Keep any non-ordered structural sections anchored in proper visual flow
+      const heroEl = document.getElementById('hero');
+      const telemetryEl = document.getElementById('telemetry-banner');
+      if (heroEl && telemetryEl && heroEl.parentNode === mainEl) {
+        heroEl.insertAdjacentElement('afterend', telemetryEl);
+      }
+
+      const resumeEl = document.getElementById('resume-section');
+      const contactEl = document.getElementById('contact');
+      if (resumeEl && resumeEl.parentNode === mainEl && !normalizedOrder.includes('resume-section')) {
+        if (contactEl && contactEl.parentNode === mainEl) {
+          mainEl.insertBefore(resumeEl, contactEl);
+        } else {
+          mainEl.appendChild(resumeEl);
+        }
+      }
     }
   }
 }
