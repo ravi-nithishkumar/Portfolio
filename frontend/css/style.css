@@ -2442,12 +2442,12 @@ section {
   gap: 10px 16px;
   justify-content: space-between;
   font-size: 0.78rem;
-  white-space: nowrap;
 }
 
 @media (min-width: 1025px) {
   .telemetry-strip .telemetry-content {
     flex-wrap: nowrap;
+    white-space: nowrap;
   }
 }
 
@@ -2481,5 +2481,65 @@ section {
 
   .terminal-trigger-btn kbd {
     display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .site-header .nav-container {
+    gap: 8px;
+  }
+
+  .brand-logo {
+    font-size: 0.9rem;
+    gap: 7px;
+  }
+
+  .hero-section {
+    padding-top: 96px;
+    padding-bottom: 40px;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .hero-content {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .hero-status-pill {
+    font-size: 0.74rem;
+    padding: 6px 12px;
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(1.9rem, 7.6vw, 2.35rem);
+    word-break: break-word;
+  }
+
+  .hero-role-wrapper {
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 0.96rem;
+    max-width: 100%;
+  }
+
+  .hero-cta-group,
+  .hero-social-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .avatar-main-frame img {
+    height: 360px;
   }
 }
