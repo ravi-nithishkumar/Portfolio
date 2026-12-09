@@ -612,10 +612,10 @@ function initTypewriter() {
   if (!typewriterEl) return;
 
   const roles = [
-    "Full-Stack Software Engineer",
-    "ECE Technologist & Builder",
-    "Distributed Systems Architect",
-    "Creative Web & UI Specialist"
+    "ECE Engineer & Software Builder",
+    "Embedded & IoT Systems Enthusiast",
+    "AI & Full-Stack Web Developer",
+    "SIH 2026 Team Leader • NIECP-AI"
   ];
 
   let roleIdx = 0;
