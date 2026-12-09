@@ -834,6 +834,8 @@ async function initTelemetry() {
       if (uptimeEl && data.uptime) {
         uptimeEl.textContent = data.uptime;
       }
+    } else {
+      throw new Error(`HTTP ${res.status}`);
     }
   } catch (err) {
     if (window.location.hostname.endsWith('github.io') || isStaticHostMode) {
