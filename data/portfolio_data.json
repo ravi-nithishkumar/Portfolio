@@ -586,6 +586,20 @@
     "achievements": [],
     "certificates": [
       {
+        "_id": "2dbad40b-6e9c-4ae7-80fb-619a6d550fdc",
+        "id": "2dbad40b-6e9c-4ae7-80fb-619a6d550fdc",
+        "title": "SkillQuest - Generative AI Literacy",
+        "issuer": "Simplilearn SkillUp",
+        "issueDate": "December 2026",
+        "credentialId": "25543149",
+        "credentialUrl": "/uploads/certificates/SKILLQUEST_GENAI_LITERACY.pdf",
+        "certificateUrl": "/uploads/certificates/SKILLQUEST_GENAI_LITERACY.pdf",
+        "image": "/assets/certificates/cert-simplilearn-genai-literacy.png",
+        "description": "Completed the SkillQuest - Generative AI Literacy assessment by Simplilearn SkillUp, gaining foundational knowledge of Generative AI concepts, applications, and their role in modern technology.",
+        "createdAt": "2026-12-10T05:33:51.566Z",
+        "updatedAt": "2026-12-10T05:38:00.000Z"
+      },
+      {
         "id": "cert-sih-niecp-2026",
         "title": "Smart India Hackathon 2026 — Team Leader (NIECP-AI)",
         "issuer": "Ministry of Education Innovation Cell (MoE) & AICTE",
