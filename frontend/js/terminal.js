@@ -1,8 +1,8 @@
 /**
- * Interactive Cyber Terminal
- * Handles shell commands: help, bio, skills, projects, contact, health, clear, sudo hire, etc.
+ * Interactive Developer Console
+ * Handles shell commands: help, bio, skills, projects, certs, contact, health, sudo hire, repo, clear
  */
-(function() {
+(function () {
   const terminalInput = document.getElementById('terminal-input');
   const terminalBody = document.getElementById('terminal-body');
   const hintChips = document.querySelectorAll('.terminal-hint-chip');
@@ -11,57 +11,63 @@
 
   const COMMANDS = {
     help: `Available commands:
-  • bio         - Overview of Ravinithishkumar S
-  • skills      - List core technical proficiencies
-  • projects    - Summary of highlighted engineering projects
-  • contact     - Direct email and communication links
-  • health      - Probe live backend API & database status
-  • sudo hire   - Fast-track recruiter / client outreach
-  • repo        - View project repository links
-  • clear       - Wipe terminal screen`,
+  • bio         - Academic & engineering profile summary
+  • skills      - Core programming, AI, web & embedded stack
+  • projects    - Verified portfolio projects & GitHub repos
+  • certs       - Internships & verified certifications
+  • contact     - Direct email and social profiles
+  • health      - Inspect portfolio data & runtime status
+  • sudo hire   - Internship & fresher outreach details
+  • repo        - Portfolio GitHub repository & live site URL
+  • clear       - Clear console output`,
 
     bio: `Ravinithishkumar S
-Role: Full-Stack Engineer & Creative Architect
-Location: Chennai, Tamil Nadu, India (IST / UTC+5:30)
-Experience: 4+ Years building production web apps, distributed microservices, and interactive UI systems.
-Philosophy: "Fast, resilient, and unapologetically aesthetic."`,
+Program:   B.E. Electronics & Communication Engineering (2024–2028)
+College:   VSB Engineering College, Karur (CGPA: 8.21)
+Location:  Theni, Tamil Nadu, India (IST / UTC+5:30)
+Focus:     Full-Stack Web Development, AI / Computer Vision, and Embedded Systems`,
 
-    skills: `Tech Stack Overview:
-Frontend:   JavaScript (ESNext), TypeScript, React, Next.js, HTML5/CSS3, WebGL
-Backend:    Node.js, Express, Python, FastAPI, Microservices, REST & GraphQL
-Databases:  MongoDB, PostgreSQL, Redis, Prisma, Vector Search
-DevOps:     Docker, Kubernetes, AWS (S3/EC2/Lambda), CI/CD, Linux, Nginx`,
+    skills: `Technical Stack:
+Programming:   Python, C++, Java
+AI & Vision:   OpenCV, YOLOv8, PyTorch, Generative AI & NLP fundamentals
+Web & Backend: HTML5, CSS3 (Flexbox & Grid), React.js, FastAPI, Node.js, Express
+Databases:     MySQL, Firebase
+Embedded:      Arduino IDE, Microcontrollers, Sensor Interfacing, Git & Postman`,
 
-    projects: `Highlighted Works:
-[1] NexStore Cloud          - High-throughput e-commerce engine (<45ms latency)
-[2] NeuralPulse AI Hub      - Predictive AI telemetry dashboard (60fps canvas)
-[3] CryptaSync Multi-Chain  - EVM cross-chain telemetry & gas tracker
-[4] DevCanvas Workspace     - Real-time whiteboard & multiplayer editor
-[5] CyberSentinel Guard     - Automated container & cloud security scanner
-[6] HyperStream CDN         - Edge image transcoding & optimization gateway`,
+    projects: `Verified Projects (GitHub: ravirio06):
+[1] NIECP-AI                   - Industrial compliance & regulatory platform (SIH 2026)
+[2] SMART-TOURIST-SAFETY-SYSTEM- Travel safety maps, risk scoring & SOS platform
+[3] BANKING-ACCOUNT-MANAGER    - TypeScript multi-account ledger & Chart.js dashboard
+[4] CineWave (booking-tickets) - Interactive cinema hall seat selector & web checkout
+[5] AI Doubt-Solving Chat Agent- Real-time conversational Q&A web tool
+[6] Low-Poly Wooden Crate      - Blender Python 3D asset (Live GitHub Pages demo)
+[7] Personal Portfolio         - Responsive HTML5/CSS3 resume platform`,
 
     contact: `Direct Communication:
 • Email:    ravinithishkumar2006@gmail.com
+• Phone:    +91 6383637001
 • GitHub:   https://github.com/ravirio06
 • LinkedIn: https://www.linkedin.com/in/ravi-nithishkumar-s-81a246332/
-• Location: Chennai, Tamil Nadu, India`,
+• Location: Theni, Tamil Nadu, India`,
 
-    'sudo hire': `[PERMISSIONS GRANTED: ROOT ACCESS ACQUIRED]
-🚀 Initiating connection to Ravinithishkumar...
-Status: Ready for high-impact roles, engineering contracts, and technical leadership!
-Please email: ravinithishkumar.dev@gmail.com or submit the contact form below.`,
+    'sudo hire': `[STATUS: OPEN FOR INTERNSHIPS & ENTRY-LEVEL ROLES]
+Name: Ravinithishkumar S (B.E. ECE 2024–2028, CGPA 8.21)
+Interests: Software Engineering, Full-Stack Web, AI/CV, and Embedded/IoT Internships
+Reach out directly: ravinithishkumar2006@gmail.com or submit the contact form below.`,
 
-    certs: `Verified Certifications & Accreditations:
-• Generative AI & Cisco Architecture (CISCO - 2025)
-• BSNL Industrial Telecommunications (BSNL - 2025)
-• Google Cloud Computing Certificate (Google Cloud - 2026, Code: 9745349)`,
+    certs: `Internships & Verified Certifications:
+• Pegasystems National Internship — Workflow Automation (AICTE SmartBridge, PEGA-SW-NIP-2026-231)
+• Embedded Systems Engineering Intern — New Technology Career Solutions (NTCS26I/T780)
+• Industrial Telecommunications Trainee — BSNL, Madurai SSA (2025)
+• Google Cloud GenAI Studio & BERT, Cisco IoT, Infosys Java & NLP, Salesforce Agentforce`,
 
-    certificates: `Verified Certifications & Accreditations:
-• Generative AI & Cisco Architecture (CISCO - 2025)
-• BSNL Industrial Telecommunications (BSNL - 2025)
-• Google Cloud Computing Certificate (Google Cloud - 2026, Code: 9745349)`,
+    certificates: `Internships & Verified Certifications:
+• Pegasystems National Internship — Workflow Automation (AICTE SmartBridge, PEGA-SW-NIP-2026-231)
+• Embedded Systems Engineering Intern — New Technology Career Solutions (NTCS26I/T780)
+• Industrial Telecommunications Trainee — BSNL, Madurai SSA (2025)
+• Google Cloud GenAI Studio & BERT, Cisco IoT, Infosys Java & NLP, Salesforce Agentforce`,
 
-    date: () => new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }) + ' (India Standard Time)'
+    date: () => new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }) + ' (IST)'
   };
 
   function appendOutput(cmd, output) {
@@ -70,7 +76,7 @@ Please email: ravinithishkumar.dev@gmail.com or submit the contact form below.`,
 
     const promptSpan = document.createElement('span');
     promptSpan.className = 'terminal-prompt';
-    promptSpan.textContent = 'visitor@ravinithish-os:~$';
+    promptSpan.textContent = 'visitor@portfolio:~$';
 
     const cmdSpan = document.createElement('span');
     cmdSpan.className = 'terminal-command';
@@ -100,19 +106,30 @@ Please email: ravinithishkumar.dev@gmail.com or submit the contact form below.`,
     }
 
     if (cmd === 'health' || cmd === 'curl health') {
-      appendOutput(rawCmd, 'Probing http://localhost:5000/api/health...');
+      const isGhPages = window.location.hostname.endsWith('github.io');
+      appendOutput(rawCmd, isGhPages ? 'Checking portfolio static snapshot...' : 'Probing /api/health...');
       try {
-        const res = await fetch('/api/health');
+        const res = await fetch(isGhPages ? './data/portfolio_data.json' : '/api/health');
         const data = await res.json();
-        appendOutput('', JSON.stringify(data, null, 2));
+        if (isGhPages && data && data.data) {
+          appendOutput('', JSON.stringify({
+            status: 'healthy',
+            mode: 'github-pages-static',
+            projects: (data.data.projects || []).length,
+            skills: (data.data.skills || []).length,
+            certificates: (data.data.certificates || []).length
+          }, null, 2));
+        } else {
+          appendOutput('', JSON.stringify(data, null, 2));
+        }
       } catch (err) {
-        appendOutput('', `[API Probe Result]: Offline or Standalone Mode. Status: Resilient In-Memory Fallback Active.`);
+        appendOutput('', 'Status: Standalone browser mode active.');
       }
       return;
     }
 
     if (cmd === 'repo') {
-      appendOutput(rawCmd, 'Repository: https://github.com/ravirio06/portfolio\nBranch: main\nStatus: 100% test coverage');
+      appendOutput(rawCmd, 'Source Repository: https://github.com/ravirio06/Portfolio\nLive Site: https://ravirio06.github.io/Portfolio/\nBranch: main (source) & gh-pages (static build)');
       return;
     }
 
@@ -120,7 +137,7 @@ Please email: ravinithishkumar.dev@gmail.com or submit the contact form below.`,
       const resp = typeof COMMANDS[cmd] === 'function' ? COMMANDS[cmd]() : COMMANDS[cmd];
       appendOutput(rawCmd, resp);
     } else {
-      appendOutput(rawCmd, `zsh: command not found: ${cmd}. Type "help" for a list of valid commands.`);
+      appendOutput(rawCmd, `command not found: ${cmd}. Type "help" for available commands.`);
     }
   }
 
@@ -140,7 +157,6 @@ Please email: ravinithishkumar.dev@gmail.com or submit the contact form below.`,
     });
   });
 
-  // Global Ctrl + K / Cmd + K to focus terminal
   window.addEventListener('keydown', (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();

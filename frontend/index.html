@@ -95,7 +95,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="/uploads/1790439641364-780755108.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm btn-download-resume" id="nav-resume-btn" title="Download Official Resume PDF" style="padding: 6px 14px; font-size: 0.82rem; gap: 5px;">
+        <a href="assets/resume.pdf" download="Ravinithishkumar_S_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm btn-download-resume" id="nav-resume-btn" title="Download Official Resume PDF" style="padding: 6px 14px; font-size: 0.82rem; gap: 5px;">
           <i class='bx bxs-file-pdf'></i>
           <span>Resume</span>
         </a>
@@ -459,9 +459,11 @@
 
         <div class="projects-filter-nav">
           <button class="filter-btn active" data-filter="all">All Projects</button>
-          <button class="filter-btn" data-filter="ai">AI &amp; Web</button>
-          <button class="filter-btn" data-filter="typescript">TypeScript &amp; Fintech</button>
-          <button class="filter-btn" data-filter="3d">3D &amp; Graphics</button>
+          <button class="filter-btn" data-filter="react">React &amp; TypeScript</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="javascript">JavaScript / Node</button>
+          <button class="filter-btn" data-filter="3d">3D &amp; Blender</button>
         </div>
 
         <div class="projects-grid" id="projects-grid-container">
@@ -929,7 +931,10 @@
           <span class="badge-pill emerald">Curriculum Vitae</span>
           <h3 id="resume-title" style="margin-top: 8px; font-size: 1.5rem;">Ravinithishkumar S — Software Engineer</h3>
         </div>
-        <div style="display: flex; align-items: center; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <a href="assets/resume.pdf" download="Ravinithishkumar_S_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-download-resume" id="modal-download-resume-btn" style="padding: 8px 16px; font-size: 0.85rem;">
+            <i class='bx bx-download'></i> Download PDF
+          </a>
           <button class="btn btn-primary" onclick="window.print()" style="padding: 8px 16px; font-size: 0.85rem;">
             <i class='bx bx-printer'></i> Print / Save PDF
           </button>
