@@ -34,7 +34,8 @@ function resolveSiteAssetUrl(url) {
 
 async function initDynamicContent() {
   try {
-    let res = await fetch('/api/content/all').catch(() => null);
+    const isGitHubPages = window.location.hostname.endsWith('github.io');
+    let res = isGitHubPages ? null : await fetch('/api/content/all').catch(() => null);
     if (!res || !res.ok) {
       isStaticHostMode = true;
       res = await fetch('./data/portfolio_data.json').catch(() => null);
@@ -231,9 +232,10 @@ function applyDynamicProjects(projects) {
     const rawLive = (p.liveUrl || p.demoUrl || '').trim();
     const rawGithub = (p.githubUrl || '').trim();
     const hasDistinctLive = rawLive && rawLive !== '#' && rawLive !== rawGithub;
+    const tagList = [catClass, ...(p.technologies || p.techStack || [])].join(' ').toLowerCase();
 
     return `
-      <article class="glass-card project-card" data-category="${catClass}">
+      <article class="glass-card project-card" data-category="${catClass}" data-tags="${escapeHtml(tagList)}">
         <div class="project-thumbnail">
           <img src="${resolveSiteAssetUrl(p.image || '/assets/avatar.jpg')}" alt="${escapeHtml(p.title)}" loading="lazy">
           <div class="project-badge-overlay">
@@ -408,11 +410,13 @@ function applyDynamicResume(resume) {
   if (!resume || !resume.fileUrl) return;
   const resolvedUrl = resolveSiteAssetUrl(resume.fileUrl);
 
-  document.querySelectorAll('.resume-trigger-btn, .btn-download-resume').forEach(btn => {
-    btn.onclick = (e) => {
-      e.preventDefault();
-      window.open(resolvedUrl, '_blank');
-    };
+  document.querySelectorAll('.btn-download-resume').forEach(link => {
+    if (link.tagName === 'A') {
+      link.setAttribute('href', resolvedUrl);
+      if (!link.getAttribute('download')) {
+        link.setAttribute('download', 'Ravinithishkumar_S_Resume.pdf');
+      }
+    }
   });
 }
 
@@ -756,18 +760,47 @@ function initFilters() {
       projectFilterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      const filter = btn.getAttribute('data-filter') || 'all';
+      const filter = (btn.getAttribute('data-filter') || 'all').toLowerCase();
       const cards = document.querySelectorAll('.project-card');
+      let visibleCount = 0;
 
       cards.forEach(card => {
-        const category = card.getAttribute('data-category') || '';
-        if (filter === 'all' || category.toLowerCase().includes(filter.toLowerCase())) {
+        const category = (card.getAttribute('data-category') || '').toLowerCase();
+        const tags = (card.getAttribute('data-tags') || card.textContent || '').toLowerCase();
+        const haystack = `${category} ${tags}`;
+
+        let matches = filter === 'all' || haystack.includes(filter);
+        if (!matches && filter === 'ai') {
+          matches = /\b(ai|ml|nlp|llm|bert|genai|opencv|pytorch|chatbot)\b/.test(haystack);
+        } else if (!matches && filter === '3d') {
+          matches = /\b(3d|blender|three\.js|orbit)\b/.test(haystack);
+        }
+
+        if (matches) {
           card.style.display = 'flex';
           card.style.animation = 'fadeInCard 0.4s ease forwards';
+          visibleCount++;
         } else {
           card.style.display = 'none';
         }
       });
+
+      const projectsContainer = document.getElementById('projects-grid-container');
+      if (projectsContainer) {
+        let emptyEl = document.getElementById('projects-empty-state');
+        if (visibleCount === 0) {
+          if (!emptyEl) {
+            emptyEl = document.createElement('p');
+            emptyEl.id = 'projects-empty-state';
+            emptyEl.style.cssText = 'grid-column: 1 / -1; text-align: center; color: var(--text-muted); padding: 32px 16px;';
+            emptyEl.textContent = 'No projects match this filter yet. Select "All Projects" to view everything.';
+            projectsContainer.appendChild(emptyEl);
+          }
+          emptyEl.style.display = 'block';
+        } else if (emptyEl) {
+          emptyEl.style.display = 'none';
+        }
+      }
     });
   });
 
@@ -820,6 +853,12 @@ function initFilters() {
 async function initTelemetry() {
   const dbStatusEl = document.getElementById('telemetry-db');
   if (!dbStatusEl) return;
+
+  if (window.location.hostname.endsWith('github.io') || isStaticHostMode) {
+    dbStatusEl.textContent = 'Live Portfolio (GitHub Pages)';
+    dbStatusEl.className = 'telemetry-value highlight-cyan';
+    return;
+  }
 
   try {
     const t0 = performance.now();
@@ -881,6 +920,29 @@ function initContactForm() {
       submitBtn.disabled = true;
     }
 
+    const openMailFallback = () => {
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+      window.location.href = `mailto:ravinithishkumar2006@gmail.com?subject=${subject}&body=${body}`;
+      form.reset();
+      showToast('Opening your email client to send directly to ravinithishkumar2006@gmail.com.', 'success');
+      if (feedbackEl) {
+        feedbackEl.textContent = 'Email draft opened for ravinithishkumar2006@gmail.com.';
+        feedbackEl.className = 'form-feedback success';
+        feedbackEl.style.display = 'block';
+        setTimeout(() => { feedbackEl.style.display = 'none'; }, 6000);
+      }
+    };
+
+    if (window.location.hostname.endsWith('github.io') || isStaticHostMode) {
+      openMailFallback();
+      if (submitBtn) {
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+      }
+      return;
+    }
+
     try {
       const response = await fetch('/api/contact', {
         method: 'POST',
@@ -904,10 +966,7 @@ function initContactForm() {
         showToast(errorMsg, 'error');
       }
     } catch (err) {
-      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-      const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
-      window.location.href = `mailto:ravinithishkumar2006@gmail.com?subject=${subject}&body=${body}`;
-      showToast('Opening your email client to send directly to ravinithishkumar2006@gmail.com.', 'success');
+      openMailFallback();
     } finally {
       if (submitBtn) {
         submitBtn.classList.remove('loading');
