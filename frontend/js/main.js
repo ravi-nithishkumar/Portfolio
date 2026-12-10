@@ -98,6 +98,8 @@ async function initDynamicContent() {
       const adminItem = document.getElementById('footer-admin-item');
       if (adminItem) adminItem.style.display = 'none';
     }
+
+    hydrateGitHubRepoMetadata();
   } catch (err) {
     console.warn('API sync fallback note:', err.message);
   }
@@ -202,16 +204,22 @@ function applyDynamicProjects(projects) {
   projectDataDetails = {};
   projects.forEach(p => {
     const key = p.slug || p.id || p._id;
+    const rawLive = (p.liveUrl || p.demoUrl || '').trim();
+    const rawGithub = (p.githubUrl || '').trim();
+    const distinctLive = rawLive && rawLive !== '#' && rawLive !== rawGithub ? rawLive : '';
     projectDataDetails[key] = {
       title: p.title,
-      category: p.category || 'Full Stack',
+      category: p.category || 'Engineering',
       image: p.image || '/assets/avatar.jpg',
-      metrics: p.metrics || ['Production Ready'],
-      tech: p.technologies || p.techStack || ['JavaScript'],
-      summary: p.shortDescription || p.summary || '',
+      metrics: p.metrics || [],
+      tech: p.technologies || p.techStack || ['Python'],
+      problemStatement: p.problemStatement || p.shortDescription || '',
+      summary: p.detailedDescription || p.summary || p.shortDescription || '',
+      features: Array.isArray(p.features) ? p.features : [],
+      contribution: p.contribution || 'End-to-end architecture, implementation, UI design, and testing.',
       architecture: p.detailedDescription || p.architecture || p.summary || '',
-      liveUrl: p.liveUrl || p.demoUrl || '#',
-      githubUrl: p.githubUrl || '#',
+      liveUrl: distinctLive,
+      githubUrl: rawGithub || '#',
     };
   });
 
@@ -220,6 +228,9 @@ function applyDynamicProjects(projects) {
     const catClass = (p.category || 'fullstack').toLowerCase().replace(/\s+/g, '-');
     const techTags = (p.technologies || p.techStack || []).slice(0, 5).map(t => `<span class="tech-tag">${escapeHtml(t)}</span>`).join('');
     const metricPills = (p.metrics || []).slice(0, 3).map(m => `<span class="metric-pill">${escapeHtml(m)}</span>`).join('');
+    const rawLive = (p.liveUrl || p.demoUrl || '').trim();
+    const rawGithub = (p.githubUrl || '').trim();
+    const hasDistinctLive = rawLive && rawLive !== '#' && rawLive !== rawGithub;
 
     return `
       <article class="glass-card project-card" data-category="${catClass}">
@@ -233,21 +244,21 @@ function applyDynamicProjects(projects) {
         <div class="project-body">
           <h3 class="project-title">${escapeHtml(p.title)}</h3>
           <div class="project-subtitle">${escapeHtml(p.shortDescription || p.subtitle || '')}</div>
-          <p class="project-summary">${escapeHtml(p.detailedDescription || p.summary || p.shortDescription || '')}</p>
+          <p class="project-summary">${escapeHtml(p.problemStatement || p.summary || p.detailedDescription || p.shortDescription || '')}</p>
           <div class="project-metrics-pills">${metricPills}</div>
           <div class="project-tech-tags">${techTags}</div>
           <div class="project-actions">
             <button class="project-btn-details" data-project="${key}">
-              <i class='bx bx-info-circle'></i> Details
+              <i class='bx bx-info-circle'></i> Case Study
             </button>
-            ${p.githubUrl ? `
-              <a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class='bx bxl-github'></i> Code
+            ${rawGithub ? `
+              <a href="${escapeHtml(rawGithub)}" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class='bx bxl-github'></i> GitHub
               </a>
             ` : ''}
-            ${p.liveUrl ? `
-              <a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="project-link" style="color: var(--accent-cyan);">
-                <i class='bx bx-link-external'></i> Live
+            ${hasDistinctLive ? `
+              <a href="${escapeHtml(rawLive)}" target="_blank" rel="noopener noreferrer" class="project-link" style="color: var(--accent-cyan);">
+                <i class='bx bx-link-external'></i> Live Demo
               </a>
             ` : ''}
           </div>
@@ -326,13 +337,7 @@ function applyDynamicSkills(skills) {
             </div>
           </div>
         </div>
-        <div class="skill-bar-track">
-          <div class="skill-bar-fill" data-level="${s.level || 85}" style="width: ${s.level || 85}%;"></div>
-        </div>
-        <div class="skill-card-meta">
-          <span>${escapeHtml(s.description || s.category)}</span>
-          <span>${s.level || 85}%</span>
-        </div>
+        <div class="skill-focus-badge">${escapeHtml(s.description || s.category)}</div>
       </div>
     `;
   }).join('');
@@ -992,9 +997,29 @@ function attachProjectModalTriggers() {
       document.getElementById('modal-project-title').textContent = data.title;
       document.getElementById('modal-project-cat').textContent = data.category;
       document.getElementById('modal-project-img').src = resolveSiteAssetUrl(data.image);
+      const problemEl = document.getElementById('modal-project-problem');
+      if (problemEl) problemEl.textContent = data.problemStatement || '';
       document.getElementById('modal-project-summary').textContent = data.summary;
+      const featuresEl = document.getElementById('modal-project-features');
+      if (featuresEl) {
+        const items = data.features && data.features.length
+          ? data.features
+          : ['Modular component & backend design', 'Verified input validation and responsive UI'];
+        featuresEl.innerHTML = items.map(f => `<li>${escapeHtml(f)}</li>`).join('');
+      }
+      const contribEl = document.getElementById('modal-project-contribution');
+      if (contribEl) contribEl.textContent = data.contribution || '';
       document.getElementById('modal-project-architecture').textContent = data.architecture;
-      document.getElementById('modal-demo-btn').href = data.liveUrl || '#';
+
+      const demoBtn = document.getElementById('modal-demo-btn');
+      if (demoBtn) {
+        if (data.liveUrl) {
+          demoBtn.href = data.liveUrl;
+          demoBtn.style.display = 'inline-flex';
+        } else {
+          demoBtn.style.display = 'none';
+        }
+      }
       document.getElementById('modal-github-btn').href = data.githubUrl || '#';
 
       const metricsContainer = document.getElementById('modal-project-metrics');
@@ -1013,6 +1038,32 @@ function attachProjectModalTriggers() {
   });
 }
 
+async function hydrateGitHubRepoMetadata() {
+  try {
+    const res = await fetch('https://api.github.com/users/ravirio06/repos?per_page=30');
+    if (!res.ok) return;
+    const repos = await res.json();
+    if (!Array.isArray(repos)) return;
+
+    const byUrl = new Map(repos.map(r => [String(r.html_url || '').toLowerCase(), r]));
+    document.querySelectorAll('.project-card').forEach(card => {
+      const ghLink = card.querySelector('a.project-link[href*="github.com/"]');
+      if (!ghLink) return;
+      const repo = byUrl.get(ghLink.href.replace(/\/$/, '').toLowerCase());
+      if (!repo) return;
+      const pills = card.querySelector('.project-metrics-pills');
+      if (pills && repo.language && !pills.querySelector('.gh-lang-pill')) {
+        const span = document.createElement('span');
+        span.className = 'metric-pill gh-lang-pill';
+        span.textContent = `${repo.language}${repo.stargazers_count ? ` • ★ ${repo.stargazers_count}` : ''}`;
+        pills.appendChild(span);
+      }
+    });
+  } catch (_) {
+    // Optional live GitHub enrichment; ignore offline/rate-limit errors gracefully
+  }
+}
+
 /* ==========================================================================
    THEME TOGGLE
    ========================================================================== */
@@ -1021,23 +1072,23 @@ function initThemeToggle() {
   if (!toggleBtn) return;
 
   const currentTheme = localStorage.getItem('portfolio-theme') || 'dark';
-  if (currentTheme === 'cyber') {
-    document.documentElement.setAttribute('data-theme', 'cyber');
+  if (currentTheme === 'light') {
+    document.documentElement.setAttribute('data-theme', 'light');
     toggleBtn.innerHTML = "<i class='bx bx-sun'></i>";
   }
 
   toggleBtn.addEventListener('click', () => {
-    const isCyber = document.documentElement.getAttribute('data-theme') === 'cyber';
-    if (isCyber) {
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    if (isLight) {
       document.documentElement.removeAttribute('data-theme');
       localStorage.setItem('portfolio-theme', 'dark');
       toggleBtn.innerHTML = "<i class='bx bx-moon'></i>";
-      showToast('Switched to Deep Space Dark Theme', 'success');
+      showToast('Switched to Dark Theme', 'success');
     } else {
-      document.documentElement.setAttribute('data-theme', 'cyber');
-      localStorage.setItem('portfolio-theme', 'cyber');
+      document.documentElement.setAttribute('data-theme', 'light');
+      localStorage.setItem('portfolio-theme', 'light');
       toggleBtn.innerHTML = "<i class='bx bx-sun'></i>";
-      showToast('Switched to Cyberpunk Neon Theme', 'success');
+      showToast('Switched to Light Theme', 'success');
     }
   });
 }

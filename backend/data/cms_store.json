@@ -184,12 +184,19 @@
     {
       "_id": "low-poly-wooden-crate-3d-modeling-blender-project",
       "id": "low-poly-wooden-crate-3d-modeling-blender-project",
-      "title": "Low-Poly Wooden Crate 3D Modeling – Blender Project",
+      "title": "Low-Poly Wooden Crate — Blender 3D",
       "slug": "low-poly-wooden-crate-3d-modeling-blender-project",
       "category": "3D Modeling / Computer Graphics",
-      "displayOrder": 0,
-      "shortDescription": "A low-poly 3D wooden crate created in Blender using simple geometry, wooden materials, and basic lighting.",
-      "detailedDescription": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
+      "displayOrder": 5,
+      "shortDescription": "Procedural low-poly 3D wooden crate built in Blender Python with layered oak/iron materials and interactive browser preview.",
+      "problemStatement": "Demonstrate clean low-poly modular 3D asset modeling, material separation, and web-accessible visual preview without heavy proprietary plugins.",
+      "features": [
+        "Separate modular crate geometry (slats, side panels, corner posts, top rails)",
+        "Honey oak, light oak, dark wood, and brushed iron Principled BSDF materials",
+        "Automated Python scene generator script plus interactive GitHub Pages Web3D viewer"
+      ],
+      "contribution": "Wrote the Blender Python scene generation script, tuned bevels, materials, area lighting, and published the browser demo.",
+      "detailedDescription": "Created in Blender using clean modular cubes, beveled edges, custom oak/iron materials, and soft area lighting with a Python build script and live browser orbit preview.",
       "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
       "technologies": [
         "Blender",
@@ -227,8 +234,15 @@
       "category": "AI & Full Stack",
       "displayOrder": 1,
       "order": 1,
-      "shortDescription": "Full-stack travel intelligence and emergency response platform featuring real-time risk assessment, geospatial safe corridor mapping, and instant SOS dispatch.",
-      "detailedDescription": "Smart Tourist Safety System is a full-stack real-time travel intelligence and emergency response platform engineered to protect tourists and solo travelers in unfamiliar destinations. It combines dynamic destination risk assessment, interactive geospatial maps with safe corridors and danger zones, automated real-time danger alerts, an AI Travel Safety Advisor copilot, and one-touch emergency SOS routing to police, medical units, and embassies.",
+      "shortDescription": "Full-stack travel intelligence and emergency response platform featuring geospatial safe-corridor mapping and instant SOS dispatch.",
+      "problemStatement": "Solo travelers and tourists in unfamiliar areas often lack localized hazard alerts, verified safe routes, and quick access to regional emergency contacts.",
+      "features": [
+        "Interactive Leaflet map highlighting verified safe corridors and localized risk zones",
+        "Dynamic risk assessment cards and real-time hazard notifications",
+        "One-touch SOS dispatch view and AI Travel Safety Advisor assistant"
+      ],
+      "contribution": "Built the React/TypeScript map interface, risk-scoring workflow, Express backend endpoints, and responsive emergency alert views.",
+      "detailedDescription": "Full-stack travel intelligence platform built with React, TypeScript, Express API, and Leaflet Maps to visualize hazard zones, safe corridors, and emergency SOS dispatch.",
       "summary": "Full-stack travel intelligence platform featuring real-time risk scoring, geospatial safe zone mapping, automated emergency SOS alerts, and an AI safety advisor.",
       "image": "/assets/projects/tourist-safety.jpg",
       "gallery": [
@@ -276,9 +290,16 @@
       "title": "BANKING-ACCOUNT-MANAGER",
       "slug": "banking-account-manager",
       "category": "TypeScript & Fintech",
-      "displayOrder": 2,
-      "shortDescription": "A TypeScript-based banking account management platform handling multi-account balances, real-time transfers, transaction telemetry, and account health monitoring.",
-      "detailedDescription": "A comprehensive TypeScript-based financial ledger and banking account management application. Features real-time double-entry account reconciliation, secure fund transfers with validation guards, interactive currency analytics charts, transaction categorization, and dynamic account health metrics.",
+      "displayOrder": 3,
+      "shortDescription": "TypeScript banking account manager supporting multi-account balances, validated fund transfers, and transaction analytics.",
+      "problemStatement": "Personal and multi-account financial tools need strict balance validation and atomic transfer logic so invalid or overdrawn transactions cannot corrupt ledger state.",
+      "features": [
+        "Multi-account balance overview with interactive Chart.js cashflow visualizations",
+        "Validated fund transfers guarding against insufficient funds and negative amounts",
+        "REST API endpoints backed by TypeScript interfaces and categorized transaction history"
+      ],
+      "contribution": "Designed the TypeScript data models, Express REST transfer validation APIs, and Chart.js dashboard UI.",
+      "detailedDescription": "A TypeScript-based financial account management app implementing validated fund transfers, multi-account balance tracking, and interactive Chart.js transaction analytics.",
       "summary": "TypeScript financial management system featuring real-time balance tracking, multi-account fund transfers, and financial telemetry charts.",
       "technologies": [
         "TypeScript",
@@ -322,7 +343,14 @@
       "category": "JavaScript & Web",
       "displayOrder": 3,
       "shortDescription": "CineWave is a movie entertainment and ticket-booking web application featuring blockbuster browsing, interactive cinema hall seating maps, and instant digital checkouts.",
-      "detailedDescription": "CineWave is an interactive movie entertainment and seat booking web application engineered with modern JavaScript. Features responsive blockbuster movie carousels, showtime scheduling, an interactive cinema hall seat selector distinguishing VIP and standard tiers, real-time ticket price calculations, and instant digital pass generation.",
+      "problemStatement": "Simple ticket booking demos often lack responsive interactive seat selection, tier-based pricing, and clear reservation persistence across browser sessions.",
+      "features": [
+        "Interactive cinema hall seat map separating VIP and standard seat tiers",
+        "Dynamic showtime selection, instant ticket price calculation, and digital checkout",
+        "Movie carousel browsing paired with Express API and LocalStorage persistence"
+      ],
+      "contribution": "Designed and coded the interactive vanilla JavaScript seat selector, responsive UI styling, and reservation state logic.",
+      "detailedDescription": "CineWave is an interactive movie entertainment and seat booking web application engineered with modern JavaScript, responsive CSS layouts, and interactive cinema hall seat selection.",
       "summary": "Interactive movie ticket booking platform with real-time cinema hall seating maps, showtime selectors, and digital checkout.",
       "technologies": [
         "JavaScript (ESNext)",
@@ -361,10 +389,17 @@
       "title": "NIECP-AI",
       "slug": "niecp-ai",
       "category": "AI & Enterprise Systems",
-      "displayOrder": 4,
-      "order": 4,
-      "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform accelerating statutory clearances and NSWS single-window workflows.",
-      "detailedDescription": "NIECP-AI (National Industrial Ease, Compliance & Regulatory Intelligence Platform) is an enterprise regulatory intelligence platform engineered to streamline industrial clearances, environmental approvals, and cross-departmental statutory compliance. Features automated application readiness scoring, dynamic multi-stage regulatory roadmaps, an interactive AI Regulatory Copilot, and robust API integration adapters for national single window portals (NSWS / API Setu) with zero-trust IDOR security.",
+      "displayOrder": 0,
+      "order": 0,
+      "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform streamlining industrial clearances and NSWS workflows (SIH 2026 Team Leader).",
+      "problemStatement": "Industrial applicants face fragmented multi-department regulatory checklists across NSWS portals, leading to incomplete submissions and approval delays.",
+      "features": [
+        "Interactive AI Regulatory Copilot guiding founders through required statutory clearances",
+        "Structured readiness checklists and multi-stage NSWS compliance roadmaps",
+        "Clean React + TypeScript modular UI built for Smart India Hackathon 2026 Problem Statement SIH26130"
+      ],
+      "contribution": "Led Team Nexora for Smart India Hackathon 2026 (shortlisted under SIH26130), architected the React/TypeScript frontend, and integrated compliance workflows.",
+      "detailedDescription": "Developed as Team Leader of Team Nexora for SIH 2026 (SIH26130) using React, TypeScript, Vite, and AI workflow guidance to simplify industrial approval checklists.",
       "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
       "image": "/assets/projects/niecp-ai.jpg",
       "gallery": [
@@ -404,48 +439,98 @@
       "seoDescription": "AI-driven industrial compliance and statutory regulatory intelligence platform engineered by Ravinithishkumar S."
     },
     {
-      "id": "buildai",
-      "title": "buildAI",
-      "slug": "buildai",
-      "shortDescription": "AI-assisted code builder and developer copilot designed to streamline software architecture workflows.",
-      "detailedDescription": "buildAI is an intelligent developer acceleration suite leveraging advanced generative models and AST parsing to scaffold full-stack boilerplates, analyze potential security issues, and suggest architecture refactorings in real-time.",
-      "summary": "AI-driven application builder simplifying rapid prototyping and architectural analysis.",
+      "id": "ai-doubt-chat-agent",
+      "title": "AI Doubt-Solving Chat Agent",
+      "slug": "ai-doubt-solving-chat-agent",
+      "shortDescription": "Interactive AI conversational agent helping students resolve technical and academic questions in real time.",
+      "problemStatement": "Students preparing for technical subjects need fast, structured explanations when stuck on coding or ECE concepts outside class hours.",
+      "features": [
+        "Real-time prompt-response chat interface tailored for technical Q&A",
+        "Structured formatting for code snippets and step-by-step explanations",
+        "Clean client architecture published openly on GitHub"
+      ],
+      "contribution": "Designed and implemented the conversational prompt flow, UI layout, and response handling.",
+      "detailedDescription": "Built an interactive AI-powered conversational chat agent enabling learners to ask programming and academic questions with clear step-by-step answers.",
+      "summary": "Real-time AI conversational study helper for programming and technical doubt resolution.",
       "category": "AI & Web",
       "image": "/assets/projects/neuralpulse.jpg",
       "gallery": [
-        "/assets/projects/neuralpulse.jpg",
-        "/assets/projects/devcanvas.jpg"
+        "/assets/projects/neuralpulse.jpg"
       ],
       "technologies": [
-        "React",
-        "AI",
+        "Python",
         "JavaScript",
-        "Node.js",
-        "FastAPI"
+        "AI Prompts",
+        "HTML5 / CSS3"
       ],
       "techStack": [
-        "React",
-        "AI",
+        "Python",
         "JavaScript",
-        "Node.js",
-        "FastAPI"
+        "AI Prompts",
+        "HTML5 / CSS3"
       ],
       "metrics": [
-        "Prompt Scaffolding",
-        "React + FastAPI",
-        "Developer Copilot"
+        "Real-Time Q&A",
+        "Student Helper",
+        "Interactive UI"
       ],
-      "githubUrl": "https://github.com/ravirio06/buildAI",
-      "liveUrl": "https://github.com/ravirio06/buildAI",
-      "demoUrl": "https://github.com/ravirio06/buildAI",
-      "startDate": "2024",
+      "githubUrl": "https://github.com/ravirio06/AI-doubt-solving-chat-agent",
+      "liveUrl": "",
+      "demoUrl": "",
+      "startDate": "2025",
       "endDate": "Present",
       "featured": true,
       "published": true,
-      "displayOrder": 5,
-      "order": 5,
-      "seoTitle": "buildAI — Autonomous Application Scaffolding",
-      "seoDescription": "Intelligent developer copilot and code generator built with React and AI models."
+      "displayOrder": 4,
+      "order": 4
+    },
+    {
+      "id": "personal-portfolio-website",
+      "title": "Personal Portfolio & Live Resume Website",
+      "slug": "personal-portfolio-website",
+      "shortDescription": "Responsive dark/light resume portfolio website built with semantic HTML5, CSS Flexbox/Grid, Express backend CMS, and interactive components.",
+      "problemStatement": "Present verified academic credentials, real projects, internships, and a downloadable resume consistently in one responsive, recruiter-friendly web platform.",
+      "features": [
+        "Semantic HTML5 structure with Flexbox & CSS Grid responsive layouts across mobile and desktop",
+        "Light & Dark theme toggle, category filtering, case-study modals, and contact validation",
+        "Automated static snapshot deployment to GitHub Pages plus Node.js/Express CMS backend"
+      ],
+      "contribution": "Engineered the responsive frontend, Express CMS API, accessibility metadata, and automated deployment workflow.",
+      "detailedDescription": "Full-stack and GitHub Pages portfolio built with HTML5, CSS3, Vanilla JS, and Express to showcase projects, internships, certifications, and downloadable PDF resume.",
+      "summary": "Responsive live resume website with dark/light themes, project case-study modals, and verified credentials.",
+      "category": "Full Stack & Web",
+      "image": "/assets/projects/devcanvas.jpg",
+      "gallery": [
+        "/assets/projects/devcanvas.jpg"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3 Flexbox & Grid",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "techStack": [
+        "HTML5",
+        "CSS3 Flexbox & Grid",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "metrics": [
+        "Dark / Light Mode",
+        "GitHub Pages Live",
+        "Verified Resume Sync"
+      ],
+      "githubUrl": "https://github.com/ravirio06/Portfolio",
+      "liveUrl": "https://ravirio06.github.io/Portfolio/",
+      "demoUrl": "https://ravirio06.github.io/Portfolio/",
+      "startDate": "2025",
+      "endDate": "Present",
+      "featured": true,
+      "published": true,
+      "displayOrder": 2,
+      "order": 2
     }
   ],
   "experience": [
