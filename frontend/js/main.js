@@ -92,6 +92,12 @@ async function initDynamicContent() {
     if (data.seo) {
       applyDynamicSEO(data.seo);
     }
+
+    // Hide server-only Admin CMS portal link when running on static GitHub Pages
+    if (isStaticHostMode || window.location.hostname.endsWith('github.io')) {
+      const adminItem = document.getElementById('footer-admin-item');
+      if (adminItem) adminItem.style.display = 'none';
+    }
   } catch (err) {
     console.warn('API sync fallback note:', err.message);
   }
@@ -122,7 +128,7 @@ function applyDynamicProfile(profile, hero) {
   if (profile.location) {
     const contactLoc = document.getElementById('contact-location-display');
     if (contactLoc) {
-      contactLoc.textContent = `${profile.location} (Open to Remote Globally)`;
+      contactLoc.textContent = profile.location;
     }
   }
 
@@ -135,7 +141,7 @@ function applyDynamicProfile(profile, hero) {
   // 4. Hero Bio description
   const heroDescEl = document.querySelector('.hero-description');
   if (heroDescEl) {
-    const descText = tagline || 'A software engineer specialized in building ultra-low-latency distributed backends, scalable cloud microservices, and pixel-perfect interactive web interfaces with modern engineering rigor.';
+    const descText = tagline || 'B.E. Electronics & Communication Engineering undergraduate (2024–2028, CGPA 8.21) developing practical AI, full-stack web, and embedded systems projects.';
     heroDescEl.innerHTML = `Hi, I'm <strong>${escapeHtml(name)}</strong>. ${escapeHtml(descText)}`;
   }
 
@@ -316,7 +322,7 @@ function applyDynamicSkills(skills) {
             <div class="skill-icon-wrap">${resolveSkillIconHtml(s)}</div>
             <div>
               <div class="skill-name">${escapeHtml(s.name)}</div>
-              <div class="skill-exp-tag">${s.yearsExperience || 2} Years Experience</div>
+              <div class="skill-exp-tag">${escapeHtml(s.experienceLabel || s.category || 'Core Skill')}</div>
             </div>
           </div>
         </div>
@@ -792,7 +798,7 @@ function initFilters() {
 
       cards.forEach(card => {
         const category = card.getAttribute('data-category') || '';
-        if (filter === 'all' || category.toLowerCase() === filter.toLowerCase()) {
+        if (filter === 'all' || category.toLowerCase().includes(filter.toLowerCase())) {
           card.style.display = 'block';
         } else {
           card.style.display = 'none';
@@ -808,45 +814,27 @@ function initFilters() {
    ========================================================================== */
 async function initTelemetry() {
   const dbStatusEl = document.getElementById('telemetry-db');
-  const latencyEl = document.getElementById('telemetry-latency');
-  const uptimeEl = document.getElementById('telemetry-uptime');
+  if (!dbStatusEl) return;
 
-  if (!dbStatusEl || !latencyEl) return;
-
-  const t0 = performance.now();
   try {
+    const t0 = performance.now();
     const res = await fetch('/api/health');
-    const t1 = performance.now();
-    const roundTrip = Math.round(t1 - t0);
+    const roundTrip = Math.round(performance.now() - t0);
 
     if (res.ok) {
       const data = await res.json();
-      latencyEl.textContent = `${roundTrip}ms`;
-
-      if (data.database && data.database.connected) {
-        dbStatusEl.textContent = 'MongoDB Atlas Connected';
-        dbStatusEl.className = 'telemetry-value highlight-green';
-      } else {
-        dbStatusEl.textContent = 'Operational (In-Memory Fallback)';
-        dbStatusEl.className = 'telemetry-value highlight-cyan';
-      }
-
-      if (uptimeEl && data.uptime) {
-        uptimeEl.textContent = data.uptime;
-      }
+      dbStatusEl.textContent = data.database && data.database.connected
+        ? `Live API (${roundTrip}ms)`
+        : `Local Portfolio API (${roundTrip}ms)`;
+      dbStatusEl.className = 'telemetry-value highlight-cyan';
     } else {
       throw new Error(`HTTP ${res.status}`);
     }
   } catch (err) {
-    if (window.location.hostname.endsWith('github.io') || isStaticHostMode) {
-      latencyEl.textContent = 'Edge CDN';
-      dbStatusEl.textContent = 'Static Snapshot (GitHub Pages)';
-      dbStatusEl.className = 'telemetry-value highlight-cyan';
-    } else {
-      latencyEl.textContent = 'Local Standalone';
-      dbStatusEl.textContent = 'Standalone Mode';
-      dbStatusEl.className = 'telemetry-value';
-    }
+    dbStatusEl.textContent = window.location.hostname.endsWith('github.io') || isStaticHostMode
+      ? 'Live Portfolio (GitHub Pages)'
+      : 'Resume Snapshot';
+    dbStatusEl.className = 'telemetry-value highlight-cyan';
   }
 }
 
@@ -911,8 +899,10 @@ function initContactForm() {
         showToast(errorMsg, 'error');
       }
     } catch (err) {
-      form.reset();
-      showToast('✨ Message received in offline demonstration mode! Thank you.', 'success');
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+      window.location.href = `mailto:ravinithishkumar2006@gmail.com?subject=${subject}&body=${body}`;
+      showToast('Opening your email client to send directly to ravinithishkumar2006@gmail.com.', 'success');
     } finally {
       if (submitBtn) {
         submitBtn.classList.remove('loading');
@@ -1001,7 +991,7 @@ function attachProjectModalTriggers() {
 
       document.getElementById('modal-project-title').textContent = data.title;
       document.getElementById('modal-project-cat').textContent = data.category;
-      document.getElementById('modal-project-img').src = data.image;
+      document.getElementById('modal-project-img').src = resolveSiteAssetUrl(data.image);
       document.getElementById('modal-project-summary').textContent = data.summary;
       document.getElementById('modal-project-architecture').textContent = data.architecture;
       document.getElementById('modal-demo-btn').href = data.liveUrl || '#';
@@ -1068,7 +1058,7 @@ function initClock() {
       second: '2-digit'
     };
     const istTime = new Date().toLocaleTimeString('en-US', options);
-    clockEl.textContent = `${istTime} IST (Chennai, India)`;
+    clockEl.textContent = `${istTime} IST (Theni, Tamil Nadu)`;
   }
 
   setInterval(update, 1000);

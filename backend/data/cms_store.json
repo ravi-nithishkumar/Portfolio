@@ -5,41 +5,41 @@
     "email": "ravinithiushkumar2006@gmail.com",
     "password": "$2b$10$yPUNbJNsyxMnQbZ3nYI4eeHUqOCBUb7qOvwrz/hFslMuYhDVmKdgW",
     "role": "admin",
-    "lastLogin": "2026-12-08T07:56:39.257Z"
+    "lastLogin": "2026-12-09T06:03:56.136Z"
   },
   "profile": {
     "name": "Ravinithishkumar S",
     "title": "B.E. Electronics and Communication Engineering",
-    "tagline": "Building intelligent solutions with code, creativity and technology.",
-    "bio": "Electronics and Communication Engineering student and software engineer with a strong focus on distributed architectures, AI-driven applications, full-stack systems, and modern web interfaces. Constantly exploring the intersection of embedded hardware, microservices, and reactive user experiences.",
-    "location": "Theni Tamil Nadu, India",
+    "tagline": "ECE Undergraduate (2024–2028) | AI & Computer Vision | Full-Stack Web & Embedded Systems",
+    "bio": "B.E. Electronics and Communication Engineering student at VSB Engineering College (CGPA: 8.21) focused on AI/ML, computer vision, full-stack web applications, and embedded systems. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
+    "location": "Theni, Tamil Nadu, India",
     "email": "ravinithishkumar2006@gmail.com",
     "phone": "+91 6383637001",
-    "avatarUrl": "/uploads/1790964027425-796638179.jpeg",
-    "updatedAt": "2026-10-02T18:02:25.659Z"
+    "avatarUrl": "/uploads/1796800069316-99103282.jpeg",
+    "updatedAt": "2026-12-09T07:07:57.408Z"
   },
   "hero": {
     "heading": "Ravinithishkumar S",
-    "subtitle": "ECE Student • Software Developer • AI Enthusiast",
-    "description": "Engineering intelligent distributed systems, scalable web applications, and immersive digital platforms with modern engineering rigor.",
+    "subtitle": "B.E. Electronics & Communication Engineering | AI, Web & Embedded Builder",
+    "description": "Developing AI/computer vision workflows, responsive full-stack web applications, and embedded electronics systems.",
     "ctaText": "Explore Projects",
     "ctaUrl": "#projects",
     "secondaryText": "Get in Touch",
     "secondaryUrl": "#contact",
-    "heroImage": "/uploads/1790964027425-796638179.jpeg",
+    "heroImage": "/uploads/1796800069316-99103282.jpeg",
     "heroBackground": "cyber-space",
     "isVisible": true,
-    "updatedAt": "2026-10-02T18:02:25.661Z"
+    "updatedAt": "2026-12-09T07:07:57.411Z"
   },
   "about": {
     "heading": "About Me",
-    "description": "Driven by curiosity and a passion for crafting robust digital tools. I bridge low-level engineering fundamentals from Electronics & Communication with modern full-stack web and cloud architectures.",
-    "currentlyExploring": "Distributed consensus algorithms, WebAssembly compute pipelines, and autonomous AI agents.",
+    "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 8.21) combining hardware & telecom fundamentals with Python, Java, C++, React.js, FastAPI, and OpenCV.",
+    "currentlyExploring": "YOLOv8 computer vision, FastAPI + React full-stack systems, embedded sensor interfacing, and applied cybersecurity.",
     "highlights": [
-      "B.E. in Electronics and Communication Engineering",
-      "Proficient in JavaScript (ESNext), TypeScript, Node.js, React, and Python",
-      "Builder of high-throughput web tools, AI telemetry, and open-source applications",
-      "Strong advocate for ultra-low latency, clean architecture, and intuitive UI design"
+      "B.E. in Electronics and Communication Engineering — VSB Engineering College (CGPA: 8.21)",
+      "Hands-on with Python, Java, C++, HTML5, CSS3, React.js, FastAPI, OpenCV, and PyTorch",
+      "Completed training & internships at BSNL Madurai SSA, New Technology Career Solutions, and Pegasystems",
+      "Builder of NIECP-AI, Smart Tourist Safety System, Banking Account Manager, and Blender 3D projects"
     ],
     "isVisible": true
   },
@@ -53,18 +53,18 @@
       "endDate": "2028",
       "status": "Pursuing",
       "location": "Karur, Tamil Nadu",
-      "description": "",
+      "description": "CGPA: 8.21 — Coursework in Digital Electronics, Signals & Systems, Microprocessors, Embedded Systems, Data Structures, and DBMS.",
       "createdAt": "2026-09-26T09:21:57.700Z",
       "updatedAt": "2026-09-26T09:21:57.700Z"
     },
     {
       "id": "edu-2",
-      "degree": "SRI VALLI VARADARAJ HR SEC SCHOOL",
-      "institution": "State Board of Higher Secondary Education",
-      "startDate": "2011",
+      "degree": "HSC (83.23%) & SSLC (80.00%)",
+      "institution": "SVVM Higher Secondary School",
+      "startDate": "2021",
       "endDate": "2024",
       "status": "Completed",
-      "description": "Physics, Chemistry, Mathematics, and Computer Science with academic distinction.",
+      "description": "Higher Secondary (83.23%) and SSLC (80.00%) with strong foundations in Mathematics, Physics, and Computer Science.",
       "location": "Tamil Nadu, India",
       "order": 2,
       "updatedAt": "2026-09-26T09:23:05.228Z"
@@ -72,71 +72,111 @@
   ],
   "skills": [
     {
+      "id": "skill-5",
+      "name": "Python",
+      "category": "Programming",
+      "experienceLabel": "Core Language & AI",
+      "icon": "devicon-python-plain colored",
+      "description": "FastAPI APIs, OpenCV/YOLOv8, automation & security scripting",
+      "level": 88,
+      "featured": true,
+      "displayOrder": 1,
+      "isEnabled": true
+    },
+    {
       "_id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
       "id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
       "name": "C++",
       "category": "Programming",
+      "experienceLabel": "Academic & Embedded",
       "icon": "devicon-cplusplus-plain colored",
-      "level": 85,
-      "yearsExperience": 2,
-      "description": "",
+      "level": 84,
+      "description": "Data structures, OOP fundamentals, microcontroller logic",
       "featured": false,
+      "displayOrder": 2,
       "isEnabled": true,
       "createdAt": "2026-09-28T09:28:18.958Z",
       "updatedAt": "2026-09-28T09:28:18.958Z"
     },
     {
-      "_id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
-      "id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
-      "name": "CSS",
-      "category": "Programming",
-      "icon": "devicon-css3-plain colored",
-      "level": 85,
-      "yearsExperience": 2,
-      "description": "",
-      "featured": false,
-      "isEnabled": true,
-      "createdAt": "2026-09-28T09:27:57.228Z",
-      "updatedAt": "2026-09-28T09:27:57.228Z"
-    },
-    {
-      "_id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
-      "id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
-      "name": "HTML",
-      "category": "Programming",
-      "icon": "devicon-html5-plain colored",
-      "level": 85,
-      "yearsExperience": 2,
-      "description": "",
-      "featured": false,
-      "isEnabled": true,
-      "createdAt": "2026-09-28T09:27:47.267Z",
-      "updatedAt": "2026-09-28T09:27:47.267Z"
-    },
-    {
       "_id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
       "id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
-      "name": "JAVA",
+      "name": "Java",
       "category": "Programming",
+      "experienceLabel": "Infosys Certified",
       "icon": "devicon-java-plain colored",
-      "level": 85,
-      "yearsExperience": 2,
-      "description": "",
+      "level": 78,
+      "description": "Core Java fundamentals & object-oriented design",
       "featured": false,
+      "displayOrder": 3,
       "isEnabled": true,
       "createdAt": "2026-09-28T09:27:23.383Z",
       "updatedAt": "2026-09-28T09:27:33.019Z"
     },
     {
-      "id": "skill-5",
-      "name": "Python",
-      "category": "Programming",
-      "icon": "devicon-python-plain colored",
-      "description": "Data processing, FastAPI microservices, automation scripting",
-      "level": 86,
-      "yearsExperience": 2,
+      "_id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+      "id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+      "name": "HTML5",
+      "category": "Web & Backend",
+      "experienceLabel": "Semantic Markup & SEO",
+      "icon": "devicon-html5-plain colored",
+      "level": 90,
+      "description": "Semantic HTML5 structure, forms & accessible documents",
+      "featured": true,
+      "displayOrder": 4,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:27:47.267Z",
+      "updatedAt": "2026-09-28T09:27:47.267Z"
+    },
+    {
+      "_id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+      "id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+      "name": "CSS3",
+      "category": "Web & Backend",
+      "experienceLabel": "Flexbox, Grid & Responsive",
+      "icon": "devicon-css3-plain colored",
+      "level": 88,
+      "description": "Flexbox & Grid layouts, mobile-first media queries",
       "featured": true,
       "displayOrder": 5,
+      "isEnabled": true,
+      "createdAt": "2026-09-28T09:27:57.228Z",
+      "updatedAt": "2026-09-28T09:27:57.228Z"
+    },
+    {
+      "id": "skill-react",
+      "name": "React.js & FastAPI",
+      "category": "Web & Backend",
+      "experienceLabel": "Full-Stack Projects",
+      "icon": "devicon-react-original colored",
+      "description": "Frontend interfaces, REST APIs, WebSockets, Firebase",
+      "level": 82,
+      "featured": true,
+      "displayOrder": 6,
+      "isEnabled": true
+    },
+    {
+      "id": "skill-cv",
+      "name": "OpenCV & YOLOv8",
+      "category": "AI & Vision",
+      "experienceLabel": "Computer Vision & ML",
+      "icon": "devicon-opencv-plain colored",
+      "description": "Object detection, PyTorch inference, real-time video analytics",
+      "level": 82,
+      "featured": true,
+      "displayOrder": 7,
+      "isEnabled": true
+    },
+    {
+      "id": "skill-embedded",
+      "name": "Embedded & Arduino",
+      "category": "Embedded",
+      "experienceLabel": "B.E. ECE & Internships",
+      "icon": "devicon-arduino-plain colored",
+      "description": "Microcontrollers, IoT sensors, hardware-firmware integration",
+      "level": 85,
+      "featured": true,
+      "displayOrder": 8,
       "isEnabled": true
     }
   ],
@@ -259,7 +299,7 @@
       "metrics": [
         "Real-Time Ledger",
         "Multi-Account Sync",
-        "Sub-50ms Transfers"
+        "Validated Transfers"
       ],
       "githubUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
       "liveUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
@@ -300,8 +340,8 @@
       ],
       "metrics": [
         "Interactive Hall Map",
-        "Instant Seat Locking",
-        "Sub-10ms UI Renders"
+        "Seat Locking",
+        "Digital Checkout"
       ],
       "githubUrl": "https://github.com/ravirio06/booking-tickets",
       "liveUrl": "https://github.com/ravirio06/booking-tickets",
@@ -347,9 +387,9 @@
         "NSWS API"
       ],
       "metrics": [
-        "7+ Govt Portals Tracked",
-        "Sub-100ms UI Renders",
-        "Zero-Trust Security"
+        "NSWS Workflow Guide",
+        "Compliance Checklists",
+        "AI Regulatory Copilot"
       ],
       "githubUrl": "https://github.com/ravirio06/NIECP-AI",
       "liveUrl": "https://github.com/ravirio06/NIECP-AI",
@@ -391,13 +431,13 @@
         "FastAPI"
       ],
       "metrics": [
-        "Sub-100ms Inference Streaming",
-        "10+ Scaffolding Blueprints",
-        "Zero Lock-in"
+        "Prompt Scaffolding",
+        "React + FastAPI",
+        "Developer Copilot"
       ],
       "githubUrl": "https://github.com/ravirio06/buildAI",
-      "liveUrl": "https://buildai.ravinithish.dev",
-      "demoUrl": "https://buildai.ravinithish.dev",
+      "liveUrl": "https://github.com/ravirio06/buildAI",
+      "demoUrl": "https://github.com/ravirio06/buildAI",
       "startDate": "2024",
       "endDate": "Present",
       "featured": true,
@@ -625,12 +665,23 @@
   ],
   "resumes": [
     {
+      "_id": "eb8031ea-9935-4560-b450-1ca8b395bd5d",
+      "id": "eb8031ea-9935-4560-b450-1ca8b395bd5d",
+      "title": "Ravinithishkumar_S_Resume (1).pdf",
+      "filename": "1796800372261-734112148.pdf",
+      "fileUrl": "/uploads/1796800372261-734112148.pdf",
+      "fileSizeBytes": 89983,
+      "isCurrent": true,
+      "createdAt": "2026-12-09T07:12:52.267Z",
+      "updatedAt": "2026-12-09T07:12:52.267Z"
+    },
+    {
       "id": "res-1",
       "title": "RAVINITHISHKUMAR_S_Final_Resume_2024_2028.pdf",
       "filename": "1790439641364-780755108.pdf",
       "fileUrl": "/uploads/1790439641364-780755108.pdf",
       "fileSizeBytes": 70870,
-      "isCurrent": true,
+      "isCurrent": false,
       "uploadedAt": "2026-09-26T16:20:41.386Z"
     }
   ],
@@ -668,10 +719,10 @@
     "primaryColor": "#6366f1",
     "secondaryColor": "#06b6d4",
     "theme": "dark",
-    "contactEmail": "ravinithishkumar.dev@gmail.com",
-    "contactPhone": "+91 98765 43210",
-    "location": "Chennai, Tamil Nadu, India",
-    "footerText": "Engineering scalable distributed architectures, robust backend microservices, and interactive modern web applications.",
+    "contactEmail": "ravinithishkumar2006@gmail.com",
+    "contactPhone": "+91 6383637001",
+    "location": "Theni, Tamil Nadu, India",
+    "footerText": "B.E. Electronics & Communication Engineering undergraduate portfolio — building AI, full-stack web, and embedded systems projects.",
     "copyrightText": "© 2024-2026 Ravinithishkumar S. All rights reserved.",
     "sectionsOrder": [
       "hero",
@@ -707,6 +758,28 @@
     "updatedAt": "2026-09-28T18:13:45.456Z"
   },
   "media": [
+    {
+      "_id": "264ebd88-d769-4376-938d-c9d0dcc25571",
+      "id": "264ebd88-d769-4376-938d-c9d0dcc25571",
+      "filename": "1796800372261-734112148.pdf",
+      "originalName": "Ravinithishkumar_S_Resume (1).pdf",
+      "mimeType": "application/pdf",
+      "sizeBytes": 89983,
+      "url": "/uploads/1796800372261-734112148.pdf",
+      "createdAt": "2026-12-09T07:12:52.271Z",
+      "updatedAt": "2026-12-09T07:12:52.271Z"
+    },
+    {
+      "_id": "164c9a13-873f-4213-9b68-182a0ad119db",
+      "id": "164c9a13-873f-4213-9b68-182a0ad119db",
+      "filename": "1796800069316-99103282.jpeg",
+      "originalName": "WhatsApp Image 2026-10-02 at 5.11.17 PM.jpeg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 53046,
+      "url": "/uploads/1796800069316-99103282.jpeg",
+      "createdAt": "2026-12-09T07:07:49.343Z",
+      "updatedAt": "2026-12-09T07:07:49.343Z"
+    },
     {
       "_id": "def60346-81f7-445a-ae09-b3b2649a7eeb",
       "id": "def60346-81f7-445a-ae09-b3b2649a7eeb",
@@ -926,6 +999,110 @@
     }
   ],
   "activityLogs": [
+    {
+      "id": "4faebcb9-68ba-4bb6-a0b0-1dcd9ddd8c21",
+      "admin": "admin",
+      "action": "RESUME_SET_CURRENT",
+      "details": "Selected active resume: Ravinithishkumar_S_Resume (1).pdf",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:13:36.543Z"
+    },
+    {
+      "id": "1c5e154d-4443-4e30-ab4c-3374ec57c04b",
+      "admin": "admin",
+      "action": "RESUME_SET_CURRENT",
+      "details": "Selected active resume: RAVINITHISHKUMAR_S_Final_Resume_2024_2028.pdf",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:12:56.957Z"
+    },
+    {
+      "id": "efc878fd-bfe5-454f-a628-8cf68dc55c21",
+      "admin": "admin",
+      "action": "RESUME_UPLOADED",
+      "details": "Uploaded resume PDF: Ravinithishkumar_S_Resume (1).pdf",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:12:52.274Z"
+    },
+    {
+      "id": "bcbc03c4-8b3a-4c9c-89fb-9f42266a7cd1",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:07:57.415Z"
+    },
+    {
+      "id": "aadd697b-1f4b-4547-9820-45b6ec1135d5",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:07:49.373Z"
+    },
+    {
+      "id": "234cf83f-eece-454c-aed6-9d6f01a2af2e",
+      "admin": "admin",
+      "action": "MEDIA_UPLOADED",
+      "details": "Uploaded 1 asset(s) to media library",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T07:07:49.348Z"
+    },
+    {
+      "id": "e9319754-9515-43a3-a20d-ffaa6dc84af1",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:08:42.543Z"
+    },
+    {
+      "id": "82dd1cd6-8de0-4faf-b971-d453d1b94ec0",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:08:01.870Z"
+    },
+    {
+      "id": "e1d8b797-5053-4d2e-989b-357c07678706",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:06:16.049Z"
+    },
+    {
+      "id": "e4fa46a2-bd04-4e98-b6a6-6b6b9d52ee0d",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:06:13.797Z"
+    },
+    {
+      "id": "ca71dc31-5a2b-4794-9061-a9f92fe1ee6b",
+      "admin": "admin",
+      "action": "HERO_UPDATED",
+      "details": "Updated hero section configurations",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:05:27.445Z"
+    },
+    {
+      "id": "88bea6d4-3e13-47a1-8df6-cfaa191e1044",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:03:56.141Z"
+    },
+    {
+      "id": "c2e301f0-d6db-44bb-8eb5-f81276ed7781",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-09T06:02:58.476Z"
+    },
     {
       "id": "0ca9af9b-9e34-4879-878c-cf8712bd084d",
       "admin": "admin",
@@ -2421,110 +2598,6 @@
       "details": "Created project: buildAI Next Generation (buildai-next-gen)",
       "ipAddress": "::1",
       "timestamp": "2026-09-26T16:32:15.797Z"
-    },
-    {
-      "id": "40533adb-528a-431a-84e4-4f099f45d356",
-      "admin": "admin",
-      "action": "PROFILE_UPDATED",
-      "details": "Updated profile information for Ravinithishkumar S",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.787Z"
-    },
-    {
-      "id": "e19a4cec-94b7-4383-84be-03c00ba9e35f",
-      "admin": "admin",
-      "action": "ADMIN_LOGIN",
-      "details": "Successful administrator authentication",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.694Z"
-    },
-    {
-      "id": "5f04aeec-9d63-4018-bb7f-d5e1b1c41091",
-      "admin": "admin",
-      "action": "SEO_UPDATED",
-      "details": "Updated SEO & Open Graph meta configuration",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.280Z"
-    },
-    {
-      "id": "e03c619b-f747-4076-b1f6-193fcae60e7a",
-      "admin": "admin",
-      "action": "SETTINGS_UPDATED",
-      "details": "Updated site theme, section order, and configuration",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.276Z"
-    },
-    {
-      "id": "fddc5078-3a85-4e89-9fb7-fc41c45bdf06",
-      "admin": "admin",
-      "action": "SKILL_DELETED",
-      "details": "Deleted skill: PyTorch Deep Learning",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.251Z"
-    },
-    {
-      "id": "c02fac97-d10b-4965-8b44-a9af95219b4a",
-      "admin": "admin",
-      "action": "SKILL_CREATED",
-      "details": "Created skill: PyTorch Deep Learning",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.242Z"
-    },
-    {
-      "id": "68370856-4119-4ea8-8684-7546ff7e2457",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: buildAI Next Generation (Updated)",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.235Z"
-    },
-    {
-      "id": "a0ec4da2-4baa-427e-86e4-cec2fd3e45a1",
-      "admin": "admin",
-      "action": "PROJECT_UPDATED",
-      "details": "Updated project: buildAI Next Generation (Updated)",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.230Z"
-    },
-    {
-      "id": "47e6032b-5cf2-4861-b69d-0c2c3edf86d8",
-      "admin": "admin",
-      "action": "PROJECT_CREATED",
-      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.224Z"
-    },
-    {
-      "id": "b9075c39-6f13-471d-b8fc-e0566741ee89",
-      "admin": "admin",
-      "action": "PROFILE_UPDATED",
-      "details": "Updated profile information for Ravinithishkumar S",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.218Z"
-    },
-    {
-      "id": "49fa540b-c0f0-4382-81e0-813630e27cbf",
-      "admin": "admin",
-      "action": "ADMIN_LOGIN",
-      "details": "Successful administrator authentication",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:30:06.146Z"
-    },
-    {
-      "id": "33f377d6-a05d-448c-895a-71846fbdce6b",
-      "admin": "admin",
-      "action": "SOCIAL_LINK_DELETED",
-      "details": "Deleted social link: Email",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:21:30.253Z"
-    },
-    {
-      "id": "7e621ab8-c21b-4093-99b9-cbedd31c9a03",
-      "admin": "admin",
-      "action": "SOCIAL_LINK_DELETED",
-      "details": "Deleted social link: X / Twitter",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:21:27.778Z"
     }
   ],
   "seoSettings": {
