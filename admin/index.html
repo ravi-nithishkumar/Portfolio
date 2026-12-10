@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin CMS Console — Ravinithishkumar S Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       LOGIN VIEW
+       ========================================== -->
+  <div id="login-view" style="display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px;">
+    <div class="glass-panel" style="width: 100%; max-width: 440px; padding: 36px 32px; border: 1px solid rgba(99, 102, 241, 0.25); box-shadow: 0 0 50px rgba(0,0,0,0.8);">
+      <div style="text-align: center; margin-bottom: 28px;">
+        <div class="brand-logo-icon" style="margin: 0 auto 16px; width: 48px; height: 48px; font-size: 1.3rem;">&lt;R/&gt;</div>
+        <h2 style="font-size: 1.4rem; font-weight: 800; color: #fff;">Admin Command Center</h2>
+        <p style="font-size: 0.84rem; color: var(--text-muted); margin-top: 6px;">Authenticate to manage live portfolio content & telemetry.</p>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-identifier">Email or Username</label>
+          <div style="position: relative;">
+            <input type="text" id="login-identifier" class="form-control" placeholder="admin or admin@ravinithish.dev" required autocomplete="username">
+            <i class='bx bx-user' style="position: absolute; right: 14px; top: 12px; color: var(--text-dim); font-size: 1.1rem;"></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <div style="position: relative;">
+            <input type="password" id="login-password" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+            <i class='bx bx-lock-alt' style="position: absolute; right: 14px; top: 12px; color: var(--text-dim); font-size: 1.1rem;"></i>
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+          <label style="display: flex; align-items: center; gap: 8px; font-size: 0.84rem; color: var(--text-muted); cursor: pointer;">
+            <input type="checkbox" id="login-remember" style="accent-color: var(--accent-primary);">
+            <span>Remember me (30 days)</span>
+          </label>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <button type="submit" id="login-submit-btn" class="btn btn-primary" style="justify-content: center; width: 100%; padding: 12px;">
+            <i class='bx bx-log-in'></i> Authenticate & Enter CMS
+          </button>
+          <button type="button" id="login-demo-btn" class="btn btn-secondary" style="justify-content: center; width: 100%;">
+            <i class='bx bx-key'></i> Auto-Fill Demo Credentials (admin / admin123)
+          </button>
+          <a href="/" class="btn btn-secondary" style="justify-content: center; width: 100%; font-size: 0.8rem; background: transparent; border: none; color: var(--text-dim);">
+            <i class='bx bx-arrow-back'></i> Return to Public Portfolio
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MAIN ADMIN CMS APPLICATION VIEW
+       ========================================== -->
+  <div id="app-view" class="admin-layout" style="display: none;">
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <div class="sidebar-header">
+        <a href="#dashboard" class="brand-badge">
+          <div class="brand-logo-icon">&lt;R/&gt;</div>
+          <div>
+            <div class="brand-title">Ravinithish.dev</div>
+            <div class="brand-subtitle">CMS Master</div>
+          </div>
+        </a>
+      </div>
+
+      <nav class="sidebar-menu">
+        <div class="menu-section-label">Main Console</div>
+        <a class="nav-item active" data-view="dashboard">
+          <i class='bx bx-grid-alt'></i>
+          <span>Dashboard</span>
+        </a>
+        <a class="nav-item" data-view="messages">
+          <i class='bx bx-envelope'></i>
+          <span>Contact Inquiries</span>
+          <span class="badge-count" id="sidebar-unread-count" style="display: none;">0</span>
+        </a>
+
+        <div class="menu-section-label">Core Content</div>
+        <a class="nav-item" data-view="profile">
+          <i class='bx bx-user'></i>
+          <span>Profile Info</span>
+        </a>
+        <a class="nav-item" data-view="hero">
+          <i class='bx bx-layout'></i>
+          <span>Hero Section</span>
+        </a>
+        <a class="nav-item" data-view="about">
+          <i class='bx bx-info-circle'></i>
+          <span>About Section</span>
+        </a>
+        <a class="nav-item" data-view="skills">
+          <i class='bx bx-code-alt'></i>
+          <span>Skills Matrix</span>
+        </a>
+        <a class="nav-item" data-view="projects">
+          <i class='bx bx-folder-open'></i>
+          <span>Projects</span>
+        </a>
+
+        <div class="menu-section-label">Credentials & Career</div>
+        <a class="nav-item" data-view="experience">
+          <i class='bx bx-briefcase-alt-2'></i>
+          <span>Experience</span>
+        </a>
+        <a class="nav-item" data-view="education">
+          <i class='bx bx-graduation'></i>
+          <span>Education</span>
+        </a>
+        <a class="nav-item" data-view="achievements">
+          <i class='bx bx-trophy'></i>
+          <span>Achievements</span>
+        </a>
+        <a class="nav-item" data-view="certificates">
+          <i class='bx bx-certification'></i>
+          <span>Certificates</span>
+        </a>
+        <a class="nav-item" data-view="resumes">
+          <i class='bx bx-file'></i>
+          <span>Resume Files</span>
+        </a>
+        <a class="nav-item" data-view="social">
+          <i class='bx bx-share-alt'></i>
+          <span>Social Links</span>
+        </a>
+
+        <div class="menu-section-label">Administration</div>
+        <a class="nav-item" data-view="media">
+          <i class='bx bx-image'></i>
+          <span>Media Library</span>
+        </a>
+        <a class="nav-item" data-view="seo">
+          <i class='bx bx-search-alt'></i>
+          <span>SEO & Meta</span>
+        </a>
+        <a class="nav-item" data-view="settings">
+          <i class='bx bx-cog'></i>
+          <span>Site Settings</span>
+        </a>
+        <a class="nav-item" data-view="logs">
+          <i class='bx bx-history'></i>
+          <span>Activity Audit</span>
+        </a>
+        <a class="nav-item" data-view="account">
+          <i class='bx bx-shield-quarter'></i>
+          <span>Admin Account</span>
+        </a>
+        <a class="nav-item" id="sidebar-logout-btn" style="color: var(--accent-rose); margin-top: 10px;">
+          <i class='bx bx-log-out'></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN BODY -->
+    <main class="admin-main">
+      <!-- TOPBAR -->
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button class="sidebar-toggle-btn" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar">
+            <i class='bx bx-menu'></i>
+          </button>
+          <h1 class="page-title" id="current-view-title">Dashboard Overview</h1>
+        </div>
+
+        <div class="topbar-right">
+          <a href="/" target="_blank" class="btn btn-secondary btn-sm" title="Preview live public website in new tab">
+            <i class='bx bx-link-external'></i> Preview Website
+          </a>
+          <button id="topbar-inquiries-btn" class="btn btn-secondary btn-sm" title="View messages">
+            <i class='bx bx-bell'></i>
+            <span id="topbar-unread-badge" style="background: var(--accent-amber); color: #000; padding: 1px 6px; border-radius: 10px; font-size: 0.72rem; font-weight: 700; margin-left: 4px;">0</span>
+          </button>
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; font-family: var(--font-code); color: var(--accent-cyan); background: rgba(6, 182, 212, 0.1); padding: 5px 12px; border-radius: 20px; border: 1px solid rgba(6, 182, 212, 0.25);">
+            <i class='bx bx-user-circle' style="font-size: 1.1rem;"></i>
+            <span id="topbar-admin-name">admin</span>
+          </div>
+          <button id="topbar-logout-btn" class="btn btn-danger btn-sm" title="Logout">
+            <i class='bx bx-log-out'></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- VIEWS CONTAINER -->
+      <div class="page-container" id="views-container">
+
+        <!-- VIEW: DASHBOARD -->
+        <section id="view-dashboard" class="cms-view">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon indigo"><i class='bx bx-folder'></i></div>
+              <div>
+                <div class="stat-val" id="stat-total-projects">0</div>
+                <div class="stat-label">Total Projects</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon cyan"><i class='bx bx-code-alt'></i></div>
+              <div>
+                <div class="stat-val" id="stat-total-skills">0</div>
+                <div class="stat-label">Active Skills</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon amber"><i class='bx bx-envelope'></i></div>
+              <div>
+                <div class="stat-val" id="stat-unread-messages">0</div>
+                <div class="stat-label">Unread Inquiries</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon emerald"><i class='bx bx-certification'></i></div>
+              <div>
+                <div class="stat-val" id="stat-certificates">0</div>
+                <div class="stat-label">Certificates</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon violet"><i class='bx bx-check-circle'></i></div>
+              <div>
+                <div class="stat-val" id="stat-profile-completion">100%</div>
+                <div class="stat-label">Profile Completion</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Action Buttons -->
+          <div style="display: flex; gap: 12px; margin-bottom: 28px; flex-wrap: wrap;">
+            <button class="btn btn-primary" onclick="window.cms.switchView('projects', { action: 'new' })">
+              <i class='bx bx-plus'></i> Add New Project
+            </button>
+            <button class="btn btn-secondary" onclick="window.cms.switchView('skills', { action: 'new' })">
+              <i class='bx bx-plus'></i> Add Skill
+            </button>
+            <button class="btn btn-secondary" onclick="window.cms.switchView('resumes')">
+              <i class='bx bx-upload'></i> Upload Resume PDF
+            </button>
+            <button class="btn btn-secondary" onclick="window.cms.switchView('media')">
+              <i class='bx bx-image-add'></i> Upload Media
+            </button>
+            <button class="btn btn-secondary" onclick="window.cms.exportBackup()">
+              <i class='bx bx-download'></i> Full JSON Backup
+            </button>
+          </div>
+
+          <!-- Recent Inquiries & Activity Split -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 24px;">
+            <div class="glass-panel">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px;">
+                <h3 style="font-size: 1.1rem; color: #fff; font-weight: 700;">Recent Inquiries</h3>
+                <button class="btn btn-secondary btn-sm" onclick="window.cms.switchView('messages')">View All</button>
+              </div>
+              <div class="table-responsive">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Sender</th>
+                      <th>Message</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dashboard-recent-messages">
+                    <tr><td colspan="3" style="text-align: center; color: var(--text-dim);">No inquiries yet.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="glass-panel">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px;">
+                <h3 style="font-size: 1.1rem; color: #fff; font-weight: 700;">Live Activity Audit</h3>
+                <button class="btn btn-secondary btn-sm" onclick="window.cms.switchView('logs')">View Logs</button>
+              </div>
+              <div id="dashboard-recent-logs" style="display: flex; flex-direction: column; gap: 10px; max-height: 280px; overflow-y: auto;">
+                <div style="color: var(--text-dim); font-size: 0.85rem; text-align: center;">Loading activity...</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW: PROFILE -->
+        <section id="view-profile" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 800px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">Developer Profile Information</h3>
+            <form id="profile-form">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="profile-name">Full Name</label>
+                  <input type="text" id="profile-name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="profile-title">Professional Title</label>
+                  <input type="text" id="profile-title" class="form-control" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profile-tagline">Short Tagline</label>
+                <input type="text" id="profile-tagline" class="form-control">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="profile-bio">Comprehensive Bio</label>
+                <textarea id="profile-bio" class="form-control" rows="4"></textarea>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="profile-location">Location</label>
+                  <input type="text" id="profile-location" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="profile-email">Primary Email</label>
+                  <input type="email" id="profile-email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="profile-phone">Contact Phone</label>
+                  <input type="text" id="profile-phone" class="form-control">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Profile Photo</label>
+                <div style="display: flex; gap: 16px; align-items: center; margin-top: 8px;">
+                  <div id="profile-avatar-dropzone" style="position: relative; width: 76px; height: 76px; border-radius: 14px; overflow: hidden; cursor: pointer; border: 2px dashed var(--accent-primary); flex-shrink: 0;" title="Click or Drag & Drop image here">
+                    <img id="profile-avatar-preview" src="/assets/avatar.jpg" alt="Avatar Preview" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div id="profile-avatar-overlay" style="position: absolute; inset: 0; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.2s;" onmouseenter="this.style.opacity='1'" onmouseleave="this.style.opacity='0'">
+                      <i class='bx bx-camera' style="color: #fff; font-size: 1.5rem;"></i>
+                    </div>
+                  </div>
+                  <div style="flex: 1;">
+                    <input type="text" id="profile-avatar-url" class="form-control" placeholder="/assets/avatar.jpg" style="margin-bottom: 8px;">
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+                      <input type="file" id="profile-avatar-file" accept="image/*,.jpg,.jpeg,.png,.webp,.svg,.gif,.jfif,.pjpeg,.avif" style="display: none;">
+                      <label for="profile-avatar-file" class="btn btn-secondary btn-sm" id="profile-upload-label" style="cursor: pointer; display: inline-flex; align-items: center; gap: 6px; margin: 0;">
+                        <i class='bx bx-upload' id="profile-upload-icon"></i>
+                        <span id="profile-upload-text">Upload New Image</span>
+                      </label>
+                      <button type="button" class="btn btn-secondary btn-sm" onclick="window.cms.openMediaPicker('profile-avatar-url', 'profile-avatar-preview')">
+                        <i class='bx bx-images'></i> Choose from Media Library
+                      </button>
+                      <button type="button" class="btn btn-secondary btn-sm" id="profile-avatar-reset-btn" title="Reset to default photo" style="padding: 6px 10px; color: var(--text-muted);">
+                        <i class='bx bx-undo'></i> Reset
+                      </button>
+                    </div>
+                    <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 6px;">
+                      Supports JPG, PNG, WEBP, GIF, SVG, AVIF (max 10MB). Image is auto-optimized and saved immediately.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Save Profile Changes
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW: HERO -->
+        <section id="view-hero" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 800px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">Hero Section Management</h3>
+            <form id="hero-form">
+              <div class="form-group">
+                <label class="form-label" for="hero-heading">Hero Heading</label>
+                <input type="text" id="hero-heading" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="hero-subtitle">Subtitle / Typing Roles</label>
+                <input type="text" id="hero-subtitle" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="hero-description">Hero Introductory Description</label>
+                <textarea id="hero-description" class="form-control" rows="3"></textarea>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="hero-cta-text">Primary CTA Text</label>
+                  <input type="text" id="hero-cta-text" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="hero-cta-url">Primary CTA URL</label>
+                  <input type="text" id="hero-cta-url" class="form-control">
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="hero-sec-text">Secondary Button Text</label>
+                  <input type="text" id="hero-sec-text" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="hero-sec-url">Secondary Button URL</label>
+                  <input type="text" id="hero-sec-url" class="form-control">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="hero-image">Hero Illustration / Image URL</label>
+                <div style="display: flex; gap: 12px; align-items: center;">
+                  <input type="text" id="hero-image" class="form-control" placeholder="/assets/avatar.jpg" style="flex: 1;">
+                  <input type="file" id="hero-image-file" accept="image/*" style="display: none;">
+                  <label for="hero-image-file" class="btn btn-secondary btn-sm" style="cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; margin: 0;">
+                    <i class='bx bx-upload'></i> Upload
+                  </label>
+                  <button type="button" class="btn btn-secondary btn-sm" onclick="window.cms.openMediaPicker('hero-image')" style="white-space: nowrap;">
+                    <i class='bx bx-images'></i> Choose
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                  <input type="checkbox" id="hero-visible" style="accent-color: var(--accent-primary);">
+                  <span style="font-weight: 600; color: #fff;">Display Hero Section on Public Site</span>
+                </label>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Save Hero Section
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW: ABOUT -->
+        <section id="view-about" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 800px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">About Section & Highlights</h3>
+            <form id="about-form">
+              <div class="form-group">
+                <label class="form-label" for="about-heading">About Heading</label>
+                <input type="text" id="about-heading" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="about-description">About Description</label>
+                <textarea id="about-description" class="form-control" rows="4"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="about-exploring">Currently Exploring</label>
+                <input type="text" id="about-exploring" class="form-control">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="about-highlights">Personal Highlights (one per line)</label>
+                <textarea id="about-highlights" class="form-control" rows="4" placeholder="Highlight 1&#10;Highlight 2&#10;Highlight 3"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                  <input type="checkbox" id="about-visible" style="accent-color: var(--accent-primary);">
+                  <span style="font-weight: 600; color: #fff;">Display About Section on Public Site</span>
+                </label>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Save About Section
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW: PROJECTS -->
+        <section id="view-projects" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Portfolio Projects Management</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Create, edit, duplicate, feature, or publish engineering projects.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openProjectModal()">
+              <i class='bx bx-plus'></i> Create New Project
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Thumbnail</th>
+                  <th>Title & Slug</th>
+                  <th>Category</th>
+                  <th>Featured</th>
+                  <th>Status</th>
+                  <th>Order</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="projects-table-body">
+                <tr><td colspan="7" style="text-align: center;">Loading projects...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: SKILLS -->
+        <section id="view-skills" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Technical Skills Matrix</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Manage skills, proficiency levels, categories, and icons.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openSkillModal()">
+              <i class='bx bx-plus'></i> Add New Skill
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Skill Name</th>
+                  <th>Category</th>
+                  <th>Level (%)</th>
+                  <th>Experience</th>
+                  <th>Featured</th>
+                  <th>Enabled</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="skills-table-body">
+                <tr><td colspan="7" style="text-align: center;">Loading skills...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: EDUCATION -->
+        <section id="view-education" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Education Records</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Manage university, degree, and school milestones.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openEducationModal()">
+              <i class='bx bx-plus'></i> Add Education Record
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Degree / Certificate</th>
+                  <th>Institution</th>
+                  <th>Years</th>
+                  <th>Status</th>
+                  <th>Location</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="education-table-body">
+                <tr><td colspan="6" style="text-align: center;">Loading education records...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: EXPERIENCE -->
+        <section id="view-experience" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Work & Internship Experience</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Professional career history (can be hidden on public site if none).</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openExperienceModal()">
+              <i class='bx bx-plus'></i> Add Experience Record
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Job Title</th>
+                  <th>Company</th>
+                  <th>Duration</th>
+                  <th>Location</th>
+                  <th>Published</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="experience-table-body">
+                <tr><td colspan="6" style="text-align: center;">Loading experience...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: ACHIEVEMENTS -->
+        <section id="view-achievements" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Achievements & Competitions</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Awards, hackathons, and honors.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openAchievementModal()">
+              <i class='bx bx-plus'></i> Add Achievement
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Organization</th>
+                  <th>Date</th>
+                  <th>Featured</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="achievements-table-body">
+                <tr><td colspan="5" style="text-align: center;">Loading achievements...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: CERTIFICATES -->
+        <section id="view-certificates" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Certifications Management</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Industry credentials, licenses, and verified certificates.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openCertificateModal()">
+              <i class='bx bx-plus'></i> Add Certificate
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Certificate Title</th>
+                  <th>Issuer</th>
+                  <th>Issue Date</th>
+                  <th>Credential ID</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="certificates-table-body">
+                <tr><td colspan="5" style="text-align: center;">Loading certificates...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: RESUMES -->
+        <section id="view-resumes" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Resume / CV Management</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Upload PDF resumes. The active resume is linked to the public "Download CV" button.</p>
+            </div>
+            <div>
+              <input type="file" id="resume-file-input" accept="application/pdf" style="display: none;">
+              <button class="btn btn-primary" onclick="document.getElementById('resume-file-input').click()">
+                <i class='bx bx-upload'></i> Upload New PDF Resume
+              </button>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Title / Filename</th>
+                  <th>File Size</th>
+                  <th>Status</th>
+                  <th>Upload Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="resumes-table-body">
+                <tr><td colspan="5" style="text-align: center;">Loading resumes...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: SOCIAL -->
+        <section id="view-social" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Social & External Links</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Manage GitHub, LinkedIn, X, and other contact links without touching source code.</p>
+            </div>
+            <button class="btn btn-primary" onclick="window.cms.openSocialModal()">
+              <i class='bx bx-plus'></i> Add Social Link
+            </button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Platform</th>
+                  <th>URL</th>
+                  <th>Icon</th>
+                  <th>Visible</th>
+                  <th>Order</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="social-table-body">
+                <tr><td colspan="6" style="text-align: center;">Loading social links...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: MESSAGES -->
+        <section id="view-messages" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Received Contact Inquiries</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Live messages submitted through the portfolio contact form.</p>
+            </div>
+            <div style="display: flex; gap: 10px;">
+              <button class="btn btn-secondary btn-sm" onclick="window.cms.exportMessages()">
+                <i class='bx bx-download'></i> Export Inquiries (JSON)
+              </button>
+            </div>
+          </div>
+
+          <!-- Filters bar -->
+          <div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; align-items: center;">
+            <div style="flex: 1; min-width: 250px;">
+              <input type="text" id="messages-search" class="form-control" placeholder="Search inquiries by name, email, or message text...">
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <button class="btn btn-secondary btn-sm msg-filter-btn active" data-status="all">All</button>
+              <button class="btn btn-secondary btn-sm msg-filter-btn" data-status="new">Unread / New</button>
+              <button class="btn btn-secondary btn-sm msg-filter-btn" data-status="read">Read</button>
+              <button class="btn btn-secondary btn-sm msg-filter-btn" data-status="replied">Replied</button>
+              <button class="btn btn-secondary btn-sm msg-filter-btn" data-status="archived">Archived</button>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Sender Info</th>
+                  <th>Message Body</th>
+                  <th>Status</th>
+                  <th>Received Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="messages-table-body">
+                <tr><td colspan="5" style="text-align: center;">Loading inquiries...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: SEO -->
+        <section id="view-seo" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 800px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">Search Engine Optimization & Social Previews</h3>
+            <form id="seo-form">
+              <div class="form-group">
+                <label class="form-label" for="seo-title">Site Title</label>
+                <input type="text" id="seo-title" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="seo-meta-desc">Meta Description</label>
+                <textarea id="seo-meta-desc" class="form-control" rows="3" required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="seo-keywords">Keywords (comma-separated)</label>
+                <input type="text" id="seo-keywords" class="form-control">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="seo-author">Author Name</label>
+                <input type="text" id="seo-author" class="form-control">
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="seo-og-title">Open Graph (OG) Title</label>
+                  <input type="text" id="seo-og-title" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="seo-og-image">OG Preview Image URL</label>
+                  <input type="text" id="seo-og-image" class="form-control">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="seo-og-desc">Open Graph Description</label>
+                <textarea id="seo-og-desc" class="form-control" rows="2"></textarea>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Save SEO Configuration
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW: SETTINGS -->
+        <section id="view-settings" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 850px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">Site Settings & Section Order</h3>
+            <form id="settings-form">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="settings-sitename">Site Name</label>
+                  <input type="text" id="settings-sitename" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="settings-logo">Logo Text / Icon</label>
+                  <input type="text" id="settings-logo" class="form-control">
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                  <label class="form-label" for="settings-primary-color">Primary Accent Color</label>
+                  <input type="color" id="settings-primary-color" class="form-control" style="height: 44px; padding: 2px 6px;">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="settings-secondary-color">Secondary Accent Color</label>
+                  <input type="color" id="settings-secondary-color" class="form-control" style="height: 44px; padding: 2px 6px;">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="settings-theme">Default Theme</label>
+                  <select id="settings-theme" class="form-control">
+                    <option value="dark">Deep Space Dark</option>
+                    <option value="cyber">Cyberpunk Neon</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Section Ordering -->
+              <div class="form-group" style="margin-top: 10px;">
+                <label class="form-label">Portfolio Sections Order (Move Up/Down to rearrange on public website)</label>
+                <div class="order-list" id="settings-sections-order-list">
+                  <!-- Dynamically rendered -->
+                </div>
+              </div>
+
+              <!-- Section Visibility Toggles -->
+              <div class="form-group" style="margin-top: 24px;">
+                <label class="form-label">Section Visibility Toggles</label>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 8px;">
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-hero" style="accent-color: var(--accent-primary);"> Hero Section
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-about" style="accent-color: var(--accent-primary);"> About Section
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-skills" style="accent-color: var(--accent-primary);"> Skills Matrix
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-projects" style="accent-color: var(--accent-primary);"> Projects
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-experience" style="accent-color: var(--accent-primary);"> Experience
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-education" style="accent-color: var(--accent-primary);"> Education
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-achievements" style="accent-color: var(--accent-primary);"> Achievements
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-certificates" style="accent-color: var(--accent-primary);"> Certificates
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-contact" style="accent-color: var(--accent-primary);"> Contact Form
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-particles" style="accent-color: var(--accent-primary);"> Particle Canvas
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-terminal" style="accent-color: var(--accent-primary);"> Cyber Terminal
+                  </label>
+                  <label style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #fff;">
+                    <input type="checkbox" id="sec-audio" style="accent-color: var(--accent-primary);"> Sound FX
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-top: 20px;">
+                <label class="form-label" for="settings-footer-text">Footer Statement</label>
+                <input type="text" id="settings-footer-text" class="form-control">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="settings-copyright">Copyright Text</label>
+                <input type="text" id="settings-copyright" class="form-control">
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Save Site Settings
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW: MEDIA LIBRARY -->
+        <section id="view-media" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Media & Asset Library</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Manage uploaded photos, project screenshots, and PDF documents.</p>
+            </div>
+            <div>
+              <input type="file" id="media-bulk-file" multiple accept="image/*,application/pdf" style="display: none;">
+              <button class="btn btn-primary" onclick="document.getElementById('media-bulk-file').click()">
+                <i class='bx bx-upload'></i> Upload Assets
+              </button>
+            </div>
+          </div>
+
+          <div class="media-grid" id="media-grid-container">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+        <!-- VIEW: LOGS -->
+        <section id="view-logs" class="cms-view" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff;">Security & Activity Audit Logs</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Comprehensive tracking of logins, edits, creations, and deletions.</p>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Timestamp</th>
+                  <th>Action Type</th>
+                  <th>Admin</th>
+                  <th>Details</th>
+                  <th>IP Address</th>
+                </tr>
+              </thead>
+              <tbody id="logs-table-body">
+                <tr><td colspan="5" style="text-align: center;">Loading audit logs...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VIEW: ACCOUNT -->
+        <section id="view-account" class="cms-view" style="display: none;">
+          <div class="glass-panel" style="max-width: 600px;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 20px;">Admin Account Security</h3>
+            <form id="account-form">
+              <div class="form-group">
+                <label class="form-label" for="account-email">Admin Email Address</label>
+                <input type="email" id="account-email" class="form-control" required>
+              </div>
+
+              <div style="border-top: 1px solid var(--border-glass); padding-top: 20px; margin-top: 20px;">
+                <h4 style="font-size: 1rem; color: #fff; margin-bottom: 12px;">Change Password</h4>
+                <div class="form-group">
+                  <label class="form-label" for="account-current-password">Current Password</label>
+                  <input type="password" id="account-current-password" class="form-control" placeholder="••••••••">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="account-new-password">New Password (min. 6 characters)</label>
+                  <input type="password" id="account-new-password" class="form-control" placeholder="••••••••">
+                </div>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; justify-content: flex-end;">
+                <button type="submit" class="btn btn-primary">
+                  <i class='bx bx-save'></i> Update Account Credentials
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ==========================================
+       DYNAMIC CRUD MODAL
+       ========================================== -->
+  <div class="modal-overlay" id="crud-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="crud-modal-title">Edit Item</h3>
+        <button class="modal-close" onclick="window.cms.closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="crud-modal-body">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="confirm-modal">
+    <div class="modal-content" style="max-width: 440px;">
+      <div class="modal-header">
+        <h3 class="modal-title" style="color: var(--accent-rose);">Confirm Action</h3>
+        <button class="modal-close" onclick="window.cms.closeConfirm()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-modal-message" style="color: #cbd5e1; font-size: 0.95rem;">Are you sure you want to delete this record? This action cannot be undone.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" onclick="window.cms.closeConfirm()">Cancel</button>
+        <button id="confirm-modal-action-btn" class="btn btn-danger btn-sm">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

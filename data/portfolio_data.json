@@ -1,0 +1,840 @@
+{
+  "success": true,
+  "data": {
+    "profile": {
+      "name": "Ravinithishkumar S",
+      "title": "B.E. Electronics and Communication Engineering",
+      "tagline": "ECE Undergraduate (2024–2028) | AI & Computer Vision | Full-Stack Web & Embedded Systems",
+      "bio": "B.E. Electronics and Communication Engineering student at VSB Engineering College (CGPA: 8.21) focused on AI/ML, computer vision, full-stack web applications, and embedded systems. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
+      "location": "Theni, Tamil Nadu, India",
+      "email": "ravinithishkumar2006@gmail.com",
+      "phone": "+91 6383637001",
+      "avatarUrl": "/uploads/1796800069316-99103282.jpeg",
+      "updatedAt": "2026-12-09T07:07:57.408Z"
+    },
+    "hero": {
+      "heading": "Ravinithishkumar S",
+      "subtitle": "B.E. Electronics & Communication Engineering | AI, Web & Embedded Builder",
+      "description": "Developing AI/computer vision workflows, responsive full-stack web applications, and embedded electronics systems.",
+      "ctaText": "Explore Projects",
+      "ctaUrl": "#projects",
+      "secondaryText": "Get in Touch",
+      "secondaryUrl": "#contact",
+      "heroImage": "/uploads/1796800069316-99103282.jpeg",
+      "heroBackground": "cyber-space",
+      "isVisible": true,
+      "updatedAt": "2026-12-09T07:07:57.411Z"
+    },
+    "about": {
+      "heading": "About Me",
+      "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 8.21) combining hardware & telecom fundamentals with Python, Java, C++, React.js, FastAPI, and OpenCV.",
+      "currentlyExploring": "YOLOv8 computer vision, FastAPI + React full-stack systems, embedded sensor interfacing, and applied cybersecurity.",
+      "highlights": [
+        "B.E. in Electronics and Communication Engineering — VSB Engineering College (CGPA: 8.21)",
+        "Hands-on with Python, Java, C++, HTML5, CSS3, React.js, FastAPI, OpenCV, and PyTorch",
+        "Completed training & internships at BSNL Madurai SSA, New Technology Career Solutions, and Pegasystems",
+        "Builder of NIECP-AI, Smart Tourist Safety System, Banking Account Manager, and Blender 3D projects"
+      ],
+      "isVisible": true
+    },
+    "skills": [
+      {
+        "id": "skill-5",
+        "name": "Python",
+        "category": "Programming",
+        "experienceLabel": "Core Language & AI",
+        "icon": "devicon-python-plain colored",
+        "description": "FastAPI APIs, OpenCV/YOLOv8, automation & security scripting",
+        "level": 88,
+        "featured": true,
+        "displayOrder": 1,
+        "isEnabled": true
+      },
+      {
+        "_id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
+        "id": "5b6219b6-a208-4ade-9ce1-8f2e1da049f8",
+        "name": "C++",
+        "category": "Programming",
+        "experienceLabel": "Academic & Embedded",
+        "icon": "devicon-cplusplus-plain colored",
+        "level": 84,
+        "description": "Data structures, OOP fundamentals, microcontroller logic",
+        "featured": false,
+        "displayOrder": 2,
+        "isEnabled": true,
+        "createdAt": "2026-09-28T09:28:18.958Z",
+        "updatedAt": "2026-09-28T09:28:18.958Z"
+      },
+      {
+        "_id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
+        "id": "819957be-9ecd-4cc8-aeca-9c0388a063cd",
+        "name": "Java",
+        "category": "Programming",
+        "experienceLabel": "Infosys Certified",
+        "icon": "devicon-java-plain colored",
+        "level": 78,
+        "description": "Core Java fundamentals & object-oriented design",
+        "featured": false,
+        "displayOrder": 3,
+        "isEnabled": true,
+        "createdAt": "2026-09-28T09:27:23.383Z",
+        "updatedAt": "2026-09-28T09:27:33.019Z"
+      },
+      {
+        "_id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+        "id": "eead5f5f-51bc-4eb3-bf4a-f909fa1ee248",
+        "name": "HTML5",
+        "category": "Web & Backend",
+        "experienceLabel": "Semantic Markup & SEO",
+        "icon": "devicon-html5-plain colored",
+        "level": 90,
+        "description": "Semantic HTML5 structure, forms & accessible documents",
+        "featured": true,
+        "displayOrder": 4,
+        "isEnabled": true,
+        "createdAt": "2026-09-28T09:27:47.267Z",
+        "updatedAt": "2026-09-28T09:27:47.267Z"
+      },
+      {
+        "_id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+        "id": "7b4bd8b2-db57-4fb7-9e6d-6ad6d74e461c",
+        "name": "CSS3",
+        "category": "Web & Backend",
+        "experienceLabel": "Flexbox, Grid & Responsive",
+        "icon": "devicon-css3-plain colored",
+        "level": 88,
+        "description": "Flexbox & Grid layouts, mobile-first media queries",
+        "featured": true,
+        "displayOrder": 5,
+        "isEnabled": true,
+        "createdAt": "2026-09-28T09:27:57.228Z",
+        "updatedAt": "2026-09-28T09:27:57.228Z"
+      },
+      {
+        "id": "skill-react",
+        "name": "React.js & FastAPI",
+        "category": "Web & Backend",
+        "experienceLabel": "Full-Stack Projects",
+        "icon": "devicon-react-original colored",
+        "description": "Frontend interfaces, REST APIs, WebSockets, Firebase",
+        "level": 82,
+        "featured": true,
+        "displayOrder": 6,
+        "isEnabled": true
+      },
+      {
+        "id": "skill-cv",
+        "name": "OpenCV & YOLOv8",
+        "category": "AI & Vision",
+        "experienceLabel": "Computer Vision & ML",
+        "icon": "devicon-opencv-plain colored",
+        "description": "Object detection, PyTorch inference, real-time video analytics",
+        "level": 82,
+        "featured": true,
+        "displayOrder": 7,
+        "isEnabled": true
+      },
+      {
+        "id": "skill-embedded",
+        "name": "Embedded & Arduino",
+        "category": "Embedded",
+        "experienceLabel": "B.E. ECE & Internships",
+        "icon": "devicon-arduino-plain colored",
+        "description": "Microcontrollers, IoT sensors, hardware-firmware integration",
+        "level": 85,
+        "featured": true,
+        "displayOrder": 8,
+        "isEnabled": true
+      }
+    ],
+    "projects": [
+      {
+        "_id": "low-poly-wooden-crate-3d-modeling-blender-project",
+        "id": "low-poly-wooden-crate-3d-modeling-blender-project",
+        "title": "Low-Poly Wooden Crate — Blender 3D",
+        "slug": "low-poly-wooden-crate-3d-modeling-blender-project",
+        "category": "3D Modeling / Computer Graphics",
+        "displayOrder": 5,
+        "shortDescription": "Procedural low-poly 3D wooden crate built in Blender Python with layered oak/iron materials and interactive browser preview.",
+        "problemStatement": "Demonstrate clean low-poly modular 3D asset modeling, material separation, and web-accessible visual preview without heavy proprietary plugins.",
+        "features": [
+          "Separate modular crate geometry (slats, side panels, corner posts, top rails)",
+          "Honey oak, light oak, dark wood, and brushed iron Principled BSDF materials",
+          "Automated Python scene generator script plus interactive GitHub Pages Web3D viewer"
+        ],
+        "contribution": "Wrote the Blender Python scene generation script, tuned bevels, materials, area lighting, and published the browser demo.",
+        "detailedDescription": "Created in Blender using clean modular cubes, beveled edges, custom oak/iron materials, and soft area lighting with a Python build script and live browser orbit preview.",
+        "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
+        "technologies": [
+          "Blender",
+          "Python",
+          "3D Modeling",
+          "Low-Poly Modeling",
+          "Materials",
+          "Lighting",
+          "Camera Animation"
+        ],
+        "techStack": [
+          "Blender",
+          "Python",
+          "3D Modeling",
+          "Low-Poly Modeling",
+          "Materials",
+          "Lighting",
+          "Camera Animation"
+        ],
+        "metrics": [],
+        "githubUrl": "https://github.com/ravirio06/Low-poly-crate",
+        "liveUrl": "https://ravirio06.github.io/Low-poly-crate/",
+        "demoUrl": "https://ravirio06.github.io/Low-poly-crate/",
+        "image": "/assets/projects/low-poly-crate.png",
+        "featured": true,
+        "published": true,
+        "createdAt": "2026-12-07T07:14:15.244Z",
+        "updatedAt": "2026-12-07T07:16:52.318Z"
+      },
+      {
+        "_id": "smart-tourist-safety-system",
+        "id": "smart-tourist-safety-system",
+        "title": "SMART-TOURIST-SAFETY-SYSTEM",
+        "slug": "smart-tourist-safety-system",
+        "category": "AI & Full Stack",
+        "displayOrder": 1,
+        "order": 1,
+        "shortDescription": "Full-stack travel intelligence and emergency response platform featuring geospatial safe-corridor mapping and instant SOS dispatch.",
+        "problemStatement": "Solo travelers and tourists in unfamiliar areas often lack localized hazard alerts, verified safe routes, and quick access to regional emergency contacts.",
+        "features": [
+          "Interactive Leaflet map highlighting verified safe corridors and localized risk zones",
+          "Dynamic risk assessment cards and real-time hazard notifications",
+          "One-touch SOS dispatch view and AI Travel Safety Advisor assistant"
+        ],
+        "contribution": "Built the React/TypeScript map interface, risk-scoring workflow, Express backend endpoints, and responsive emergency alert views.",
+        "detailedDescription": "Full-stack travel intelligence platform built with React, TypeScript, Express API, and Leaflet Maps to visualize hazard zones, safe corridors, and emergency SOS dispatch.",
+        "summary": "Full-stack travel intelligence platform featuring real-time risk scoring, geospatial safe zone mapping, automated emergency SOS alerts, and an AI safety advisor.",
+        "image": "/assets/projects/tourist-safety.jpg",
+        "gallery": [
+          "/assets/projects/tourist-safety.jpg"
+        ],
+        "technologies": [
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "Express API",
+          "Leaflet Maps",
+          "AI Safety Advisor"
+        ],
+        "techStack": [
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "Express API",
+          "Leaflet Maps",
+          "AI Safety Advisor"
+        ],
+        "metrics": [
+          "Live Threat Telemetry",
+          "Interactive Safe Corridors",
+          "One-Touch SOS Dispatch",
+          "AI Travel Copilot"
+        ],
+        "githubUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+        "liveUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+        "demoUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+        "startDate": "2024",
+        "endDate": "Present",
+        "featured": true,
+        "published": true,
+        "createdAt": "2026-09-28T08:56:18.094Z",
+        "updatedAt": "2026-09-28T08:56:18.095Z",
+        "seoTitle": "Smart Tourist Safety System — Real-Time Travel Intelligence & Emergency SOS",
+        "seoDescription": "Full-stack travel security platform featuring interactive hazard maps, risk analysis, emergency SOS dispatch, and AI travel advisory by Ravinithishkumar S."
+      },
+      {
+        "_id": "banking-account-manager",
+        "id": "banking-account-manager",
+        "title": "BANKING-ACCOUNT-MANAGER",
+        "slug": "banking-account-manager",
+        "category": "TypeScript & Fintech",
+        "displayOrder": 3,
+        "shortDescription": "TypeScript banking account manager supporting multi-account balances, validated fund transfers, and transaction analytics.",
+        "problemStatement": "Personal and multi-account financial tools need strict balance validation and atomic transfer logic so invalid or overdrawn transactions cannot corrupt ledger state.",
+        "features": [
+          "Multi-account balance overview with interactive Chart.js cashflow visualizations",
+          "Validated fund transfers guarding against insufficient funds and negative amounts",
+          "REST API endpoints backed by TypeScript interfaces and categorized transaction history"
+        ],
+        "contribution": "Designed the TypeScript data models, Express REST transfer validation APIs, and Chart.js dashboard UI.",
+        "detailedDescription": "A TypeScript-based financial account management app implementing validated fund transfers, multi-account balance tracking, and interactive Chart.js transaction analytics.",
+        "summary": "TypeScript financial management system featuring real-time balance tracking, multi-account fund transfers, and financial telemetry charts.",
+        "technologies": [
+          "TypeScript",
+          "Node.js",
+          "Express",
+          "Tailwind CSS",
+          "REST APIs",
+          "Chart.js"
+        ],
+        "techStack": [
+          "TypeScript",
+          "Node.js",
+          "Express",
+          "Tailwind CSS",
+          "REST APIs",
+          "Chart.js"
+        ],
+        "metrics": [
+          "Real-Time Ledger",
+          "Multi-Account Sync",
+          "Validated Transfers"
+        ],
+        "githubUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+        "liveUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+        "demoUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+        "image": "/assets/projects/banking-manager.jpg",
+        "gallery": [
+          "/assets/projects/banking-manager.jpg"
+        ],
+        "featured": true,
+        "published": true,
+        "createdAt": "2026-09-27T15:23:59.092Z",
+        "updatedAt": "2026-09-28T15:35:00.000Z",
+        "order": 2
+      },
+      {
+        "_id": "booking-tickets",
+        "id": "booking-tickets",
+        "title": "CineWave — Movie Ticket Booking",
+        "slug": "booking-tickets",
+        "category": "JavaScript & Web",
+        "displayOrder": 3,
+        "shortDescription": "CineWave is a movie entertainment and ticket-booking web application featuring blockbuster browsing, interactive cinema hall seating maps, and instant digital checkouts.",
+        "problemStatement": "Simple ticket booking demos often lack responsive interactive seat selection, tier-based pricing, and clear reservation persistence across browser sessions.",
+        "features": [
+          "Interactive cinema hall seat map separating VIP and standard seat tiers",
+          "Dynamic showtime selection, instant ticket price calculation, and digital checkout",
+          "Movie carousel browsing paired with Express API and LocalStorage persistence"
+        ],
+        "contribution": "Designed and coded the interactive vanilla JavaScript seat selector, responsive UI styling, and reservation state logic.",
+        "detailedDescription": "CineWave is an interactive movie entertainment and seat booking web application engineered with modern JavaScript, responsive CSS layouts, and interactive cinema hall seat selection.",
+        "summary": "Interactive movie ticket booking platform with real-time cinema hall seating maps, showtime selectors, and digital checkout.",
+        "technologies": [
+          "JavaScript (ESNext)",
+          "HTML5 / CSS3",
+          "Interactive Seat Map",
+          "Express API",
+          "Local Storage"
+        ],
+        "techStack": [
+          "JavaScript (ESNext)",
+          "HTML5 / CSS3",
+          "Interactive Seat Map",
+          "Express API",
+          "Local Storage"
+        ],
+        "metrics": [
+          "Interactive Hall Map",
+          "Seat Locking",
+          "Digital Checkout"
+        ],
+        "githubUrl": "https://github.com/ravirio06/booking-tickets",
+        "liveUrl": "https://github.com/ravirio06/booking-tickets",
+        "demoUrl": "https://github.com/ravirio06/booking-tickets",
+        "image": "/assets/projects/cinewave.jpg",
+        "gallery": [
+          "/assets/projects/cinewave.jpg"
+        ],
+        "featured": true,
+        "published": true,
+        "createdAt": "2026-09-27T15:08:21.703Z",
+        "updatedAt": "2026-09-28T15:35:00.000Z",
+        "order": 3
+      },
+      {
+        "id": "niecp-ai",
+        "title": "NIECP-AI",
+        "slug": "niecp-ai",
+        "category": "AI & Enterprise Systems",
+        "displayOrder": 0,
+        "order": 0,
+        "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform streamlining industrial clearances and NSWS workflows (SIH 2026 Team Leader).",
+        "problemStatement": "Industrial applicants face fragmented multi-department regulatory checklists across NSWS portals, leading to incomplete submissions and approval delays.",
+        "features": [
+          "Interactive AI Regulatory Copilot guiding founders through required statutory clearances",
+          "Structured readiness checklists and multi-stage NSWS compliance roadmaps",
+          "Clean React + TypeScript modular UI built for Smart India Hackathon 2026 Problem Statement SIH26130"
+        ],
+        "contribution": "Led Team Nexora for Smart India Hackathon 2026 (shortlisted under SIH26130), architected the React/TypeScript frontend, and integrated compliance workflows.",
+        "detailedDescription": "Developed as Team Leader of Team Nexora for SIH 2026 (SIH26130) using React, TypeScript, Vite, and AI workflow guidance to simplify industrial approval checklists.",
+        "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
+        "image": "/assets/projects/niecp-ai.jpg",
+        "gallery": [
+          "/assets/projects/niecp-ai.jpg"
+        ],
+        "technologies": [
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "AI Copilot",
+          "NSWS API"
+        ],
+        "techStack": [
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "AI Copilot",
+          "NSWS API"
+        ],
+        "metrics": [
+          "NSWS Workflow Guide",
+          "Compliance Checklists",
+          "AI Regulatory Copilot"
+        ],
+        "githubUrl": "https://github.com/ravirio06/NIECP-AI",
+        "liveUrl": "https://github.com/ravirio06/NIECP-AI",
+        "demoUrl": "https://github.com/ravirio06/NIECP-AI",
+        "startDate": "2024",
+        "endDate": "Present",
+        "featured": true,
+        "published": true,
+        "createdAt": "2026-09-27T15:38:00.000Z",
+        "updatedAt": "2026-09-27T15:38:00.000Z",
+        "seoTitle": "NIECP-AI — National Industrial Ease, Compliance & Regulatory Intelligence Platform",
+        "seoDescription": "AI-driven industrial compliance and statutory regulatory intelligence platform engineered by Ravinithishkumar S."
+      },
+      {
+        "id": "ai-doubt-chat-agent",
+        "title": "AI Doubt-Solving Chat Agent",
+        "slug": "ai-doubt-solving-chat-agent",
+        "shortDescription": "Interactive AI conversational agent helping students resolve technical and academic questions in real time.",
+        "problemStatement": "Students preparing for technical subjects need fast, structured explanations when stuck on coding or ECE concepts outside class hours.",
+        "features": [
+          "Real-time prompt-response chat interface tailored for technical Q&A",
+          "Structured formatting for code snippets and step-by-step explanations",
+          "Clean client architecture published openly on GitHub"
+        ],
+        "contribution": "Designed and implemented the conversational prompt flow, UI layout, and response handling.",
+        "detailedDescription": "Built an interactive AI-powered conversational chat agent enabling learners to ask programming and academic questions with clear step-by-step answers.",
+        "summary": "Real-time AI conversational study helper for programming and technical doubt resolution.",
+        "category": "AI & Web",
+        "image": "/assets/projects/neuralpulse.jpg",
+        "gallery": [
+          "/assets/projects/neuralpulse.jpg"
+        ],
+        "technologies": [
+          "Python",
+          "JavaScript",
+          "AI Prompts",
+          "HTML5 / CSS3"
+        ],
+        "techStack": [
+          "Python",
+          "JavaScript",
+          "AI Prompts",
+          "HTML5 / CSS3"
+        ],
+        "metrics": [
+          "Real-Time Q&A",
+          "Student Helper",
+          "Interactive UI"
+        ],
+        "githubUrl": "https://github.com/ravirio06/AI-doubt-solving-chat-agent",
+        "liveUrl": "",
+        "demoUrl": "",
+        "startDate": "2025",
+        "endDate": "Present",
+        "featured": true,
+        "published": true,
+        "displayOrder": 4,
+        "order": 4
+      },
+      {
+        "id": "personal-portfolio-website",
+        "title": "Personal Portfolio & Live Resume Website",
+        "slug": "personal-portfolio-website",
+        "shortDescription": "Responsive dark/light resume portfolio website built with semantic HTML5, CSS Flexbox/Grid, Express backend CMS, and interactive components.",
+        "problemStatement": "Present verified academic credentials, real projects, internships, and a downloadable resume consistently in one responsive, recruiter-friendly web platform.",
+        "features": [
+          "Semantic HTML5 structure with Flexbox & CSS Grid responsive layouts across mobile and desktop",
+          "Light & Dark theme toggle, category filtering, case-study modals, and contact validation",
+          "Automated static snapshot deployment to GitHub Pages plus Node.js/Express CMS backend"
+        ],
+        "contribution": "Engineered the responsive frontend, Express CMS API, accessibility metadata, and automated deployment workflow.",
+        "detailedDescription": "Full-stack and GitHub Pages portfolio built with HTML5, CSS3, Vanilla JS, and Express to showcase projects, internships, certifications, and downloadable PDF resume.",
+        "summary": "Responsive live resume website with dark/light themes, project case-study modals, and verified credentials.",
+        "category": "Full Stack & Web",
+        "image": "/assets/projects/devcanvas.jpg",
+        "gallery": [
+          "/assets/projects/devcanvas.jpg"
+        ],
+        "technologies": [
+          "HTML5",
+          "CSS3 Flexbox & Grid",
+          "JavaScript",
+          "Node.js",
+          "Express"
+        ],
+        "techStack": [
+          "HTML5",
+          "CSS3 Flexbox & Grid",
+          "JavaScript",
+          "Node.js",
+          "Express"
+        ],
+        "metrics": [
+          "Dark / Light Mode",
+          "GitHub Pages Live",
+          "Verified Resume Sync"
+        ],
+        "githubUrl": "https://github.com/ravirio06/Portfolio",
+        "liveUrl": "https://ravirio06.github.io/Portfolio/",
+        "demoUrl": "https://ravirio06.github.io/Portfolio/",
+        "startDate": "2025",
+        "endDate": "Present",
+        "featured": true,
+        "published": true,
+        "displayOrder": 2,
+        "order": 2
+      }
+    ],
+    "education": [
+      {
+        "_id": "75116dbf-96ca-42ae-b7ab-2c607d10ff2e",
+        "id": "75116dbf-96ca-42ae-b7ab-2c607d10ff2e",
+        "degree": "B.E. Electronics and Communication Engineering",
+        "institution": "VSB Engineering College",
+        "startDate": "2024",
+        "endDate": "2028",
+        "status": "Pursuing",
+        "location": "Karur, Tamil Nadu",
+        "description": "CGPA: 8.21 — Coursework in Digital Electronics, Signals & Systems, Microprocessors, Embedded Systems, Data Structures, and DBMS.",
+        "createdAt": "2026-09-26T09:21:57.700Z",
+        "updatedAt": "2026-09-26T09:21:57.700Z"
+      },
+      {
+        "id": "edu-2",
+        "degree": "HSC (83.23%) & SSLC (80.00%)",
+        "institution": "SVVM Higher Secondary School",
+        "startDate": "2021",
+        "endDate": "2024",
+        "status": "Completed",
+        "description": "Higher Secondary (83.23%) and SSLC (80.00%) with strong foundations in Mathematics, Physics, and Computer Science.",
+        "location": "Tamil Nadu, India",
+        "order": 2,
+        "updatedAt": "2026-09-26T09:23:05.228Z"
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp-pega",
+        "jobTitle": "National Intern — Workflow Automation & Low-Code Systems",
+        "company": "Pegasystems Worldwide India (with SmartBridge & AICTE)",
+        "location": "India (Virtual / Hybrid)",
+        "startDate": "Aug 2026",
+        "endDate": "Sep 2026",
+        "currentlyWorking": false,
+        "description": "Completed 60 hours of industry-integrated learning with hands-on exposure to enterprise workflow automation, low-code architecture, and real-world project implementation under Certificate ID: PEGA-SW-NIP-2026-231.",
+        "technologies": [
+          "Pegasystems Low-Code",
+          "Workflow Automation",
+          "Enterprise Architecture",
+          "AICTE SmartBridge"
+        ],
+        "isPublished": true,
+        "displayOrder": 1
+      },
+      {
+        "id": "exp-ntcs",
+        "jobTitle": "Embedded Systems Engineering Intern",
+        "company": "New Technology Career Solutions (AICTE & MSME Approved)",
+        "location": "Coimbatore, Tamil Nadu",
+        "startDate": "June 2026",
+        "endDate": "June 2026",
+        "currentlyWorking": false,
+        "description": "Hands-on engineering training in Embedded Systems, microcontroller architectures, sensor interfacing, and hardware-firmware integration under Certificate ID: NTCS26I/T780.",
+        "technologies": [
+          "Embedded Systems",
+          "Microcontrollers",
+          "Arduino IDE",
+          "C / C++",
+          "Sensor Interfacing"
+        ],
+        "isPublished": true,
+        "displayOrder": 2
+      },
+      {
+        "id": "exp-bsnl",
+        "jobTitle": "Industrial Telecommunications Trainee (Inplant)",
+        "company": "Bharat Sanchar Nigam Limited (BSNL), Madurai SSA",
+        "location": "Madurai, Tamil Nadu",
+        "startDate": "June 2025",
+        "endDate": "June 2025",
+        "currentlyWorking": false,
+        "description": "Underwent comprehensive in-plant industrial training in telecom infrastructure, digital secondary switching areas (SSA), optical fiber communication networks, and transmission systems.",
+        "technologies": [
+          "Digital Switching Networks",
+          "Optical Fiber Communications",
+          "Telecom Infrastructure"
+        ],
+        "isPublished": true,
+        "displayOrder": 3
+      }
+    ],
+    "achievements": [],
+    "certificates": [
+      {
+        "id": "cert-sih-niecp-2026",
+        "title": "Smart India Hackathon 2026 — Team Leader (NIECP-AI)",
+        "issuer": "Ministry of Education Innovation Cell (MoE) & AICTE",
+        "issueDate": "September 2026",
+        "credentialId": "SIH26130-TEAM-NEXORA",
+        "credentialUrl": "/uploads/certificates/Shortlisted Teams.pdf",
+        "certificateUrl": "/uploads/certificates/Shortlisted Teams.pdf",
+        "image": "/assets/certificates/niecp-ai-cert.png",
+        "description": "Team Leader of Team Nexora shortlisted for Problem Statement SIH26130 ('Efficiency in streamlining Industrial approval compliance and support to government service') with NIECP-AI.",
+        "displayOrder": 1
+      },
+      {
+        "id": "cert-gcp-genai",
+        "title": "Introduction to Generative AI Studio",
+        "issuer": "Google Cloud & Simplilearn SkillUp",
+        "issueDate": "January 2026",
+        "credentialId": "9745349",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-gcp-genai.png",
+        "description": "Online specialization covering Google Cloud Generative AI Studio, prompt engineering, and foundational enterprise models.",
+        "displayOrder": 2
+      },
+      {
+        "id": "cert-gcp-bert",
+        "title": "Transformer Models and BERT Architecture",
+        "issuer": "Google Cloud & Simplilearn SkillUp",
+        "issueDate": "January 2026",
+        "credentialId": "9747723",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-gcp-bert.png",
+        "description": "Specialized training on Transformer architectures, self-attention mechanisms, and bidirectional encoder representations from transformers (BERT).",
+        "displayOrder": 3
+      },
+      {
+        "id": "cert-pega-2026",
+        "title": "Pegasystems National Internship — Workflow Automation & Low-Code",
+        "issuer": "Pegasystems & SmartBridge (AICTE)",
+        "issueDate": "September 2026",
+        "credentialId": "PEGA-SW-NIP-2026-231",
+        "credentialUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/PEGA CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-pega-2026.png",
+        "description": "60 hours of industry-integrated learning in workflow automation, low-code architecture, and real-world project implementation sponsored by Pegasystems Worldwide India.",
+        "displayOrder": 4
+      },
+      {
+        "id": "cert-cisco-iot",
+        "title": "Introduction to IoT and Digital Transformation",
+        "issuer": "Cisco Networking Academy & EdCreate Foundation",
+        "issueDate": "November 2025",
+        "credentialId": "CISCO-IOT-2025",
+        "credentialUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/CISCO IOT CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-cisco-iot.png",
+        "description": "Certified by Cisco Networking Academy in Internet of Things (IoT) sensors, embedded edge telemetry, and digital transformation architecture.",
+        "displayOrder": 4
+      },
+      {
+        "id": "cert-infosys-java",
+        "title": "Programming using Java",
+        "issuer": "Infosys Springboard",
+        "issueDate": "July 2025",
+        "credentialId": "INFOSYS-JAVA-2025",
+        "credentialUrl": "/uploads/certificates/infosis java.pdf",
+        "certificateUrl": "/uploads/certificates/infosis java.pdf",
+        "image": "/assets/certificates/cert-infosys-java.png",
+        "description": "Object-oriented programming, data structures, multithreading, and core Java engineering certified by Infosys ETA.",
+        "displayOrder": 5
+      },
+      {
+        "id": "cert-infosys-nlp",
+        "title": "Introduction to Natural Language Processing (NLP)",
+        "issuer": "Infosys Springboard",
+        "issueDate": "July 2025",
+        "credentialId": "INFOSYS-NLP-2025",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-infosys-nlp.png",
+        "description": "Text preprocessing, tokenization, semantic analysis, vector embeddings, and language modeling fundamentals.",
+        "displayOrder": 6
+      },
+      {
+        "id": "cert-infosys-mdm",
+        "title": "Multidimensional Data Modeling",
+        "issuer": "Infosys Springboard",
+        "issueDate": "July 2025",
+        "credentialId": "INFOSYS-MDM-2025",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-infosys-mdm.png",
+        "description": "Relational schemas, star and snowflake schemas, OLAP cubes, and dimensional data modeling for analytics.",
+        "displayOrder": 7
+      },
+      {
+        "id": "cert-salesforce-admin",
+        "title": "Salesforce Administrator Explorer",
+        "issuer": "Salesforce & FutureSkills Prime (MeitY - NASSCOM)",
+        "issueDate": "November 2025",
+        "credentialId": "FSP/2025/11/06628",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-salesforce-admin.png",
+        "description": "Competency standards developed by SSC NASSCOM in collaboration with Salesforce covering CRM administration, user permissions, and cloud workflows.",
+        "displayOrder": 8
+      },
+      {
+        "id": "cert-salesforce-agentforce",
+        "title": "Salesforce Becoming an Agentforce Champion",
+        "issuer": "Salesforce & FutureSkills Prime (MeitY - NASSCOM)",
+        "issueDate": "November 2025",
+        "credentialId": "FSP/2025/11/0096283",
+        "credentialUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/GOOGLE CLOUD CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-salesforce-agentforce.png",
+        "description": "Autonomous AI agent design, prompt orchestration, and agentic workflows on Salesforce Agentforce platform.",
+        "displayOrder": 9
+      },
+      {
+        "id": "cert-ntcs-intern",
+        "title": "Embedded Systems Engineering Internship",
+        "issuer": "New Technology Career Solutions (AICTE & MSME)",
+        "issueDate": "June 2026",
+        "credentialId": "NTCS26I/T780",
+        "credentialUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+        "certificateUrl": "/uploads/certificates/NEW TECHNOLOGY CERTIFICATE INTERN.pdf",
+        "image": "/assets/certificates/cert-ntcs-intern.png",
+        "description": "In-depth industrial internship covering microcontrollers, sensor interfacing, firmware programming, and embedded hardware design.",
+        "displayOrder": 10
+      },
+      {
+        "id": "cert-bsnl-ssa",
+        "title": "BSNL Industrial Telecommunications Certification",
+        "issuer": "Bharat Sanchar Nigam Limited (BSNL)",
+        "issueDate": "June 2025",
+        "credentialId": "BSNL-SSA-201",
+        "credentialUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+        "certificateUrl": "/uploads/certificates/BSNL CERTIFICATE.pdf",
+        "image": "/assets/certificates/cert-bsnl-ssa.png",
+        "description": "In-plant industrial telecom training spanning digital switching networks, optical fiber communications, and broadband transmission.",
+        "displayOrder": 11
+      },
+      {
+        "id": "cert-cisco-genai",
+        "title": "Beyond the Textbook: Generative AI and Cisco Architecture",
+        "issuer": "Cisco & Pragyan 2025",
+        "issueDate": "February 2025",
+        "credentialId": "CISCO-PRAGYAN-2025",
+        "credentialUrl": "/uploads/certificates/cisco certificate.pdf",
+        "certificateUrl": "/uploads/certificates/cisco certificate.pdf",
+        "image": "/assets/certificates/cert-cisco-genai.png",
+        "description": "Concept to creation workshop covering Generative AI integration with enterprise Cisco network infrastructure.",
+        "displayOrder": 12
+      }
+    ],
+    "currentResume": {
+      "_id": "eb8031ea-9935-4560-b450-1ca8b395bd5d",
+      "id": "eb8031ea-9935-4560-b450-1ca8b395bd5d",
+      "title": "Ravinithishkumar_S_Resume (1).pdf",
+      "filename": "1796800372261-734112148.pdf",
+      "fileUrl": "/uploads/1796800372261-734112148.pdf",
+      "fileSizeBytes": 89983,
+      "isCurrent": true,
+      "createdAt": "2026-12-09T07:12:52.267Z",
+      "updatedAt": "2026-12-09T07:12:52.267Z"
+    },
+    "socialLinks": [
+      {
+        "id": "soc-1",
+        "platform": "GitHub",
+        "url": "https://github.com/ravirio06",
+        "icon": "bxl-github",
+        "displayOrder": 1,
+        "isVisible": true
+      },
+      {
+        "id": "soc-2",
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ravi-nithishkumar-s-81a246332/",
+        "icon": "bxl-linkedin",
+        "displayOrder": 2,
+        "isVisible": true
+      },
+      {
+        "id": "soc-3",
+        "platform": "Email",
+        "url": "mailto:ravinithishkumar2006@gmail.com",
+        "icon": "bx-envelope",
+        "displayOrder": 3,
+        "isVisible": true
+      }
+    ],
+    "settings": {
+      "siteName": "Ravinithishkumar S — Engineering Portfolio",
+      "logo": "<R/>",
+      "favicon": "/assets/avatar.jpg",
+      "primaryColor": "#6366f1",
+      "secondaryColor": "#06b6d4",
+      "theme": "dark",
+      "contactEmail": "ravinithishkumar2006@gmail.com",
+      "contactPhone": "+91 6383637001",
+      "location": "Theni, Tamil Nadu, India",
+      "footerText": "B.E. Electronics & Communication Engineering undergraduate portfolio — building AI, full-stack web, and embedded systems projects.",
+      "copyrightText": "© 2024-2026 Ravinithishkumar S. All rights reserved.",
+      "sectionsOrder": [
+        "hero",
+        "about",
+        "skills",
+        "projects",
+        "terminal-section",
+        "experience",
+        "education",
+        "achievements",
+        "certificates",
+        "contact"
+      ],
+      "enabledSections": {
+        "hero": true,
+        "about": true,
+        "skills": true,
+        "projects": true,
+        "experience": true,
+        "education": true,
+        "achievements": true,
+        "certificates": true,
+        "contact": true,
+        "particles": true,
+        "terminal": true,
+        "audio": true
+      },
+      "emailTemplates": {
+        "adminNotificationSubject": "⚡ New Portfolio Inquiry Received",
+        "visitorConfirmationSubject": "Thank you for reaching out — Ravinithishkumar S",
+        "visitorConfirmationBody": "Hi {name},\n\nThank you for reaching out! I have received your message regarding \"{messageSnippet}\" and will get back to you shortly.\n\nBest regards,\nRavinithishkumar S"
+      },
+      "updatedAt": "2026-09-28T18:13:45.456Z"
+    },
+    "seo": {
+      "siteTitle": "RAVINITHISHKUMAR S | Full-Stack & AI Systems Architect",
+      "metaDescription": "Production-ready full-stack portfolio for Ravinithishkumar S. Explore featured projects, engineering skills, and system architectures.",
+      "keywords": "Ravinithishkumar S, Software Engineer, Electronics and Communication Engineering, Full Stack Developer, Node.js, React, AI",
+      "author": "RAVINITHISHKUMAR S",
+      "ogTitle": "Ravinithishkumar S — Portfolio & Engineering Console",
+      "ogDescription": "Building intelligent solutions with code, creativity, and technology.",
+      "ogImage": "/assets/avatar.jpg",
+      "twitterCardImage": "/assets/avatar.jpg",
+      "favicon": "/assets/avatar.jpg",
+      "updatedAt": "2026-09-28T18:13:45.474Z"
+    }
+  }
+}
