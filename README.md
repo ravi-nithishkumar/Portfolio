@@ -35,7 +35,7 @@ Accessible directly at **[http://localhost:5000/admin](http://localhost:5000/adm
 7. **Projects Management**:
    - Create, Edit, Delete, and **Duplicate** projects with 1 click.
    - Slug, Short Description, Detailed Architecture Breakdown, Live Demo URL, GitHub URL, Category, Tech Stack tags, Metrics pills, and Featured / Published status flags.
-   - Pre-seeded with **buildAI** (`https://github.com/ravirio06/buildAI`) and production cloud architectures.
+   - Pre-seeded with portfolio case studies and live GitHub repositories under `https://github.com/ravi-nithishkumar`.
 8. **Experience Management**: Add, edit, reorder, and publish/unpublish work history with Job Title, Company, Location, Start Date, End Date, Currently Working toggle, and description.
 9. **Education Management**: Add, edit, and reorder academic qualifications (e.g., B.E. in Electronics and Communication Engineering).
 10. **Achievements**: Manage hackathons, milestones, awards, and competitions with dates and links.

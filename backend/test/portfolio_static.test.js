@@ -32,9 +32,14 @@ test('portfolio uses verified contact info, education CGPA, and project case-stu
   assert.ok(cmsStore.projects.every(p => p.problemStatement && Array.isArray(p.features) && p.contribution));
 });
 
-test('interactive terminal, resume download, and GitHub Pages API guards are clean', () => {
+test('interactive terminal, resume download, GitHub username, and GitHub Pages API guards are clean', () => {
   assert.doesNotMatch(terminalJs, /NexStore|ApexCloud|4\+ Years|ravinithishkumar\.dev@gmail\.com/i);
   assert.doesNotMatch(indexHtml, /\/uploads\/1790439641364-780755108\.pdf/);
+  assert.doesNotMatch(indexHtml, /ravirio06/);
+  assert.doesNotMatch(mainJs, /ravirio06/);
+  assert.doesNotMatch(terminalJs, /ravirio06/);
+  assert.doesNotMatch(JSON.stringify(cmsStore), /ravirio06/);
   assert.ok(fs.existsSync(path.join(rootDir, 'frontend/assets/resume.pdf')), 'Missing frontend/assets/resume.pdf');
   assert.ok(mainJs.includes('isGitHubPages'), 'Expected GitHub Pages static API guard in main.js');
+  assert.ok(cmsStore.projects.every(p => p.architecture), 'Every project should include architecture workflow');
 });

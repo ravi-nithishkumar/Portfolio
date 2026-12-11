@@ -9,19 +9,19 @@
   },
   "profile": {
     "name": "Ravinithishkumar S",
-    "title": "B.E. Electronics and Communication Engineering",
-    "tagline": "ECE Undergraduate (2024–2028) | AI & Computer Vision | Full-Stack Web & Embedded Systems",
-    "bio": "B.E. Electronics and Communication Engineering student at VSB Engineering College (CGPA: 8.21) focused on AI/ML, computer vision, full-stack web applications, and embedded systems. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
+    "title": "B.E. Electronics & Communication Engineering",
+    "tagline": "Electronics & Communication Engineering Undergraduate exploring Hardware Engineering, Embedded Systems, Software Development, VLSI, and Emerging Technologies.",
+    "bio": "B.E. Electronics and Communication Engineering undergraduate at VSB Engineering College (2024–2028, CGPA: 8.21) combining hardware engineering, embedded systems, and telecom fundamentals with AI/ML and full-stack software development. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
     "location": "Theni, Tamil Nadu, India",
     "email": "ravinithishkumar2006@gmail.com",
     "phone": "+91 6383637001",
     "avatarUrl": "/uploads/1796800069316-99103282.jpeg",
-    "updatedAt": "2026-12-09T07:07:57.408Z"
+    "updatedAt": "2026-12-11T06:40:00.000Z"
   },
   "hero": {
     "heading": "Ravinithishkumar S",
-    "subtitle": "B.E. Electronics & Communication Engineering | AI, Web & Embedded Builder",
-    "description": "Developing AI/computer vision workflows, responsive full-stack web applications, and embedded electronics systems.",
+    "subtitle": "Electronics & Communication Engineering Undergraduate | Exploring Hardware, Software & Emerging Technologies",
+    "description": "Exploring the intersection of Hardware Engineering, Software Development, Embedded Systems, VLSI, and Emerging Technologies.",
     "ctaText": "Explore Projects",
     "ctaUrl": "#projects",
     "secondaryText": "Get in Touch",
@@ -29,12 +29,12 @@
     "heroImage": "/uploads/1796800069316-99103282.jpeg",
     "heroBackground": "cyber-space",
     "isVisible": true,
-    "updatedAt": "2026-12-09T07:07:57.411Z"
+    "updatedAt": "2026-12-11T06:40:00.000Z"
   },
   "about": {
     "heading": "About Me",
-    "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 8.21) combining hardware & telecom fundamentals with Python, Java, C++, React.js, FastAPI, and OpenCV.",
-    "currentlyExploring": "YOLOv8 computer vision, FastAPI + React full-stack systems, embedded sensor interfacing, and applied cybersecurity.",
+    "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 8.21) combining hardware & telecom fundamentals with Embedded Systems, VLSI concepts, Python, Java, C++, React.js, FastAPI, and OpenCV.",
+    "currentlyExploring": "Embedded microcontroller interfacing, VLSI & digital circuit design, FastAPI + React full-stack systems, and YOLOv8 computer vision.",
     "highlights": [
       "B.E. in Electronics and Communication Engineering — VSB Engineering College (CGPA: 8.21)",
       "Hands-on with Python, Java, C++, HTML5, CSS3, React.js, FastAPI, OpenCV, and PyTorch",
@@ -196,6 +196,7 @@
         "Automated Python scene generator script plus interactive GitHub Pages Web3D viewer"
       ],
       "contribution": "Wrote the Blender Python scene generation script, tuned bevels, materials, area lighting, and published the browser demo.",
+      "architecture": "Modular Blender Python Script (bmesh/bpy mesh builders + bevel modifiers + oak/iron Principled BSDF materials + 3-point area lighting) -> .blend & rendered PNG -> Interactive WebGL/GitHub Pages inspector.",
       "detailedDescription": "Created in Blender using clean modular cubes, beveled edges, custom oak/iron materials, and soft area lighting with a Python build script and live browser orbit preview.",
       "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
       "technologies": [
@@ -217,9 +218,9 @@
         "Camera Animation"
       ],
       "metrics": [],
-      "githubUrl": "https://github.com/ravirio06/Low-poly-crate",
-      "liveUrl": "https://ravirio06.github.io/Low-poly-crate/",
-      "demoUrl": "https://ravirio06.github.io/Low-poly-crate/",
+      "githubUrl": "https://github.com/ravi-nithishkumar/Low-poly-crate",
+      "liveUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
+      "demoUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
       "image": "/assets/projects/low-poly-crate.png",
       "featured": true,
       "published": true,
@@ -242,6 +243,7 @@
         "One-touch SOS dispatch view and AI Travel Safety Advisor assistant"
       ],
       "contribution": "Built the React/TypeScript map interface, risk-scoring workflow, Express backend endpoints, and responsive emergency alert views.",
+      "architecture": "React 19 + TypeScript Client (Leaflet Safe-Zone Overlay + SOS Panel + AI Advisor UI) <-> Express REST API (Risk Scoring Engine & Emergency Dispatch State).",
       "detailedDescription": "Full-stack travel intelligence platform built with React, TypeScript, Express API, and Leaflet Maps to visualize hazard zones, safe corridors, and emergency SOS dispatch.",
       "summary": "Full-stack travel intelligence platform featuring real-time risk scoring, geospatial safe zone mapping, automated emergency SOS alerts, and an AI safety advisor.",
       "image": "/assets/projects/tourist-safety.jpg",
@@ -272,9 +274,9 @@
         "One-Touch SOS Dispatch",
         "AI Travel Copilot"
       ],
-      "githubUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
-      "liveUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
-      "demoUrl": "https://github.com/ravirio06/SMART-TOURIST-SAFTY-SYSTEM",
+      "githubUrl": "https://github.com/ravi-nithishkumar/SMART-TOURIST-SAFTY-SYSTEM",
+      "liveUrl": "https://github.com/ravi-nithishkumar/SMART-TOURIST-SAFTY-SYSTEM",
+      "demoUrl": "https://github.com/ravi-nithishkumar/SMART-TOURIST-SAFTY-SYSTEM",
       "startDate": "2024",
       "endDate": "Present",
       "featured": true,
@@ -299,6 +301,7 @@
         "REST API endpoints backed by TypeScript interfaces and categorized transaction history"
       ],
       "contribution": "Designed the TypeScript data models, Express REST transfer validation APIs, and Chart.js dashboard UI.",
+      "architecture": "TypeScript Client Dashboard (Chart.js Cashflow + Transfer Modal) <-> Node.js / Express REST API (Atomic Balance Validation, Ledger Mutations & Audit Log).",
       "detailedDescription": "A TypeScript-based financial account management app implementing validated fund transfers, multi-account balance tracking, and interactive Chart.js transaction analytics.",
       "summary": "TypeScript financial management system featuring real-time balance tracking, multi-account fund transfers, and financial telemetry charts.",
       "technologies": [
@@ -322,9 +325,9 @@
         "Multi-Account Sync",
         "Validated Transfers"
       ],
-      "githubUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
-      "liveUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
-      "demoUrl": "https://github.com/ravirio06/BANKING-ACCOUNT-MANAGER",
+      "githubUrl": "https://github.com/ravi-nithishkumar/BANKING-ACCOUNT-MANAGER",
+      "liveUrl": "https://github.com/ravi-nithishkumar/BANKING-ACCOUNT-MANAGER",
+      "demoUrl": "https://github.com/ravi-nithishkumar/BANKING-ACCOUNT-MANAGER",
       "image": "/assets/projects/banking-manager.jpg",
       "gallery": [
         "/assets/projects/banking-manager.jpg"
@@ -350,6 +353,7 @@
         "Movie carousel browsing paired with Express API and LocalStorage persistence"
       ],
       "contribution": "Designed and coded the interactive vanilla JavaScript seat selector, responsive UI styling, and reservation state logic.",
+      "architecture": "Semantic HTML5 & CSS Grid Theater Layout <-> Vanilla ESNext Controller (VIP/Standard Tier Seat State, Showtime Filter, Digital Ticket Generator & LocalStorage/Express Persistence).",
       "detailedDescription": "CineWave is an interactive movie entertainment and seat booking web application engineered with modern JavaScript, responsive CSS layouts, and interactive cinema hall seat selection.",
       "summary": "Interactive movie ticket booking platform with real-time cinema hall seating maps, showtime selectors, and digital checkout.",
       "technologies": [
@@ -371,9 +375,9 @@
         "Seat Locking",
         "Digital Checkout"
       ],
-      "githubUrl": "https://github.com/ravirio06/booking-tickets",
-      "liveUrl": "https://github.com/ravirio06/booking-tickets",
-      "demoUrl": "https://github.com/ravirio06/booking-tickets",
+      "githubUrl": "https://github.com/ravi-nithishkumar/booking-tickets",
+      "liveUrl": "https://github.com/ravi-nithishkumar/booking-tickets",
+      "demoUrl": "https://github.com/ravi-nithishkumar/booking-tickets",
       "image": "/assets/projects/cinewave.jpg",
       "gallery": [
         "/assets/projects/cinewave.jpg"
@@ -399,6 +403,7 @@
         "Clean React + TypeScript modular UI built for Smart India Hackathon 2026 Problem Statement SIH26130"
       ],
       "contribution": "Led Team Nexora for Smart India Hackathon 2026 (shortlisted under SIH26130), architected the React/TypeScript frontend, and integrated compliance workflows.",
+      "architecture": "React 19 + Vite UI (Regulatory Readiness Questionnaire & Clearance Matrix) <-> AI Compliance Copilot & NSWS Single-Window Statutory Workflow Engine.",
       "detailedDescription": "Developed as Team Leader of Team Nexora for SIH 2026 (SIH26130) using React, TypeScript, Vite, and AI workflow guidance to simplify industrial approval checklists.",
       "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
       "image": "/assets/projects/niecp-ai.jpg",
@@ -426,9 +431,9 @@
         "Compliance Checklists",
         "AI Regulatory Copilot"
       ],
-      "githubUrl": "https://github.com/ravirio06/NIECP-AI",
-      "liveUrl": "https://github.com/ravirio06/NIECP-AI",
-      "demoUrl": "https://github.com/ravirio06/NIECP-AI",
+      "githubUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
+      "liveUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
+      "demoUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
       "startDate": "2024",
       "endDate": "Present",
       "featured": true,
@@ -450,6 +455,7 @@
         "Clean client architecture published openly on GitHub"
       ],
       "contribution": "Designed and implemented the conversational prompt flow, UI layout, and response handling.",
+      "architecture": "Responsive Web Chat UI (Prompt Composer & Syntax-Formatted Output) -> Structured Academic/Coding Prompt Pipeline & Python/JS Backend Handler.",
       "detailedDescription": "Built an interactive AI-powered conversational chat agent enabling learners to ask programming and academic questions with clear step-by-step answers.",
       "summary": "Real-time AI conversational study helper for programming and technical doubt resolution.",
       "category": "AI & Web",
@@ -474,7 +480,7 @@
         "Student Helper",
         "Interactive UI"
       ],
-      "githubUrl": "https://github.com/ravirio06/AI-doubt-solving-chat-agent",
+      "githubUrl": "https://github.com/ravi-nithishkumar/AI-doubt-solving-chat-agent",
       "liveUrl": "",
       "demoUrl": "",
       "startDate": "2025",
@@ -496,6 +502,7 @@
         "Automated static snapshot deployment to GitHub Pages plus Node.js/Express CMS backend"
       ],
       "contribution": "Engineered the responsive frontend, Express CMS API, accessibility metadata, and automated deployment workflow.",
+      "architecture": "Semantic HTML5 + Flexbox/Grid Frontend (Dark/Light Mode, Case-Study Modals & Terminal UI) <-> Node.js / Express CMS API & Static GitHub Pages Build Snapshot (portfolio_data.json).",
       "detailedDescription": "Full-stack and GitHub Pages portfolio built with HTML5, CSS3, Vanilla JS, and Express to showcase projects, internships, certifications, and downloadable PDF resume.",
       "summary": "Responsive live resume website with dark/light themes, project case-study modals, and verified credentials.",
       "category": "Full Stack & Web",
@@ -522,9 +529,9 @@
         "GitHub Pages Live",
         "Verified Resume Sync"
       ],
-      "githubUrl": "https://github.com/ravirio06/Portfolio",
-      "liveUrl": "https://ravirio06.github.io/Portfolio/",
-      "demoUrl": "https://ravirio06.github.io/Portfolio/",
+      "githubUrl": "https://github.com/ravi-nithishkumar/Portfolio",
+      "liveUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
+      "demoUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
       "startDate": "2025",
       "endDate": "Present",
       "featured": true,
@@ -788,7 +795,7 @@
     {
       "id": "soc-1",
       "platform": "GitHub",
-      "url": "https://github.com/ravirio06",
+      "url": "https://github.com/ravi-nithishkumar",
       "icon": "bxl-github",
       "displayOrder": 1,
       "isVisible": true

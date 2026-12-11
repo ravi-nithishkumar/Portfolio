@@ -144,8 +144,8 @@ function applyDynamicProfile(profile, hero) {
   // 4. Hero Bio description
   const heroDescEl = document.querySelector('.hero-description');
   if (heroDescEl) {
-    const descText = tagline || 'B.E. Electronics & Communication Engineering undergraduate (2024–2028, CGPA 8.21) developing practical AI, full-stack web, and embedded systems projects.';
-    heroDescEl.innerHTML = `Hi, I'm <strong>${escapeHtml(name)}</strong>. ${escapeHtml(descText)}`;
+    const descText = tagline || 'Electronics & Communication Engineering Undergraduate exploring Hardware Engineering, Embedded Systems, Software Development, VLSI, and Emerging Technologies.';
+    heroDescEl.textContent = descText;
   }
 
   // 5. Brand logo
@@ -218,7 +218,7 @@ function applyDynamicProjects(projects) {
       summary: p.detailedDescription || p.summary || p.shortDescription || '',
       features: Array.isArray(p.features) ? p.features : [],
       contribution: p.contribution || 'End-to-end architecture, implementation, UI design, and testing.',
-      architecture: p.detailedDescription || p.architecture || p.summary || '',
+      architecture: p.architecture || p.detailedDescription || p.summary || '',
       liveUrl: distinctLive,
       githubUrl: rawGithub || '#',
     };
@@ -642,9 +642,9 @@ function initTypewriter() {
   if (!typewriterEl) return;
 
   const roles = [
-    "ECE Engineer & Software Builder",
-    "Embedded & IoT Systems Enthusiast",
-    "AI & Full-Stack Web Developer",
+    "B.E. ECE Undergraduate • Hardware & Software",
+    "Embedded Systems, VLSI & IoT Explorer",
+    "Full-Stack Web & Generative AI Developer",
     "SIH 2026 Team Leader • NIECP-AI"
   ];
 
@@ -1099,7 +1099,7 @@ function attachProjectModalTriggers() {
 
 async function hydrateGitHubRepoMetadata() {
   try {
-    const res = await fetch('https://api.github.com/users/ravirio06/repos?per_page=30');
+    const res = await fetch('https://api.github.com/users/ravi-nithishkumar/repos?per_page=30');
     if (!res.ok) return;
     const repos = await res.json();
     if (!Array.isArray(repos)) return;
