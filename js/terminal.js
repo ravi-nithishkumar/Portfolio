@@ -25,7 +25,7 @@
 Program:   B.E. Electronics & Communication Engineering (2024–2028)
 College:   VSB Engineering College, Karur (CGPA: 8.21)
 Location:  Theni, Tamil Nadu, India (IST / UTC+5:30)
-Focus:     Full-Stack Web Development, AI / Computer Vision, and Embedded Systems`,
+Focus:     Hardware Engineering, Embedded Systems, VLSI Fundamentals, Full-Stack Web & AI`,
 
     skills: `Technical Stack:
 Programming:   Python, C++, Java
@@ -34,7 +34,7 @@ Web & Backend: HTML5, CSS3 (Flexbox & Grid), React.js, FastAPI, Node.js, Express
 Databases:     MySQL, Firebase
 Embedded:      Arduino IDE, Microcontrollers, Sensor Interfacing, Git & Postman`,
 
-    projects: `Verified Projects (GitHub: ravirio06):
+    projects: `Verified Projects (GitHub: ravi-nithishkumar):
 [1] NIECP-AI                   - Industrial compliance & regulatory platform (SIH 2026)
 [2] SMART-TOURIST-SAFETY-SYSTEM- Travel safety maps, risk scoring & SOS platform
 [3] BANKING-ACCOUNT-MANAGER    - TypeScript multi-account ledger & Chart.js dashboard
@@ -46,7 +46,7 @@ Embedded:      Arduino IDE, Microcontrollers, Sensor Interfacing, Git & Postman`
     contact: `Direct Communication:
 • Email:    ravinithishkumar2006@gmail.com
 • Phone:    +91 6383637001
-• GitHub:   https://github.com/ravirio06
+• GitHub:   https://github.com/ravi-nithishkumar
 • LinkedIn: https://www.linkedin.com/in/ravi-nithishkumar-s-81a246332/
 • Location: Theni, Tamil Nadu, India`,
 
@@ -129,7 +129,7 @@ Reach out directly: ravinithishkumar2006@gmail.com or submit the contact form be
     }
 
     if (cmd === 'repo') {
-      appendOutput(rawCmd, 'Source Repository: https://github.com/ravirio06/Portfolio\nLive Site: https://ravirio06.github.io/Portfolio/\nBranch: main (source) & gh-pages (static build)');
+      appendOutput(rawCmd, 'Source Repository: https://github.com/ravi-nithishkumar/Portfolio\nLive Site: https://ravi-nithishkumar.github.io/Portfolio/\nBranch: main (source) & gh-pages (static build)');
       return;
     }
 
