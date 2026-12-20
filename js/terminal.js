@@ -23,7 +23,7 @@
 
     bio: `Ravinithishkumar S
 Program:   B.E. Electronics & Communication Engineering (2024–2028)
-College:   VSB Engineering College, Karur (CGPA: 8.21)
+College:   VSB Engineering College, Karur (CGPA: 7.87)
 Location:  Theni, Tamil Nadu, India (IST / UTC+5:30)
 Focus:     Hardware Engineering, Embedded Systems, VLSI Fundamentals, Full-Stack Web & AI`,
 
@@ -51,7 +51,7 @@ Embedded:      Arduino IDE, Microcontrollers, Sensor Interfacing, Git & Postman`
 • Location: Theni, Tamil Nadu, India`,
 
     'sudo hire': `[STATUS: OPEN FOR INTERNSHIPS & ENTRY-LEVEL ROLES]
-Name: Ravinithishkumar S (B.E. ECE 2024–2028, CGPA 8.21)
+Name: Ravinithishkumar S (B.E. ECE 2024–2028, CGPA 7.87)
 Interests: Software Engineering, Full-Stack Web, AI/CV, and Embedded/IoT Internships
 Reach out directly: ravinithishkumar2006@gmail.com or submit the contact form below.`,
 
