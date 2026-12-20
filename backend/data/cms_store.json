@@ -5,18 +5,18 @@
     "email": "ravinithiushkumar2006@gmail.com",
     "password": "$2b$10$yPUNbJNsyxMnQbZ3nYI4eeHUqOCBUb7qOvwrz/hFslMuYhDVmKdgW",
     "role": "admin",
-    "lastLogin": "2026-12-10T05:30:03.946Z"
+    "lastLogin": "2026-12-20T06:58:36.218Z"
   },
   "profile": {
     "name": "Ravinithishkumar S",
     "title": "B.E. Electronics & Communication Engineering",
-    "tagline": "Electronics & Communication Engineering Undergraduate exploring Hardware Engineering, Embedded Systems, Software Development, VLSI, and Emerging Technologies.",
-    "bio": "B.E. Electronics and Communication Engineering undergraduate at VSB Engineering College (2024–2028, CGPA: 8.21) combining hardware engineering, embedded systems, and telecom fundamentals with AI/ML and full-stack software development. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
+    "tagline": "Building intelligent solutions with code, creativity and technology.",
+    "bio": "B.E. Electronics and Communication Engineering undergraduate at VSB Engineering College (2024–2028, CGPA: 7.87) combining hardware engineering, embedded systems, and telecom fundamentals with AI/ML and full-stack software development. Experienced through internships at BSNL, New Technology Career Solutions, and Pegasystems.",
     "location": "Theni, Tamil Nadu, India",
     "email": "ravinithishkumar2006@gmail.com",
     "phone": "+91 6383637001",
     "avatarUrl": "/uploads/1796800069316-99103282.jpeg",
-    "updatedAt": "2026-12-11T06:40:00.000Z"
+    "updatedAt": "2026-12-20T06:58:36.398Z"
   },
   "hero": {
     "heading": "Ravinithishkumar S",
@@ -33,10 +33,10 @@
   },
   "about": {
     "heading": "About Me",
-    "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 8.21) combining hardware & telecom fundamentals with Embedded Systems, VLSI concepts, Python, Java, C++, React.js, FastAPI, and OpenCV.",
+    "description": "Electronics and Communication Engineering undergraduate (2024–2028, CGPA 7.87) combining hardware & telecom fundamentals with Embedded Systems, VLSI concepts, Python, Java, C++, React.js, FastAPI, and OpenCV.",
     "currentlyExploring": "Embedded microcontroller interfacing, VLSI & digital circuit design, FastAPI + React full-stack systems, and YOLOv8 computer vision.",
     "highlights": [
-      "B.E. in Electronics and Communication Engineering — VSB Engineering College (CGPA: 8.21)",
+      "B.E. in Electronics and Communication Engineering — VSB Engineering College (CGPA: 7.87)",
       "Hands-on with Python, Java, C++, HTML5, CSS3, React.js, FastAPI, OpenCV, and PyTorch",
       "Completed training & internships at BSNL Madurai SSA, New Technology Career Solutions, and Pegasystems",
       "Builder of NIECP-AI, Smart Tourist Safety System, Banking Account Manager, and Blender 3D projects"
@@ -53,7 +53,7 @@
       "endDate": "2028",
       "status": "Pursuing",
       "location": "Karur, Tamil Nadu",
-      "description": "CGPA: 8.21 — Coursework in Digital Electronics, Signals & Systems, Microprocessors, Embedded Systems, Data Structures, and DBMS.",
+      "description": "CGPA: 7.87 — Coursework in Digital Electronics, Signals & Systems, Microprocessors, Embedded Systems, Data Structures, and DBMS.",
       "createdAt": "2026-09-26T09:21:57.700Z",
       "updatedAt": "2026-09-26T09:21:57.700Z"
     },
@@ -182,50 +182,59 @@
   ],
   "projects": [
     {
-      "_id": "low-poly-wooden-crate-3d-modeling-blender-project",
-      "id": "low-poly-wooden-crate-3d-modeling-blender-project",
-      "title": "Low-Poly Wooden Crate — Blender 3D",
-      "slug": "low-poly-wooden-crate-3d-modeling-blender-project",
-      "category": "3D Modeling / Computer Graphics",
-      "displayOrder": 5,
-      "shortDescription": "Procedural low-poly 3D wooden crate built in Blender Python with layered oak/iron materials and interactive browser preview.",
-      "problemStatement": "Demonstrate clean low-poly modular 3D asset modeling, material separation, and web-accessible visual preview without heavy proprietary plugins.",
+      "id": "niecp-ai",
+      "title": "NIECP-AI",
+      "slug": "niecp-ai",
+      "category": "AI & Enterprise Systems",
+      "displayOrder": 0,
+      "order": 0,
+      "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform streamlining industrial clearances and NSWS workflows (SIH 2026 Team Leader).",
+      "problemStatement": "Industrial applicants face fragmented multi-department regulatory checklists across NSWS portals, leading to incomplete submissions and approval delays.",
       "features": [
-        "Separate modular crate geometry (slats, side panels, corner posts, top rails)",
-        "Honey oak, light oak, dark wood, and brushed iron Principled BSDF materials",
-        "Automated Python scene generator script plus interactive GitHub Pages Web3D viewer"
+        "Interactive AI Regulatory Copilot guiding founders through required statutory clearances",
+        "Structured readiness checklists and multi-stage NSWS compliance roadmaps",
+        "Clean React + TypeScript modular UI built for Smart India Hackathon 2026 Problem Statement SIH26130"
       ],
-      "contribution": "Wrote the Blender Python scene generation script, tuned bevels, materials, area lighting, and published the browser demo.",
-      "architecture": "Modular Blender Python Script (bmesh/bpy mesh builders + bevel modifiers + oak/iron Principled BSDF materials + 3-point area lighting) -> .blend & rendered PNG -> Interactive WebGL/GitHub Pages inspector.",
-      "detailedDescription": "Created in Blender using clean modular cubes, beveled edges, custom oak/iron materials, and soft area lighting with a Python build script and live browser orbit preview.",
-      "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
+      "contribution": "Led Team Nexora for Smart India Hackathon 2026 (shortlisted under SIH26130), architected the React/TypeScript frontend, and integrated compliance workflows.",
+      "architecture": "React 19 + Vite UI (Regulatory Readiness Questionnaire & Clearance Matrix) <-> AI Compliance Copilot & NSWS Single-Window Statutory Workflow Engine.",
+      "detailedDescription": "Developed as Team Leader of Team Nexora for SIH 2026 (SIH26130) using React, TypeScript, Vite, and AI workflow guidance to simplify industrial approval checklists.",
+      "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
+      "image": "/assets/projects/niecp-ai.jpg",
+      "gallery": [
+        "/assets/projects/niecp-ai.jpg"
+      ],
       "technologies": [
-        "Blender",
-        "Python",
-        "3D Modeling",
-        "Low-Poly Modeling",
-        "Materials",
-        "Lighting",
-        "Camera Animation"
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "AI Copilot",
+        "NSWS API"
       ],
       "techStack": [
-        "Blender",
-        "Python",
-        "3D Modeling",
-        "Low-Poly Modeling",
-        "Materials",
-        "Lighting",
-        "Camera Animation"
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "AI Copilot",
+        "NSWS API"
       ],
-      "metrics": [],
-      "githubUrl": "https://github.com/ravi-nithishkumar/Low-poly-crate",
-      "liveUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
-      "demoUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
-      "image": "/assets/projects/low-poly-crate.png",
+      "metrics": [
+        "NSWS Workflow Guide",
+        "Compliance Checklists",
+        "AI Regulatory Copilot"
+      ],
+      "githubUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
+      "liveUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
+      "demoUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
+      "startDate": "2024",
+      "endDate": "Present",
       "featured": true,
       "published": true,
-      "createdAt": "2026-12-07T07:14:15.244Z",
-      "updatedAt": "2026-12-07T07:16:52.318Z"
+      "createdAt": "2026-09-27T15:38:00.000Z",
+      "updatedAt": "2026-09-27T15:38:00.000Z",
+      "seoTitle": "NIECP-AI — National Industrial Ease, Compliance & Regulatory Intelligence Platform",
+      "seoDescription": "AI-driven industrial compliance and statutory regulatory intelligence platform engineered by Ravinithishkumar S."
     },
     {
       "_id": "smart-tourist-safety-system",
@@ -285,6 +294,55 @@
       "updatedAt": "2026-09-28T08:56:18.095Z",
       "seoTitle": "Smart Tourist Safety System — Real-Time Travel Intelligence & Emergency SOS",
       "seoDescription": "Full-stack travel security platform featuring interactive hazard maps, risk analysis, emergency SOS dispatch, and AI travel advisory by Ravinithishkumar S."
+    },
+    {
+      "id": "personal-portfolio-website",
+      "title": "Personal Portfolio & Live Resume Website",
+      "slug": "personal-portfolio-website",
+      "shortDescription": "Responsive dark/light resume portfolio website built with semantic HTML5, CSS Flexbox/Grid, Express backend CMS, and interactive components.",
+      "problemStatement": "Present verified academic credentials, real projects, internships, and a downloadable resume consistently in one responsive, recruiter-friendly web platform.",
+      "features": [
+        "Semantic HTML5 structure with Flexbox & CSS Grid responsive layouts across mobile and desktop",
+        "Light & Dark theme toggle, category filtering, case-study modals, and contact validation",
+        "Automated static snapshot deployment to GitHub Pages plus Node.js/Express CMS backend"
+      ],
+      "contribution": "Engineered the responsive frontend, Express CMS API, accessibility metadata, and automated deployment workflow.",
+      "architecture": "Semantic HTML5 + Flexbox/Grid Frontend (Dark/Light Mode, Case-Study Modals & Terminal UI) <-> Node.js / Express CMS API & Static GitHub Pages Build Snapshot (portfolio_data.json).",
+      "detailedDescription": "Full-stack and GitHub Pages portfolio built with HTML5, CSS3, Vanilla JS, and Express to showcase projects, internships, certifications, and downloadable PDF resume.",
+      "summary": "Responsive live resume website with dark/light themes, project case-study modals, and verified credentials.",
+      "category": "Full Stack & Web",
+      "image": "/assets/projects/devcanvas.jpg",
+      "gallery": [
+        "/assets/projects/devcanvas.jpg"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3 Flexbox & Grid",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "techStack": [
+        "HTML5",
+        "CSS3 Flexbox & Grid",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "metrics": [
+        "Dark / Light Mode",
+        "GitHub Pages Live",
+        "Verified Resume Sync"
+      ],
+      "githubUrl": "https://github.com/ravi-nithishkumar/Portfolio",
+      "liveUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
+      "demoUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
+      "startDate": "2025",
+      "endDate": "Present",
+      "featured": true,
+      "published": true,
+      "displayOrder": 2,
+      "order": 2
     },
     {
       "_id": "banking-account-manager",
@@ -389,61 +447,6 @@
       "order": 3
     },
     {
-      "id": "niecp-ai",
-      "title": "NIECP-AI",
-      "slug": "niecp-ai",
-      "category": "AI & Enterprise Systems",
-      "displayOrder": 0,
-      "order": 0,
-      "shortDescription": "National Industrial Ease, Compliance & Regulatory Intelligence Platform streamlining industrial clearances and NSWS workflows (SIH 2026 Team Leader).",
-      "problemStatement": "Industrial applicants face fragmented multi-department regulatory checklists across NSWS portals, leading to incomplete submissions and approval delays.",
-      "features": [
-        "Interactive AI Regulatory Copilot guiding founders through required statutory clearances",
-        "Structured readiness checklists and multi-stage NSWS compliance roadmaps",
-        "Clean React + TypeScript modular UI built for Smart India Hackathon 2026 Problem Statement SIH26130"
-      ],
-      "contribution": "Led Team Nexora for Smart India Hackathon 2026 (shortlisted under SIH26130), architected the React/TypeScript frontend, and integrated compliance workflows.",
-      "architecture": "React 19 + Vite UI (Regulatory Readiness Questionnaire & Clearance Matrix) <-> AI Compliance Copilot & NSWS Single-Window Statutory Workflow Engine.",
-      "detailedDescription": "Developed as Team Leader of Team Nexora for SIH 2026 (SIH26130) using React, TypeScript, Vite, and AI workflow guidance to simplify industrial approval checklists.",
-      "summary": "Enterprise intelligence platform accelerating industrial compliance, statutory approvals, and national single window integrations with an AI regulatory copilot.",
-      "image": "/assets/projects/niecp-ai.jpg",
-      "gallery": [
-        "/assets/projects/niecp-ai.jpg"
-      ],
-      "technologies": [
-        "React 19",
-        "TypeScript",
-        "Tailwind CSS",
-        "Vite",
-        "AI Copilot",
-        "NSWS API"
-      ],
-      "techStack": [
-        "React 19",
-        "TypeScript",
-        "Tailwind CSS",
-        "Vite",
-        "AI Copilot",
-        "NSWS API"
-      ],
-      "metrics": [
-        "NSWS Workflow Guide",
-        "Compliance Checklists",
-        "AI Regulatory Copilot"
-      ],
-      "githubUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
-      "liveUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
-      "demoUrl": "https://github.com/ravi-nithishkumar/NIECP-AI",
-      "startDate": "2024",
-      "endDate": "Present",
-      "featured": true,
-      "published": true,
-      "createdAt": "2026-09-27T15:38:00.000Z",
-      "updatedAt": "2026-09-27T15:38:00.000Z",
-      "seoTitle": "NIECP-AI — National Industrial Ease, Compliance & Regulatory Intelligence Platform",
-      "seoDescription": "AI-driven industrial compliance and statutory regulatory intelligence platform engineered by Ravinithishkumar S."
-    },
-    {
       "id": "ai-doubt-chat-agent",
       "title": "AI Doubt-Solving Chat Agent",
       "slug": "ai-doubt-solving-chat-agent",
@@ -491,53 +494,50 @@
       "order": 4
     },
     {
-      "id": "personal-portfolio-website",
-      "title": "Personal Portfolio & Live Resume Website",
-      "slug": "personal-portfolio-website",
-      "shortDescription": "Responsive dark/light resume portfolio website built with semantic HTML5, CSS Flexbox/Grid, Express backend CMS, and interactive components.",
-      "problemStatement": "Present verified academic credentials, real projects, internships, and a downloadable resume consistently in one responsive, recruiter-friendly web platform.",
+      "_id": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "id": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "title": "Low-Poly Wooden Crate — Blender 3D",
+      "slug": "low-poly-wooden-crate-3d-modeling-blender-project",
+      "category": "3D Modeling / Computer Graphics",
+      "displayOrder": 5,
+      "shortDescription": "Procedural low-poly 3D wooden crate built in Blender Python with layered oak/iron materials and interactive browser preview.",
+      "problemStatement": "Demonstrate clean low-poly modular 3D asset modeling, material separation, and web-accessible visual preview without heavy proprietary plugins.",
       "features": [
-        "Semantic HTML5 structure with Flexbox & CSS Grid responsive layouts across mobile and desktop",
-        "Light & Dark theme toggle, category filtering, case-study modals, and contact validation",
-        "Automated static snapshot deployment to GitHub Pages plus Node.js/Express CMS backend"
+        "Separate modular crate geometry (slats, side panels, corner posts, top rails)",
+        "Honey oak, light oak, dark wood, and brushed iron Principled BSDF materials",
+        "Automated Python scene generator script plus interactive GitHub Pages Web3D viewer"
       ],
-      "contribution": "Engineered the responsive frontend, Express CMS API, accessibility metadata, and automated deployment workflow.",
-      "architecture": "Semantic HTML5 + Flexbox/Grid Frontend (Dark/Light Mode, Case-Study Modals & Terminal UI) <-> Node.js / Express CMS API & Static GitHub Pages Build Snapshot (portfolio_data.json).",
-      "detailedDescription": "Full-stack and GitHub Pages portfolio built with HTML5, CSS3, Vanilla JS, and Express to showcase projects, internships, certifications, and downloadable PDF resume.",
-      "summary": "Responsive live resume website with dark/light themes, project case-study modals, and verified credentials.",
-      "category": "Full Stack & Web",
-      "image": "/assets/projects/devcanvas.jpg",
-      "gallery": [
-        "/assets/projects/devcanvas.jpg"
-      ],
+      "contribution": "Wrote the Blender Python scene generation script, tuned bevels, materials, area lighting, and published the browser demo.",
+      "architecture": "Modular Blender Python Script (bmesh/bpy mesh builders + bevel modifiers + oak/iron Principled BSDF materials + 3-point area lighting) -> .blend & rendered PNG -> Interactive WebGL/GitHub Pages inspector.",
+      "detailedDescription": "Created in Blender using clean modular cubes, beveled edges, custom oak/iron materials, and soft area lighting with a Python build script and live browser orbit preview.",
+      "summary": "**Detailed Architecture & Summary**\n\nThe project uses Blender to create a low-poly wooden crate with separate components, including base slats, side panels, corner supports, and top rim rails. It uses wooden materials with different shades, simple geometry, bevelled edges, and basic lighting to achieve a clean 3D appearance.\n\n**Architecture:**\n\n- **Geometry:** Low-poly cubes and 8-sided cylinders.\n- **Structure:** Base, four walls, corner posts, and top rails.\n- **Materials:** Honey oak, light oak, dark wood, and iron.\n- **Lighting:** Area lights for soft illumination.\n- **Camera:** Orthographic three-quarter view.\n- **Animation:** Optional 360-degree rotation using an orbit controller.\n\n**Summary:** The project demonstrates basic 3D modelling, object arrangement, material application, lighting, camera setup, and scene scripting in Blender.",
       "technologies": [
-        "HTML5",
-        "CSS3 Flexbox & Grid",
-        "JavaScript",
-        "Node.js",
-        "Express"
+        "Blender",
+        "Python",
+        "3D Modeling",
+        "Low-Poly Modeling",
+        "Materials",
+        "Lighting",
+        "Camera Animation"
       ],
       "techStack": [
-        "HTML5",
-        "CSS3 Flexbox & Grid",
-        "JavaScript",
-        "Node.js",
-        "Express"
+        "Blender",
+        "Python",
+        "3D Modeling",
+        "Low-Poly Modeling",
+        "Materials",
+        "Lighting",
+        "Camera Animation"
       ],
-      "metrics": [
-        "Dark / Light Mode",
-        "GitHub Pages Live",
-        "Verified Resume Sync"
-      ],
-      "githubUrl": "https://github.com/ravi-nithishkumar/Portfolio",
-      "liveUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
-      "demoUrl": "https://ravi-nithishkumar.github.io/Portfolio/",
-      "startDate": "2025",
-      "endDate": "Present",
+      "metrics": [],
+      "githubUrl": "https://github.com/ravi-nithishkumar/Low-poly-crate",
+      "liveUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
+      "demoUrl": "https://ravi-nithishkumar.github.io/Low-poly-crate/",
+      "image": "/assets/projects/low-poly-crate.png",
       "featured": true,
       "published": true,
-      "displayOrder": 2,
-      "order": 2
+      "createdAt": "2026-12-07T07:14:15.244Z",
+      "updatedAt": "2026-12-07T07:16:52.318Z"
     }
   ],
   "experience": [
@@ -598,6 +598,34 @@
   ],
   "achievements": [],
   "certificates": [
+    {
+      "_id": "cert-cisco-js-essentials-1",
+      "id": "cert-cisco-js-essentials-1",
+      "title": "JavaScript Essentials 1",
+      "issuer": "Cisco Networking Academy & JS Institute",
+      "issueDate": "15 Dec 2026",
+      "credentialId": "2d03729d-ec97-4e95-a08e-e87d0792e076",
+      "credentialUrl": "/uploads/certificates/CISCO_JS_ESSENTIALS_1.pdf",
+      "certificateUrl": "/uploads/certificates/CISCO_JS_ESSENTIALS_1.pdf",
+      "image": "/assets/certificates/cert-cisco-js-essentials-1.png",
+      "description": "Awarded to Ravi Nithishkumar for successfully completing JavaScript Essentials 1 offered by Networking Academy and JS Institute (Open Education & Development Group) through the Cisco Networking Academy program.",
+      "createdAt": "2026-12-20T06:55:00.000Z",
+      "updatedAt": "2026-12-20T06:55:00.000Z"
+    },
+    {
+      "_id": "cert-cisco-networking-basics",
+      "id": "cert-cisco-networking-basics",
+      "title": "Networking Basics",
+      "issuer": "Cisco Networking Academy",
+      "issueDate": "15 Dec 2026",
+      "credentialId": "d4509040-4d73-4b21-b2f4-98660668cf94",
+      "credentialUrl": "/uploads/certificates/CISCO_NETWORKING_BASICS.pdf",
+      "certificateUrl": "/uploads/certificates/CISCO_NETWORKING_BASICS.pdf",
+      "image": "/assets/certificates/cert-cisco-networking-basics.png",
+      "description": "Awarded to Ravi Nithishkumar for successfully completing Networking Basics offered by Networking Academy through the Cisco Networking Academy program.",
+      "createdAt": "2026-12-20T06:55:00.000Z",
+      "updatedAt": "2026-12-20T06:55:00.000Z"
+    },
     {
       "_id": "2dbad40b-6e9c-4ae7-80fb-619a6d550fdc",
       "id": "2dbad40b-6e9c-4ae7-80fb-619a6d550fdc",
@@ -861,7 +889,7 @@
       "visitorConfirmationSubject": "Thank you for reaching out — Ravinithishkumar S",
       "visitorConfirmationBody": "Hi {name},\n\nThank you for reaching out! I have received your message regarding \"{messageSnippet}\" and will get back to you shortly.\n\nBest regards,\nRavinithishkumar S"
     },
-    "updatedAt": "2026-09-28T18:13:45.456Z"
+    "updatedAt": "2026-12-20T06:58:36.516Z"
   },
   "media": [
     {
@@ -1105,6 +1133,86 @@
     }
   ],
   "activityLogs": [
+    {
+      "id": "99ffc2c5-b4cc-438c-a4c8-c57d39c31145",
+      "admin": "admin",
+      "action": "SEO_UPDATED",
+      "details": "Updated SEO & Open Graph meta configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.550Z"
+    },
+    {
+      "id": "d2ab3614-6e3a-4f88-8e8e-d59bc974b32c",
+      "admin": "admin",
+      "action": "SETTINGS_UPDATED",
+      "details": "Updated site theme, section order, and configuration",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.520Z"
+    },
+    {
+      "id": "d1c1bcc8-704a-4071-b0fc-4fb026bbbc74",
+      "admin": "admin",
+      "action": "SKILL_DELETED",
+      "details": "Deleted skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.501Z"
+    },
+    {
+      "id": "93a81d30-6d93-4091-a84d-9c2ff451b5f1",
+      "admin": "admin",
+      "action": "SKILL_CREATED",
+      "details": "Created skill: PyTorch Deep Learning",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.472Z"
+    },
+    {
+      "id": "140d7ec3-60f5-476f-8e60-4f9c3c095088",
+      "admin": "admin",
+      "action": "PROJECT_DELETED",
+      "details": "Deleted project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.451Z"
+    },
+    {
+      "id": "7a110bae-b7f6-458b-9c6f-1f796aa34c17",
+      "admin": "admin",
+      "action": "PROJECT_UPDATED",
+      "details": "Updated project: buildAI Next Generation (Updated)",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.436Z"
+    },
+    {
+      "id": "07b4b79f-4942-49ec-89c3-56661d251f1a",
+      "admin": "admin",
+      "action": "PROJECT_CREATED",
+      "details": "Created project: buildAI Next Generation (buildai-next-gen)",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.421Z"
+    },
+    {
+      "id": "29e3b929-c9b7-4213-b82f-3e81445d34ac",
+      "admin": "admin",
+      "action": "PROFILE_UPDATED",
+      "details": "Updated profile information for Ravinithishkumar S",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.402Z"
+    },
+    {
+      "id": "4e07ba6e-79e6-40b7-8945-49732c99841c",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:58:36.228Z"
+    },
+    {
+      "id": "f11bd717-2c86-4038-96a0-51a9b98e8a75",
+      "admin": "admin",
+      "action": "ADMIN_LOGIN",
+      "details": "Successful administrator authentication",
+      "ipAddress": "::1",
+      "timestamp": "2026-12-20T06:47:39.762Z"
+    },
     {
       "id": "580a5d11-1ec9-4c20-b238-a23add9b9343",
       "admin": "admin",
@@ -2624,86 +2732,6 @@
       "details": "Successful administrator authentication",
       "ipAddress": "::1",
       "timestamp": "2026-09-27T14:06:14.492Z"
-    },
-    {
-      "id": "007dba1f-e39d-4b73-a5a8-364370d04b05",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: DevCanvas Live Collaboration",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:48:10.976Z"
-    },
-    {
-      "id": "e4558fd7-294b-47b8-8f82-7540db20d642",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: CyberSentinel Cloud Inspector",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:48:07.975Z"
-    },
-    {
-      "id": "d302805d-3746-45de-b553-e83dd2fd98bc",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: CryptaSync Multi-Chain Bridge",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:48:04.896Z"
-    },
-    {
-      "id": "f204dd29-8646-4ed9-af27-8d2f0a87d9a8",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: NeuralPulse AI Analytics Hub",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:48:02.062Z"
-    },
-    {
-      "id": "98a1822c-0410-4d52-b0a3-43dbe30fbfa6",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: NexStore Enterprise Cloud",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:47:58.306Z"
-    },
-    {
-      "id": "c745ae9c-5616-4f0c-a2fd-d5fa54fee21d",
-      "admin": "admin",
-      "action": "SEO_UPDATED",
-      "details": "Updated SEO & Open Graph meta configuration",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.871Z"
-    },
-    {
-      "id": "d99fee87-03f6-4a6d-807b-5c5ecd2142d8",
-      "admin": "admin",
-      "action": "SETTINGS_UPDATED",
-      "details": "Updated site theme, section order, and configuration",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.863Z"
-    },
-    {
-      "id": "999d3e82-4aed-4568-ad1e-7d7734fdeb23",
-      "admin": "admin",
-      "action": "SKILL_DELETED",
-      "details": "Deleted skill: PyTorch Deep Learning",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.846Z"
-    },
-    {
-      "id": "c42a1593-a305-45fc-97ca-13dda224076c",
-      "admin": "admin",
-      "action": "SKILL_CREATED",
-      "details": "Created skill: PyTorch Deep Learning",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.830Z"
-    },
-    {
-      "id": "bce1b135-ada8-4122-b0d7-2168eeb051c4",
-      "admin": "admin",
-      "action": "PROJECT_DELETED",
-      "details": "Deleted project: buildAI Next Generation (Updated)",
-      "ipAddress": "::1",
-      "timestamp": "2026-09-26T16:32:15.820Z"
     }
   ],
   "seoSettings": {
@@ -2716,9 +2744,21 @@
     "ogImage": "/assets/avatar.jpg",
     "twitterCardImage": "/assets/avatar.jpg",
     "favicon": "/assets/avatar.jpg",
-    "updatedAt": "2026-09-28T18:13:45.474Z"
+    "updatedAt": "2026-12-20T06:58:36.547Z"
   },
   "messages": [
+    {
+      "_id": "bc1f933a-7dd2-43cd-98b2-9093bd3b83c6",
+      "id": "bc1f933a-7dd2-43cd-98b2-9093bd3b83c6",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@cyberdyne.org",
+      "message": "High-priority inquiry regarding cloud infrastructure scalability.",
+      "ipAddress": "::1",
+      "userAgent": "node",
+      "status": "new",
+      "createdAt": "2026-12-20T06:58:36.281Z",
+      "updatedAt": "2026-12-20T06:58:36.281Z"
+    },
     {
       "_id": "c52999f1-391f-4f88-9e04-3091367f0c47",
       "id": "c52999f1-391f-4f88-9e04-3091367f0c47",
