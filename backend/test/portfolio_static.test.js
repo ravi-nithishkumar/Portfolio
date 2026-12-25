@@ -28,7 +28,7 @@ test('portfolio removes arbitrary skill percentages and placeholder employers', 
 
 test('portfolio uses verified contact info, education CGPA, and project case-study fields', () => {
   assert.ok(indexHtml.includes('ravinithishkumar2006@gmail.com'));
-  assert.ok(indexHtml.includes('CGPA 8.21'));
+  assert.ok(indexHtml.includes('CGPA 7.87'));
   assert.ok(cmsStore.projects.every(p => p.problemStatement && Array.isArray(p.features) && p.contribution));
 });
 
